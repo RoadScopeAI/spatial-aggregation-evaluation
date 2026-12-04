@@ -1,0 +1,285 @@
+{
+  "analysis_type": "fixed_target_same_architecture_parameter_audit",
+  "cell_count": 3200,
+  "claim_boundary": "Parameter equality establishes a same-architecture contrast, not equal graph compute or optimization difficulty.",
+  "duplicate_count": 0,
+  "expected_cell_count": 3200,
+  "expected_paired_group_count": 800,
+  "families": {
+    "metr_la_dcrnn": {
+      "expected_paired_group_count": 200,
+      "matched_within_every_context": true,
+      "paired_group_count": 200,
+      "parameter_schedule_by_context": {
+        "160": {
+          "constant_across_targets_seeds_and_variants": true,
+          "explicit_node_dependent_parameter_values": [
+            0
+          ],
+          "profile_batch_size_values": [
+            256
+          ],
+          "total_trainable_parameter_values": [
+            172481
+          ]
+        },
+        "20": {
+          "constant_across_targets_seeds_and_variants": true,
+          "explicit_node_dependent_parameter_values": [
+            0
+          ],
+          "profile_batch_size_values": [
+            256
+          ],
+          "total_trainable_parameter_values": [
+            172481
+          ]
+        },
+        "207": {
+          "constant_across_targets_seeds_and_variants": true,
+          "explicit_node_dependent_parameter_values": [
+            0
+          ],
+          "profile_batch_size_values": [
+            256
+          ],
+          "total_trainable_parameter_values": [
+            172481
+          ]
+        },
+        "40": {
+          "constant_across_targets_seeds_and_variants": true,
+          "explicit_node_dependent_parameter_values": [
+            0
+          ],
+          "profile_batch_size_values": [
+            256
+          ],
+          "total_trainable_parameter_values": [
+            172481
+          ]
+        },
+        "80": {
+          "constant_across_targets_seeds_and_variants": true,
+          "explicit_node_dependent_parameter_values": [
+            0
+          ],
+          "profile_batch_size_values": [
+            256
+          ],
+          "total_trainable_parameter_values": [
+            172481
+          ]
+        }
+      }
+    },
+    "metr_la_gwn": {
+      "expected_paired_group_count": 200,
+      "matched_within_every_context": true,
+      "paired_group_count": 200,
+      "parameter_schedule_by_context": {
+        "160": {
+          "constant_across_targets_seeds_and_variants": true,
+          "explicit_node_dependent_parameter_values": [
+            0
+          ],
+          "profile_batch_size_values": [
+            256
+          ],
+          "total_trainable_parameter_values": [
+            153475
+          ]
+        },
+        "20": {
+          "constant_across_targets_seeds_and_variants": true,
+          "explicit_node_dependent_parameter_values": [
+            0
+          ],
+          "profile_batch_size_values": [
+            256
+          ],
+          "total_trainable_parameter_values": [
+            153475
+          ]
+        },
+        "207": {
+          "constant_across_targets_seeds_and_variants": true,
+          "explicit_node_dependent_parameter_values": [
+            0
+          ],
+          "profile_batch_size_values": [
+            256
+          ],
+          "total_trainable_parameter_values": [
+            153475
+          ]
+        },
+        "40": {
+          "constant_across_targets_seeds_and_variants": true,
+          "explicit_node_dependent_parameter_values": [
+            0
+          ],
+          "profile_batch_size_values": [
+            256
+          ],
+          "total_trainable_parameter_values": [
+            153475
+          ]
+        },
+        "80": {
+          "constant_across_targets_seeds_and_variants": true,
+          "explicit_node_dependent_parameter_values": [
+            0
+          ],
+          "profile_batch_size_values": [
+            256
+          ],
+          "total_trainable_parameter_values": [
+            153475
+          ]
+        }
+      }
+    },
+    "pems_bay_dcrnn": {
+      "expected_paired_group_count": 200,
+      "matched_within_every_context": true,
+      "paired_group_count": 200,
+      "parameter_schedule_by_context": {
+        "160": {
+          "constant_across_targets_seeds_and_variants": true,
+          "explicit_node_dependent_parameter_values": [
+            0
+          ],
+          "profile_batch_size_values": [
+            256
+          ],
+          "total_trainable_parameter_values": [
+            172481
+          ]
+        },
+        "20": {
+          "constant_across_targets_seeds_and_variants": true,
+          "explicit_node_dependent_parameter_values": [
+            0
+          ],
+          "profile_batch_size_values": [
+            256
+          ],
+          "total_trainable_parameter_values": [
+            172481
+          ]
+        },
+        "325": {
+          "constant_across_targets_seeds_and_variants": true,
+          "explicit_node_dependent_parameter_values": [
+            0
+          ],
+          "profile_batch_size_values": [
+            256
+          ],
+          "total_trainable_parameter_values": [
+            172481
+          ]
+        },
+        "40": {
+          "constant_across_targets_seeds_and_variants": true,
+          "explicit_node_dependent_parameter_values": [
+            0
+          ],
+          "profile_batch_size_values": [
+            256
+          ],
+          "total_trainable_parameter_values": [
+            172481
+          ]
+        },
+        "80": {
+          "constant_across_targets_seeds_and_variants": true,
+          "explicit_node_dependent_parameter_values": [
+            0
+          ],
+          "profile_batch_size_values": [
+            256
+          ],
+          "total_trainable_parameter_values": [
+            172481
+          ]
+        }
+      }
+    },
+    "pems_bay_gwn": {
+      "expected_paired_group_count": 200,
+      "matched_within_every_context": true,
+      "paired_group_count": 200,
+      "parameter_schedule_by_context": {
+        "160": {
+          "constant_across_targets_seeds_and_variants": true,
+          "explicit_node_dependent_parameter_values": [
+            0
+          ],
+          "profile_batch_size_values": [
+            256
+          ],
+          "total_trainable_parameter_values": [
+            153475
+          ]
+        },
+        "20": {
+          "constant_across_targets_seeds_and_variants": true,
+          "explicit_node_dependent_parameter_values": [
+            0
+          ],
+          "profile_batch_size_values": [
+            256
+          ],
+          "total_trainable_parameter_values": [
+            153475
+          ]
+        },
+        "325": {
+          "constant_across_targets_seeds_and_variants": true,
+          "explicit_node_dependent_parameter_values": [
+            0
+          ],
+          "profile_batch_size_values": [
+            256
+          ],
+          "total_trainable_parameter_values": [
+            153475
+          ]
+        },
+        "40": {
+          "constant_across_targets_seeds_and_variants": true,
+          "explicit_node_dependent_parameter_values": [
+            0
+          ],
+          "profile_batch_size_values": [
+            256
+          ],
+          "total_trainable_parameter_values": [
+            153475
+          ]
+        },
+        "80": {
+          "constant_across_targets_seeds_and_variants": true,
+          "explicit_node_dependent_parameter_values": [
+            0
+          ],
+          "profile_batch_size_values": [
+            256
+          ],
+          "total_trainable_parameter_values": [
+            153475
+          ]
+        }
+      }
+    }
+  },
+  "invalid_metadata_count": 0,
+  "invalid_metadata_groups": [],
+  "mismatch_count": 0,
+  "mismatch_groups": [],
+  "paired_group_count": 800,
+  "target_set_count": 8,
+  "valid": true
+}

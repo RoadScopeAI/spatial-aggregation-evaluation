@@ -1,0 +1,130 @@
+{
+  "analysis_type": "descriptive_paired_capacity_sensitivity",
+  "model": "dcrnn",
+  "n_bootstrap": 5000,
+  "partition_id": "nested_agglomerative_j0.000_h0",
+  "random_seed": 1951,
+  "support_counts": [
+    20,
+    80,
+    325
+  ],
+  "support_results": {
+    "20": {
+      "best_epoch": {
+        "alternative_mean": 76.5,
+        "alternative_minus_reference_mean": -21.5,
+        "bootstrap_ci_high": 2.0,
+        "bootstrap_ci_low": -45.0,
+        "reference_mean": 98.0
+      },
+      "persistence_relative_mae": {
+        "alternative_mean": 0.8753448304284532,
+        "alternative_minus_reference_mean": -0.0017647294357925891,
+        "bootstrap_ci_high": 0.0014901646453027162,
+        "bootstrap_ci_low": -0.005019623516887894,
+        "reference_mean": 0.8771095598642458
+      },
+      "raw_mae_equal": {
+        "alternative_mean": 0.7232819401985306,
+        "alternative_minus_reference_mean": -0.001458164697929143,
+        "bootstrap_ci_high": 0.0012312966712126894,
+        "bootstrap_ci_low": -0.004147626067070975,
+        "reference_mean": 0.7247401048964599
+      },
+      "stopped_epoch": {
+        "alternative_mean": 96.5,
+        "alternative_minus_reference_mean": -21.5,
+        "bootstrap_ci_high": 2.0,
+        "bootstrap_ci_low": -45.0,
+        "reference_mean": 118.0
+      },
+      "train_wall_time_sec": {
+        "alternative_mean": 454.936360867694,
+        "alternative_minus_reference_mean": -189.91545993834734,
+        "bootstrap_ci_high": 21.03231905028224,
+        "bootstrap_ci_low": -400.8632389269769,
+        "reference_mean": 644.8518208060414
+      }
+    },
+    "325": {
+      "best_epoch": {
+        "alternative_mean": 146.0,
+        "alternative_minus_reference_mean": 14.0,
+        "bootstrap_ci_high": 19.0,
+        "bootstrap_ci_low": 9.0,
+        "reference_mean": 132.0
+      },
+      "persistence_relative_mae": {
+        "alternative_mean": 0.9036711274958704,
+        "alternative_minus_reference_mean": -0.006150565712204403,
+        "bootstrap_ci_high": -0.005216920440968997,
+        "bootstrap_ci_low": -0.007084210983439809,
+        "reference_mean": 0.9098216932080747
+      },
+      "raw_mae_equal": {
+        "alternative_mean": 1.171191118295806,
+        "alternative_minus_reference_mean": -0.007971360061696187,
+        "bootstrap_ci_high": -0.006761321347346749,
+        "bootstrap_ci_low": -0.009181398776045624,
+        "reference_mean": 1.179162478357502
+      },
+      "stopped_epoch": {
+        "alternative_mean": 166.0,
+        "alternative_minus_reference_mean": 14.0,
+        "bootstrap_ci_high": 19.0,
+        "bootstrap_ci_low": 9.0,
+        "reference_mean": 152.0
+      },
+      "train_wall_time_sec": {
+        "alternative_mean": 6129.804915286601,
+        "alternative_minus_reference_mean": 978.8097900953144,
+        "bootstrap_ci_high": 2346.233847592026,
+        "bootstrap_ci_low": -388.6142674013972,
+        "reference_mean": 5150.995125191286
+      }
+    },
+    "80": {
+      "best_epoch": {
+        "alternative_mean": 151.5,
+        "alternative_minus_reference_mean": 0.5,
+        "bootstrap_ci_high": 15.0,
+        "bootstrap_ci_low": -14.0,
+        "reference_mean": 151.0
+      },
+      "persistence_relative_mae": {
+        "alternative_mean": 0.8948686581947346,
+        "alternative_minus_reference_mean": -0.007275910333689128,
+        "bootstrap_ci_high": -0.005678534953895142,
+        "bootstrap_ci_low": -0.008873285713483114,
+        "reference_mean": 0.9021445685284237
+      },
+      "raw_mae_equal": {
+        "alternative_mean": 0.9324205422142149,
+        "alternative_minus_reference_mean": -0.007581233509872387,
+        "bootstrap_ci_high": -0.005916826555725785,
+        "bootstrap_ci_low": -0.00924564046401899,
+        "reference_mean": 0.9400017757240873
+      },
+      "stopped_epoch": {
+        "alternative_mean": 171.5,
+        "alternative_minus_reference_mean": 0.5,
+        "bootstrap_ci_high": 15.0,
+        "bootstrap_ci_low": -14.0,
+        "reference_mean": 171.0
+      },
+      "train_wall_time_sec": {
+        "alternative_mean": 1333.2678066883236,
+        "alternative_minus_reference_mean": -91.39221276901662,
+        "bootstrap_ci_high": 583.5677703917027,
+        "bootstrap_ci_low": -766.3521959297359,
+        "reference_mean": 1424.6600194573402
+      }
+    }
+  },
+  "training_seeds": [
+    0,
+    1
+  ],
+  "warning": "This is a selected-support capacity sensitivity, not a per-support hyperparameter search or a leaderboard reproduction."
+}

@@ -1,0 +1,20 @@
+{
+  "aggregation": "mean",
+  "best_epoch": 1,
+  "dataset": "PeMS-Bay",
+  "graph_variant": "observed",
+  "historical_mean_mae_equal": 4.893629521767882,
+  "model_kind": "gwn",
+  "node_std_relative_mae": 0.14679721441394286,
+  "partition_id": "nested_agglomerative_j0.000_h0",
+  "persistence_mae_equal": 1.0419635704922727,
+  "persistence_relative_mae": 0.9821478322213049,
+  "pooled_std_relative_mae": 0.12446086567651567,
+  "raw_mae_equal": 1.0233622620125564,
+  "raw_mae_size_weighted": 0.973053020565483,
+  "seasonal_naive_mae_equal": 2.9095157913205245,
+  "stopped_epoch": 16,
+  "support_count": 80,
+  "train_wall_time_sec": 108.80150452256203,
+  "training_seed": 0
+}

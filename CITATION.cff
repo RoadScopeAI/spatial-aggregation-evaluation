@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or the associated paper, please cite the paper."
+title: "Same Predictions, Different Slopes: Diagnosing Spatial Aggregation in Traffic ST-GNN Evaluation"
+type: conference-paper
+authors:
+  - family-names: Guo
+    given-names: Yiming
+  - family-names: Liu
+    given-names: Sijin
+year: 2027
+collection-title: "Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27)"
+repository-code: "https://github.com/RoadScopeAI/spatial-aggregation-evaluation"
+url: "https://github.com/RoadScopeAI/spatial-aggregation-evaluation"

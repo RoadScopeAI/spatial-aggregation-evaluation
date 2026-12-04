@@ -1,0 +1,171 @@
+{
+  "protocol": "At each window/horizon, require every N=20 coarse target to be observed; rescore all support cells on those same records.",
+  "smoke": false,
+  "n_bootstrap": 5000,
+  "families": [
+    {
+      "dataset": "METR-LA",
+      "model": "dcrnn",
+      "curve_count": 25,
+      "common_window_horizon_pairs_min": 981,
+      "common_window_horizon_pairs_max": 981,
+      "native": {
+        "model_slope": 0.19392207921434296,
+        "model_ci": [
+          0.1922859630016962,
+          0.19578314102697586
+        ],
+        "persistence_slope": 0.20583259195458045,
+        "persistence_ci": [
+          0.20458092402174075,
+          0.20717399244566578
+        ],
+        "model_minus_persistence": -0.011910512740237592,
+        "model_minus_persistence_ci": [
+          -0.013270356715872449,
+          -0.01066314933542553
+        ]
+      },
+      "common_timestamp": {
+        "model_slope": 0.19642986264318057,
+        "model_ci": [
+          0.1933734342129036,
+          0.19947295479688043
+        ],
+        "persistence_slope": 0.21014213685639557,
+        "persistence_ci": [
+          0.20762121996458927,
+          0.21266305374820185
+        ],
+        "model_minus_persistence": -0.01371227421321497,
+        "model_minus_persistence_ci": [
+          -0.014892434706898834,
+          -0.012260576189391638
+        ]
+      }
+    },
+    {
+      "dataset": "METR-LA",
+      "model": "gwn",
+      "curve_count": 25,
+      "common_window_horizon_pairs_min": 981,
+      "common_window_horizon_pairs_max": 981,
+      "native": {
+        "model_slope": 0.19368040111320273,
+        "model_ci": [
+          0.19016333171055969,
+          0.19749338425285673
+        ],
+        "persistence_slope": 0.20583259195458045,
+        "persistence_ci": [
+          0.20458092402174075,
+          0.20717399244566578
+        ],
+        "model_minus_persistence": -0.012152190841377737,
+        "model_minus_persistence_ci": [
+          -0.015825353006537222,
+          -0.008354459620723622
+        ]
+      },
+      "common_timestamp": {
+        "model_slope": 0.19628726685364806,
+        "model_ci": [
+          0.19275416765304879,
+          0.19999942900594495
+        ],
+        "persistence_slope": 0.21014213685639557,
+        "persistence_ci": [
+          0.20762121996458927,
+          0.21266305374820182
+        ],
+        "model_minus_persistence": -0.013854870002747465,
+        "model_minus_persistence_ci": [
+          -0.01694402317291494,
+          -0.010802122378891112
+        ]
+      }
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model": "dcrnn",
+      "curve_count": 25,
+      "common_window_horizon_pairs_min": 31227,
+      "common_window_horizon_pairs_max": 31227,
+      "native": {
+        "model_slope": 0.18058891704940178,
+        "model_ci": [
+          0.17846874197257057,
+          0.18231665392692173
+        ],
+        "persistence_slope": 0.16763413453123835,
+        "persistence_ci": [
+          0.16690987030479326,
+          0.16850449522315247
+        ],
+        "model_minus_persistence": 0.012954782518163389,
+        "model_minus_persistence_ci": [
+          0.011266926326790697,
+          0.01435164414287596
+        ]
+      },
+      "common_timestamp": {
+        "model_slope": 0.18059128120570342,
+        "model_ci": [
+          0.17856140831208722,
+          0.1823212742078496
+        ],
+        "persistence_slope": 0.1676368451652408,
+        "persistence_ci": [
+          0.1669038088351178,
+          0.16850714417955764
+        ],
+        "model_minus_persistence": 0.012954436040462623,
+        "model_minus_persistence_ci": [
+          0.011249613193132984,
+          0.014330234848623006
+        ]
+      }
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model": "gwn",
+      "curve_count": 25,
+      "common_window_horizon_pairs_min": 31227,
+      "common_window_horizon_pairs_max": 31227,
+      "native": {
+        "model_slope": 0.16373394390962617,
+        "model_ci": [
+          0.15592175664227298,
+          0.17106023517892152
+        ],
+        "persistence_slope": 0.16763413453123835,
+        "persistence_ci": [
+          0.16690987030479326,
+          0.16843895297317119
+        ],
+        "model_minus_persistence": -0.0039001906216121827,
+        "model_minus_persistence_ci": [
+          -0.011884635733060358,
+          0.0032641895552721054
+        ]
+      },
+      "common_timestamp": {
+        "model_slope": 0.16373643979811375,
+        "model_ci": [
+          0.1559366132531665,
+          0.17091742138871752
+        ],
+        "persistence_slope": 0.1676368451652408,
+        "persistence_ci": [
+          0.16691232877214085,
+          0.168441611999449
+        ],
+        "model_minus_persistence": -0.003900405367127039,
+        "model_minus_persistence_ci": [
+          -0.011417585901787174,
+          0.003322198714228217
+        ]
+      }
+    }
+  ]
+}

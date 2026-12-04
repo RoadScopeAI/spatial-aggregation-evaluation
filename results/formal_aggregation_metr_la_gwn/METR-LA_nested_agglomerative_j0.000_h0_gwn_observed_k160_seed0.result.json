@@ -1,0 +1,20 @@
+{
+  "aggregation": "mean",
+  "best_epoch": 39,
+  "dataset": "METR-LA",
+  "graph_variant": "observed",
+  "historical_mean_mae_equal": 7.229441539611906,
+  "model_kind": "gwn",
+  "node_std_relative_mae": 0.30516647163744104,
+  "partition_id": "nested_agglomerative_j0.000_h0",
+  "persistence_mae_equal": 3.0725071256067324,
+  "persistence_relative_mae": 0.9070640447895885,
+  "pooled_std_relative_mae": 0.22533153611589163,
+  "raw_mae_equal": 2.786960740997675,
+  "raw_mae_size_weighted": 2.7344882940824946,
+  "seasonal_naive_mae_equal": 5.668616485933043,
+  "stopped_epoch": 59,
+  "support_count": 160,
+  "train_wall_time_sec": 552.9754285402596,
+  "training_seed": 0
+}

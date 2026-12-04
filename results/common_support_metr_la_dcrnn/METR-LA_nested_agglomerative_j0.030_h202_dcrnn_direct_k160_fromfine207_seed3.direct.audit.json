@@ -1,0 +1,25 @@
+{
+  "best_epoch": 245,
+  "graph": {
+    "connected_components": 2,
+    "density_without_diagonal": 0.03372641509433962,
+    "largest_component_diameter": 13,
+    "mean_nonzero_degree": 5.3625,
+    "mean_weighted_degree": 0.7031634108221624,
+    "nodes": 160,
+    "nonzero_edges": 858
+  },
+  "parameters": {
+    "explicit_node_dependent_parameters": 0,
+    "total_trainable_parameters": 172481
+  },
+  "profile": {
+    "forward_flops": 178189762560,
+    "forward_wall_time_sec": 0.2626367099583149,
+    "peak_cuda_memory_bytes": 199279616,
+    "profile_batch_size": 256
+  },
+  "stopped_epoch": 265,
+  "train_validation_gap": -0.009672332022871266,
+  "train_wall_time_sec": 1717.61109572649
+}

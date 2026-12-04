@@ -1,0 +1,38 @@
+{
+  "model": "adaptive-augmented GWN",
+  "inference": "5,000-replicate crossed target-set x training-seed intervals per dataset.",
+  "summaries": [
+    {
+      "dataset": "METR-LA",
+      "parameter_match_groups": 200,
+      "adaptive_note": "Both variants retain adaptive parameters; graph-off suppresses adaptive output and uses zero explicit adjacency.",
+      "trend_pp_per_log_node": 0.018267016796249275,
+      "trend_ci": [
+        0.011682492984700579,
+        0.02597331465649644
+      ],
+      "positive_curve_fraction": 0.95,
+      "full_uplift": 0.07757765008244831,
+      "full_uplift_ci": [
+        0.06460504034988374,
+        0.08817897340294065
+      ]
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "parameter_match_groups": 200,
+      "adaptive_note": "Both variants retain adaptive parameters; graph-off suppresses adaptive output and uses zero explicit adjacency.",
+      "trend_pp_per_log_node": 0.011315895401805321,
+      "trend_ci": [
+        0.003748845270908419,
+        0.018082040045776657
+      ],
+      "positive_curve_fraction": 0.725,
+      "full_uplift": 0.023871355470421303,
+      "full_uplift_ci": [
+        0.0040945070584080595,
+        0.043182561847245324
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5956 @@
+{
+  "analysis_type": "matched_flow_operator_metric_matrix",
+  "metrics": {
+    "historical_mean_mae_equal": {
+      "analysis_type": "matched_flow_operator_slope_contrast",
+      "cube_shape": [
+        5,
+        5,
+        5
+      ],
+      "estimand_definitions": {
+        "mean_slope": "mean complete-curve slope of log(mean-target metric) versus log(support count)",
+        "paired_sum_minus_mean_slope": "mean complete-curve slope of log(sum-target metric / mean-target metric) versus log(support count), algebraically equal to the paired sum-slope minus mean-slope",
+        "sum_slope": "mean complete-curve slope of log(sum-target metric) versus log(support count)"
+      },
+      "mean_slope": {
+        "ci_high": 0.07046775792729072,
+        "ci_low": 0.06832228258557672,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.06885905520103347,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.06885905520103347,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.06885905520103347,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.06885905520103347,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.06885905520103347,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.06772361165655726,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.06772361165655726,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.06772361165655726,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.06772361165655726,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.06772361165655726,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.06958152275717841,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.06958152275717841,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.06958152275717841,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.06958152275717841,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.06958152275717841,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.07154022641146225,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.07154022641146225,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.07154022641146225,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.07154022641146225,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.07154022641146225,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.0687915971141157,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.0687915971141157,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.0687915971141157,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.0687915971141157,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.0687915971141157,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": 0.07154022641146225,
+        "curve_slope_mean": 0.06929920262806942,
+        "curve_slope_minimum": 0.06772361165655726,
+        "curve_slope_std": 0.0012938775925702354,
+        "curve_slopes": [
+          0.06885905520103347,
+          0.06885905520103347,
+          0.06885905520103347,
+          0.06885905520103347,
+          0.06885905520103347,
+          0.06772361165655726,
+          0.06772361165655726,
+          0.06772361165655726,
+          0.06772361165655726,
+          0.06772361165655726,
+          0.06958152275717841,
+          0.06958152275717841,
+          0.06958152275717841,
+          0.06958152275717841,
+          0.06958152275717841,
+          0.07154022641146225,
+          0.07154022641146225,
+          0.07154022641146225,
+          0.07154022641146225,
+          0.07154022641146225,
+          0.0687915971141157,
+          0.0687915971141157,
+          0.0687915971141157,
+          0.0687915971141157,
+          0.0687915971141157
+        ],
+        "estimate": 0.06929920262806942,
+        "leave_one_hierarchy_out": [
+          0.06940923948482842,
+          0.06969310037094748,
+          0.06922862259579218,
+          0.06873894668222122,
+          0.06942610400655784
+        ],
+        "leave_one_seed_out": [
+          0.06929920262806943,
+          0.06929920262806943,
+          0.06929920262806943,
+          0.06929920262806943,
+          0.06929920262806943
+        ],
+        "leave_one_support_out": [
+          0.07680802975173663,
+          0.07278562606405084,
+          0.06926823650055586,
+          0.08235969622616711,
+          0.03231162160752249
+        ]
+      },
+      "metric": "historical_mean_mae_equal",
+      "n_bootstrap": 5000,
+      "paired_sum_minus_mean_slope": {
+        "ci_high": -1.0449057125285606,
+        "ci_low": -1.0470107236804242,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -1.04543041800012,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -1.04543041800012,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -1.04543041800012,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -1.04543041800012,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -1.04543041800012,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -1.044352684944683,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -1.044352684944683,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -1.044352684944683,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -1.044352684944683,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -1.044352684944683,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -1.04615094103904,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -1.04615094103904,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -1.04615094103904,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -1.04615094103904,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -1.04615094103904,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -1.0481012112107622,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -1.0481012112107622,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -1.0481012112107622,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -1.0481012112107622,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -1.0481012112107622,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -1.0453195667697142,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -1.0453195667697142,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -1.0453195667697142,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -1.0453195667697142,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -1.0453195667697142,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": -1.044352684944683,
+        "curve_slope_mean": -1.0458709643928636,
+        "curve_slope_minimum": -1.0481012112107622,
+        "curve_slope_std": 0.0012792967417762646,
+        "curve_slopes": [
+          -1.04543041800012,
+          -1.04543041800012,
+          -1.04543041800012,
+          -1.04543041800012,
+          -1.04543041800012,
+          -1.044352684944683,
+          -1.044352684944683,
+          -1.044352684944683,
+          -1.044352684944683,
+          -1.044352684944683,
+          -1.04615094103904,
+          -1.04615094103904,
+          -1.04615094103904,
+          -1.04615094103904,
+          -1.04615094103904,
+          -1.0481012112107622,
+          -1.0481012112107622,
+          -1.0481012112107622,
+          -1.0481012112107622,
+          -1.0481012112107622,
+          -1.0453195667697142,
+          -1.0453195667697142,
+          -1.0453195667697142,
+          -1.0453195667697142,
+          -1.0453195667697142
+        ],
+        "estimate": -1.0458709643928636,
+        "leave_one_hierarchy_out": [
+          -1.0459811009910496,
+          -1.0462505342549089,
+          -1.0458009702313196,
+          -1.045313402688389,
+          -1.0460088137986514
+        ],
+        "leave_one_seed_out": [
+          -1.0458709643928636,
+          -1.0458709643928636,
+          -1.0458709643928636,
+          -1.0458709643928636,
+          -1.0458709643928636
+        ],
+        "leave_one_support_out": [
+          -1.0580546719260142,
+          -1.0481335720128278,
+          -1.045829832680123,
+          -1.0589097952814672,
+          -1.0062486267931596
+        ]
+      },
+      "partitions": [
+        "nested_agglomerative_j0.000_h0",
+        "nested_agglomerative_j0.030_h101",
+        "nested_agglomerative_j0.030_h202",
+        "nested_agglomerative_j0.030_h303",
+        "nested_agglomerative_j0.030_h404"
+      ],
+      "random_seed": 1880,
+      "random_seeds": {
+        "mean": 1881,
+        "paired": 1882,
+        "sum": 1880
+      },
+      "semantic_boundary": "sum is a detector-total target and mean is mean detector-flow intensity; neither is claimed to be a deduplicated conservation-aware regional inflow.",
+      "sum_slope": {
+        "ci_high": -0.9765449380095482,
+        "ci_low": -0.976603913492552,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.9765713627990859,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.9765713627990859,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.9765713627990859,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.9765713627990859,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.9765713627990859,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.9766290732881253,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.9766290732881253,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.9766290732881253,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.9766290732881253,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.9766290732881253,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.9765694182818605,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.9765694182818605,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.9765694182818605,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.9765694182818605,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.9765694182818605,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.9765609847992992,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.9765609847992992,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.9765609847992992,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.9765609847992992,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.9765609847992992,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.9765279696555984,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.9765279696555984,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.9765279696555984,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.9765279696555984,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.9765279696555984,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": -0.9765279696555984,
+        "curve_slope_mean": -0.976571761764794,
+        "curve_slope_minimum": -0.9766290732881253,
+        "curve_slope_std": 3.3304634329445556e-05,
+        "curve_slopes": [
+          -0.9765713627990859,
+          -0.9765713627990859,
+          -0.9765713627990859,
+          -0.9765713627990859,
+          -0.9765713627990859,
+          -0.9766290732881253,
+          -0.9766290732881253,
+          -0.9766290732881253,
+          -0.9766290732881253,
+          -0.9766290732881253,
+          -0.9765694182818605,
+          -0.9765694182818605,
+          -0.9765694182818605,
+          -0.9765694182818605,
+          -0.9765694182818605,
+          -0.9765609847992992,
+          -0.9765609847992992,
+          -0.9765609847992992,
+          -0.9765609847992992,
+          -0.9765609847992992,
+          -0.9765279696555984,
+          -0.9765279696555984,
+          -0.9765279696555984,
+          -0.9765279696555984,
+          -0.9765279696555984
+        ],
+        "estimate": -0.976571761764794,
+        "leave_one_hierarchy_out": [
+          -0.9765718615062211,
+          -0.9765574338839611,
+          -0.9765723476355272,
+          -0.9765744560061677,
+          -0.9765827097920926
+        ],
+        "leave_one_seed_out": [
+          -0.976571761764794,
+          -0.976571761764794,
+          -0.976571761764794,
+          -0.976571761764794,
+          -0.976571761764794
+        ],
+        "leave_one_support_out": [
+          -0.9812466421742778,
+          -0.9753479459487765,
+          -0.9765615961795675,
+          -0.9765500990553001,
+          -0.9739370051856366
+        ]
+      },
+      "supports": [
+        307,
+        160,
+        80,
+        40,
+        20
+      ],
+      "training_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "persistence_mae_equal": {
+      "analysis_type": "matched_flow_operator_slope_contrast",
+      "cube_shape": [
+        5,
+        5,
+        5
+      ],
+      "estimand_definitions": {
+        "mean_slope": "mean complete-curve slope of log(mean-target metric) versus log(support count)",
+        "paired_sum_minus_mean_slope": "mean complete-curve slope of log(sum-target metric / mean-target metric) versus log(support count), algebraically equal to the paired sum-slope minus mean-slope",
+        "sum_slope": "mean complete-curve slope of log(sum-target metric) versus log(support count)"
+      },
+      "mean_slope": {
+        "ci_high": 0.2921765602145188,
+        "ci_low": 0.28984919246383073,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.2905112978569895,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.2905112978569895,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.2905112978569895,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.2905112978569895,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.2905112978569895,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.28922653577336227,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.28922653577336227,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.28922653577336227,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.28922653577336227,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.28922653577336227,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.2904756569822201,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.2904756569822201,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.2904756569822201,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.2904756569822201,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.2904756569822201,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.29329861541112806,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.29329861541112806,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.29329861541112806,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.29329861541112806,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.29329861541112806,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.2910906980168466,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.2910906980168466,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.2910906980168466,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.2910906980168466,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.2910906980168466,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": 0.29329861541112806,
+        "curve_slope_mean": 0.2909205608081093,
+        "curve_slope_minimum": 0.28922653577336227,
+        "curve_slope_std": 0.0013631494446482702,
+        "curve_slopes": [
+          0.2905112978569895,
+          0.2905112978569895,
+          0.2905112978569895,
+          0.2905112978569895,
+          0.2905112978569895,
+          0.28922653577336227,
+          0.28922653577336227,
+          0.28922653577336227,
+          0.28922653577336227,
+          0.28922653577336227,
+          0.2904756569822201,
+          0.2904756569822201,
+          0.2904756569822201,
+          0.2904756569822201,
+          0.2904756569822201,
+          0.29329861541112806,
+          0.29329861541112806,
+          0.29329861541112806,
+          0.29329861541112806,
+          0.29329861541112806,
+          0.2910906980168466,
+          0.2910906980168466,
+          0.2910906980168466,
+          0.2910906980168466,
+          0.2910906980168466
+        ],
+        "estimate": 0.2909205608081093,
+        "leave_one_hierarchy_out": [
+          0.29102287654588926,
+          0.29134406706679605,
+          0.29103178676458163,
+          0.2903260471573546,
+          0.29087802650592504
+        ],
+        "leave_one_seed_out": [
+          0.2909205608081093,
+          0.2909205608081093,
+          0.2909205608081093,
+          0.2909205608081093,
+          0.2909205608081093
+        ],
+        "leave_one_support_out": [
+          0.3156828427540145,
+          0.2859876345239424,
+          0.2908101641308406,
+          0.28464061208497105,
+          0.285274060371546
+        ]
+      },
+      "metric": "persistence_mae_equal",
+      "n_bootstrap": 5000,
+      "paired_sum_minus_mean_slope": {
+        "ci_high": -0.9332950639559237,
+        "ci_low": -0.9348808631853973,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.9338614762087584,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.9338614762087584,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.9338614762087584,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.9338614762087584,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.9338614762087584,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.9329174557873672,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.9329174557873672,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.9329174557873672,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.9329174557873672,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.9329174557873672,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.9336048053803914,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.9336048053803914,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.9336048053803914,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.9336048053803914,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.9336048053803914,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.9356460114459453,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.9356460114459453,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.9356460114459453,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.9356460114459453,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.9356460114459453,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.9339398277431221,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.9339398277431221,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.9339398277431221,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.9339398277431221,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.9339398277431221,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": -0.9329174557873672,
+        "curve_slope_mean": -0.9339939153131168,
+        "curve_slope_minimum": -0.9356460114459453,
+        "curve_slope_std": 0.0009196986444868667,
+        "curve_slopes": [
+          -0.9338614762087584,
+          -0.9338614762087584,
+          -0.9338614762087584,
+          -0.9338614762087584,
+          -0.9338614762087584,
+          -0.9329174557873672,
+          -0.9329174557873672,
+          -0.9329174557873672,
+          -0.9329174557873672,
+          -0.9329174557873672,
+          -0.9336048053803914,
+          -0.9336048053803914,
+          -0.9336048053803914,
+          -0.9336048053803914,
+          -0.9336048053803914,
+          -0.9356460114459453,
+          -0.9356460114459453,
+          -0.9356460114459453,
+          -0.9356460114459453,
+          -0.9356460114459453,
+          -0.9339398277431221,
+          -0.9339398277431221,
+          -0.9339398277431221,
+          -0.9339398277431221,
+          -0.9339398277431221
+        ],
+        "estimate": -0.9339939153131168,
+        "leave_one_hierarchy_out": [
+          -0.9340270250892063,
+          -0.9342630301945543,
+          -0.9340911927962982,
+          -0.9335808912799097,
+          -0.9340074372056156
+        ],
+        "leave_one_seed_out": [
+          -0.9339939153131167,
+          -0.9339939153131167,
+          -0.9339939153131167,
+          -0.9339939153131167,
+          -0.9339939153131167
+        ],
+        "leave_one_support_out": [
+          -0.9830558363667766,
+          -0.9225285579833709,
+          -0.9338230445384932,
+          -0.9256629180307754,
+          -0.9184021924866673
+        ]
+      },
+      "partitions": [
+        "nested_agglomerative_j0.000_h0",
+        "nested_agglomerative_j0.030_h101",
+        "nested_agglomerative_j0.030_h202",
+        "nested_agglomerative_j0.030_h303",
+        "nested_agglomerative_j0.030_h404"
+      ],
+      "random_seed": 1870,
+      "random_seeds": {
+        "mean": 1871,
+        "paired": 1872,
+        "sum": 1870
+      },
+      "semantic_boundary": "sum is a detector-total target and mean is mean detector-flow intensity; neither is claimed to be a deduplicated conservation-aware regional inflow.",
+      "sum_slope": {
+        "ci_high": -0.6426600969801588,
+        "ci_low": -0.6434544136240116,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.6433501783517688,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.6433501783517688,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.6433501783517688,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.6433501783517688,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.6433501783517688,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.6436909200140045,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.6436909200140045,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.6436909200140045,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.6436909200140045,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.6436909200140045,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.6431291483981713,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.6431291483981713,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.6431291483981713,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.6431291483981713,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.6431291483981713,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.6423473960348173,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.6423473960348173,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.6423473960348173,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.6423473960348173,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.6423473960348173,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.6428491297262758,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.6428491297262758,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.6428491297262758,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.6428491297262758,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.6428491297262758,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": -0.6423473960348173,
+        "curve_slope_mean": -0.6430733545050076,
+        "curve_slope_minimum": -0.6436909200140045,
+        "curve_slope_std": 0.00046512185016200816,
+        "curve_slopes": [
+          -0.6433501783517688,
+          -0.6433501783517688,
+          -0.6433501783517688,
+          -0.6433501783517688,
+          -0.6433501783517688,
+          -0.6436909200140045,
+          -0.6436909200140045,
+          -0.6436909200140045,
+          -0.6436909200140045,
+          -0.6436909200140045,
+          -0.6431291483981713,
+          -0.6431291483981713,
+          -0.6431291483981713,
+          -0.6431291483981713,
+          -0.6431291483981713,
+          -0.6423473960348173,
+          -0.6423473960348173,
+          -0.6423473960348173,
+          -0.6423473960348173,
+          -0.6423473960348173,
+          -0.6428491297262758,
+          -0.6428491297262758,
+          -0.6428491297262758,
+          -0.6428491297262758,
+          -0.6428491297262758
+        ],
+        "estimate": -0.6430733545050076,
+        "leave_one_hierarchy_out": [
+          -0.6430041485433172,
+          -0.6429189631277583,
+          -0.6430594060317165,
+          -0.6432548441225551,
+          -0.6431294106996903
+        ],
+        "leave_one_seed_out": [
+          -0.6430733545050076,
+          -0.6430733545050076,
+          -0.6430733545050076,
+          -0.6430733545050076,
+          -0.6430733545050076
+        ],
+        "leave_one_support_out": [
+          -0.6673729936127615,
+          -0.6365409234594283,
+          -0.6430128804076525,
+          -0.641022305945804,
+          -0.6331281321151215
+        ]
+      },
+      "supports": [
+        307,
+        160,
+        80,
+        40,
+        20
+      ],
+      "training_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "persistence_relative_mae": {
+      "analysis_type": "matched_flow_operator_slope_contrast",
+      "cube_shape": [
+        5,
+        5,
+        5
+      ],
+      "estimand_definitions": {
+        "mean_slope": "mean complete-curve slope of log(mean-target metric) versus log(support count)",
+        "paired_sum_minus_mean_slope": "mean complete-curve slope of log(sum-target metric / mean-target metric) versus log(support count), algebraically equal to the paired sum-slope minus mean-slope",
+        "sum_slope": "mean complete-curve slope of log(sum-target metric) versus log(support count)"
+      },
+      "mean_slope": {
+        "ci_high": -0.01477726141952414,
+        "ci_low": -0.017358500277763336,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.014777334307827565,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.015075048226825323,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.018410273288313676,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.015377947639789957,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.017126805734713972,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.014921317041673635,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.01418721879766952,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.01798520350793337,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.015148150638740839,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.017075875242415738,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.015153284212100925,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.0134206786732466,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.018337623700153415,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.015298564330554171,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.01737568456402848,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.015091469724532578,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.014033850245434224,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.01856499897193615,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.015174493380622543,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.017255758616710803,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.014828594027801572,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.015422758644916348,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.018343760577264372,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.015057081717571622,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.01705992553323514,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": -0.0134206786732466,
+        "curve_slope_mean": -0.016020148053840503,
+        "curve_slope_minimum": -0.01856499897193615,
+        "curve_slope_std": 0.0015550862823791563,
+        "curve_slopes": [
+          -0.014777334307827565,
+          -0.015075048226825323,
+          -0.018410273288313676,
+          -0.015377947639789957,
+          -0.017126805734713972,
+          -0.014921317041673635,
+          -0.01418721879766952,
+          -0.01798520350793337,
+          -0.015148150638740839,
+          -0.017075875242415738,
+          -0.015153284212100925,
+          -0.0134206786732466,
+          -0.018337623700153415,
+          -0.015298564330554171,
+          -0.01737568456402848,
+          -0.015091469724532578,
+          -0.014033850245434224,
+          -0.01856499897193615,
+          -0.015174493380622543,
+          -0.017255758616710803,
+          -0.014828594027801572,
+          -0.015422758644916348,
+          -0.018343760577264372,
+          -0.015057081717571622,
+          -0.01705992553323514
+        ],
+        "estimate": -0.016020148053840503,
+        "leave_one_hierarchy_out": [
+          -0.015986814607427104,
+          -0.016059296805878972,
+          -0.016045893293296448,
+          -0.016019156520338813,
+          -0.015989579042261177
+        ],
+        "leave_one_seed_out": [
+          -0.016286585101603815,
+          -0.016418207337896028,
+          -0.015443092065020578,
+          -0.01622237318193667,
+          -0.01573048258274542
+        ],
+        "leave_one_support_out": [
+          -0.015056732151226358,
+          -0.01561129239697136,
+          -0.016026614658868555,
+          -0.014926874723405335,
+          -0.0196614288912362
+        ]
+      },
+      "metric": "persistence_relative_mae",
+      "n_bootstrap": 5000,
+      "paired_sum_minus_mean_slope": {
+        "ci_high": 0.0036792332306469808,
+        "ci_low": -0.0012272149853731313,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.004906947500549713,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.003536356494273015,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.00299805476415922,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.0008694479862600634,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.0006785501746016075,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.0048020875496944115,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.003957551613287234,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.0028192830964139212,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.000940125743262607,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.0007666843392134657,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.004735387035010253,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.004357569912402654,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.0029352747026431263,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.0008515463540774751,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.0008180493111693625,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.004965984570768568,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.00425645390342865,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.0028510542983861413,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.0015050913536631002,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.0005634014260527007,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.005026737479926787,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.0034375112025615256,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.0028726978710216108,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.001414909075287184,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.0005768698555314063,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": 0.005026737479926787,
+        "curve_slope_mean": 0.0012673515174104275,
+        "curve_slope_minimum": -0.00299805476415922,
+        "curve_slope_std": 0.002939389400494092,
+        "curve_slopes": [
+          0.004906947500549713,
+          0.003536356494273015,
+          -0.00299805476415922,
+          0.0008694479862600634,
+          -0.0006785501746016075,
+          0.0048020875496944115,
+          0.003957551613287234,
+          -0.0028192830964139212,
+          0.000940125743262607,
+          -0.0007666843392134657,
+          0.004735387035010253,
+          0.004357569912402654,
+          -0.0029352747026431263,
+          0.0008515463540774751,
+          -0.0008180493111693625,
+          0.004965984570768568,
+          0.00425645390342865,
+          -0.0028510542983861413,
+          0.0015050913536631002,
+          -0.0005634014260527007,
+          0.005026737479926787,
+          0.0034375112025615256,
+          -0.0028726978710216108,
+          0.001414909075287184,
+          -0.0005768698555314063
+        ],
+        "estimate": 0.0012673515174104275,
+        "leave_one_hierarchy_out": [
+          0.0013023820446469358,
+          0.001278499523232191,
+          0.0012746304323791396,
+          0.0012185356915919603,
+          0.00126270989520191
+        ],
+        "leave_one_seed_out": [
+          0.00036233218996554724,
+          0.00060691724046538,
+          0.0023080076333942354,
+          0.0013051333711355127,
+          0.0017543671520914613
+        ],
+        "leave_one_support_out": [
+          0.007898863717737785,
+          -0.0009110758437811235,
+          0.0012489950457903432,
+          -0.0007929051428455029,
+          0.0019108129250969574
+        ]
+      },
+      "partitions": [
+        "nested_agglomerative_j0.000_h0",
+        "nested_agglomerative_j0.030_h101",
+        "nested_agglomerative_j0.030_h202",
+        "nested_agglomerative_j0.030_h303",
+        "nested_agglomerative_j0.030_h404"
+      ],
+      "random_seed": 1900,
+      "random_seeds": {
+        "mean": 1901,
+        "paired": 1902,
+        "sum": 1900
+      },
+      "semantic_boundary": "sum is a detector-total target and mean is mean detector-flow intensity; neither is claimed to be a deduplicated conservation-aware regional inflow.",
+      "sum_slope": {
+        "ci_high": -0.011025034539260596,
+        "ci_low": -0.01846034421181468,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.009870386807277847,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.011538691732552309,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.021408328052472902,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.014508499653529908,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.017805355909315562,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.010119229491979208,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.010229667184382268,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.020804486604347333,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.01420802489547825,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.01784255958162917,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.010417897177090664,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.00906310876084395,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.021272898402796545,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.01444701797647671,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.018193733875197838,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.010125485153763984,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.009777396342005579,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.021416053270322286,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.01366940202695947,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.01781916004276349,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.009801856547874802,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.011985247442354826,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.021216458448286013,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.013642172642284463,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.01763679538876653,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": -0.00906310876084395,
+        "curve_slope_mean": -0.014752796536430078,
+        "curve_slope_minimum": -0.021416053270322286,
+        "curve_slope_std": 0.0044087479841425255,
+        "curve_slopes": [
+          -0.009870386807277847,
+          -0.011538691732552309,
+          -0.021408328052472902,
+          -0.014508499653529908,
+          -0.017805355909315562,
+          -0.010119229491979208,
+          -0.010229667184382268,
+          -0.020804486604347333,
+          -0.01420802489547825,
+          -0.01784255958162917,
+          -0.010417897177090664,
+          -0.00906310876084395,
+          -0.021272898402796545,
+          -0.01444701797647671,
+          -0.018193733875197838,
+          -0.010125485153763984,
+          -0.009777396342005579,
+          -0.021416053270322286,
+          -0.01366940202695947,
+          -0.01781916004276349,
+          -0.009801856547874802,
+          -0.011985247442354826,
+          -0.021216458448286013,
+          -0.013642172642284463,
+          -0.01763679538876653
+        ],
+        "estimate": -0.014752796536430078,
+        "leave_one_hierarchy_out": [
+          -0.01468443256278017,
+          -0.014780797282646784,
+          -0.014771262860917312,
+          -0.014800620828746853,
+          -0.014726869147059266
+        ],
+        "leave_one_seed_out": [
+          -0.01592425291163827,
+          -0.015811290097430646,
+          -0.01313508443162634,
+          -0.014917239810801158,
+          -0.013976115430653965
+        ],
+        "leave_one_support_out": [
+          -0.007157868433488578,
+          -0.01652236824075248,
+          -0.014777619613078214,
+          -0.015719779866250838,
+          -0.017750615966139246
+        ]
+      },
+      "supports": [
+        307,
+        160,
+        80,
+        40,
+        20
+      ],
+      "training_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "pooled_iqr_relative_mae": {
+      "analysis_type": "matched_flow_operator_slope_contrast",
+      "cube_shape": [
+        5,
+        5,
+        5
+      ],
+      "estimand_definitions": {
+        "mean_slope": "mean complete-curve slope of log(mean-target metric) versus log(support count)",
+        "paired_sum_minus_mean_slope": "mean complete-curve slope of log(sum-target metric / mean-target metric) versus log(support count), algebraically equal to the paired sum-slope minus mean-slope",
+        "sum_slope": "mean complete-curve slope of log(sum-target metric) versus log(support count)"
+      },
+      "mean_slope": {
+        "ci_high": 0.20929853861288825,
+        "ci_low": 0.20651098859267653,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.20935494213197336,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.20905722821297554,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.20572200315148667,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.20875432880001057,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.20700547070508624,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.20931076989947908,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.21004486814348317,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.20624688343321934,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.20908393630241168,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.2071562116987372,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.20807264504643466,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.2098052505852892,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.20488830555838228,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.20792736492798128,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.20585024469450747,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.20824108558854013,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.20929870506763873,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.20476755634113666,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.2081580619324506,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.20607679669636175,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.21021705475180202,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.2096228901346872,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.20670188820233956,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.20998856706203214,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.2079857232463686,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": 0.21021705475180202,
+        "curve_slope_mean": 0.20797355129259262,
+        "curve_slope_minimum": 0.20476755634113666,
+        "curve_slope_std": 0.0016736053523499965,
+        "curve_slopes": [
+          0.20935494213197336,
+          0.20905722821297554,
+          0.20572200315148667,
+          0.20875432880001057,
+          0.20700547070508624,
+          0.20931076989947908,
+          0.21004486814348317,
+          0.20624688343321934,
+          0.20908393630241168,
+          0.2071562116987372,
+          0.20807264504643466,
+          0.2098052505852892,
+          0.20488830555838228,
+          0.20792736492798128,
+          0.20585024469450747,
+          0.20824108558854013,
+          0.20929870506763873,
+          0.20476755634113666,
+          0.2081580619324506,
+          0.20607679669636175,
+          0.21021705475180202,
+          0.2096228901346872,
+          0.20670188820233956,
+          0.20998856706203214,
+          0.2079857232463686
+        ],
+        "estimate": 0.20797355129259262,
+        "leave_one_hierarchy_out": [
+          0.20797224046566415,
+          0.20787480564187422,
+          0.208139748575111,
+          0.20813982883443435,
+          0.20774113294587931
+        ],
+        "leave_one_seed_out": [
+          0.2077071142448293,
+          0.20757549200853703,
+          0.20855060728141256,
+          0.20777132616449645,
+          0.2082632167636877
+        ],
+        "leave_one_support_out": [
+          0.22846333117671885,
+          0.20228570621932648,
+          0.2078505527352749,
+          0.1921331399399192,
+          0.2250438751587524
+        ]
+      },
+      "metric": "pooled_iqr_relative_mae",
+      "n_bootstrap": 5000,
+      "paired_sum_minus_mean_slope": {
+        "ci_high": 0.015324243165530247,
+        "ci_low": 0.009618605266401842,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.01719612755108925,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.015825536544812457,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.0092911252863803,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.013158628036799567,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.011610629875937946,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.01514900373518335,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.01430446779877611,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.007527633089075033,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.011287041928751481,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.009580231846275473,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.013615695908659322,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.013237878786051715,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.005945034171005984,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.009731855227726571,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.00806225956247975,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.017003375816475402,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.01629384514913542,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.00918633694732066,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.013542482599369911,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.011473989819654112,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.017791624524246156,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.016202398246880877,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.009892189173297768,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.014179796119606597,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.012188017188788003,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": 0.017791624524246156,
+        "curve_slope_mean": 0.012531088197351166,
+        "curve_slope_minimum": 0.005945034171005984,
+        "curve_slope_std": 0.0032973449001318894,
+        "curve_slopes": [
+          0.01719612755108925,
+          0.015825536544812457,
+          0.0092911252863803,
+          0.013158628036799567,
+          0.011610629875937946,
+          0.01514900373518335,
+          0.01430446779877611,
+          0.007527633089075033,
+          0.011287041928751481,
+          0.009580231846275473,
+          0.013615695908659322,
+          0.013237878786051715,
+          0.005945034171005984,
+          0.009731855227726571,
+          0.00806225956247975,
+          0.017003375816475402,
+          0.01629384514913542,
+          0.00918633694732066,
+          0.013542482599369911,
+          0.011473989819654112,
+          0.017791624524246156,
+          0.016202398246880877,
+          0.009892189173297768,
+          0.014179796119606597,
+          0.012188017188788003
+        ],
+        "estimate": 0.012531088197351166,
+        "leave_one_hierarchy_out": [
+          0.012309757881937985,
+          0.012771441326785888,
+          0.013134224063892794,
+          0.012288858730091185,
+          0.01215115898404799
+        ],
+        "leave_one_seed_out": [
+          0.011626068869906287,
+          0.011870653920406132,
+          0.013571744313334974,
+          0.012568870051076254,
+          0.013018103832032196
+        ],
+        "leave_one_support_out": [
+          -0.00962989754791571,
+          -0.013592716761457492,
+          0.012954798342484121,
+          -0.009355882466162748,
+          0.11936380366604625
+        ]
+      },
+      "partitions": [
+        "nested_agglomerative_j0.000_h0",
+        "nested_agglomerative_j0.030_h101",
+        "nested_agglomerative_j0.030_h202",
+        "nested_agglomerative_j0.030_h303",
+        "nested_agglomerative_j0.030_h404"
+      ],
+      "random_seed": 1920,
+      "random_seeds": {
+        "mean": 1921,
+        "paired": 1922,
+        "sum": 1920
+      },
+      "semantic_boundary": "sum is a detector-total target and mean is mean detector-flow intensity; neither is claimed to be a deduplicated conservation-aware regional inflow.",
+      "sum_slope": {
+        "ci_high": 0.22437536722837487,
+        "ci_low": 0.21629793054343233,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.22655106968306243,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.2248827647577876,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.21501312843786727,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.22191295683680995,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.21861610058102443,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.22445977363466246,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.22434933594225945,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.21377451652229443,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.22037097823116358,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.21673644354501242,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.22168834095509407,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.2230431293713408,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.21083333972938825,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.2176592201557076,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.2139125042569872,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.22524446140501594,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.22559255021677396,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.21395389328845713,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.2217005445318198,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.21755078651601611,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.2280086792760485,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.22582528838156843,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.21659407737563685,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.22416836318163885,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.22017374043515636,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": 0.2280086792760485,
+        "curve_slope_mean": 0.22050463948994378,
+        "curve_slope_minimum": 0.21083333972938825,
+        "curve_slope_std": 0.004783510929500188,
+        "curve_slopes": [
+          0.22655106968306243,
+          0.2248827647577876,
+          0.21501312843786727,
+          0.22191295683680995,
+          0.21861610058102443,
+          0.22445977363466246,
+          0.22434933594225945,
+          0.21377451652229443,
+          0.22037097823116358,
+          0.21673644354501242,
+          0.22168834095509407,
+          0.2230431293713408,
+          0.21083333972938825,
+          0.2176592201557076,
+          0.2139125042569872,
+          0.22524446140501594,
+          0.22559255021677396,
+          0.21395389328845713,
+          0.2217005445318198,
+          0.21755078651601611,
+          0.2280086792760485,
+          0.22582528838156843,
+          0.21659407737563685,
+          0.22416836318163885,
+          0.22017374043515636
+        ],
+        "estimate": 0.22050463948994378,
+        "leave_one_hierarchy_out": [
+          0.22028199834760215,
+          0.2206462469686601,
+          0.22127397263900384,
+          0.22042868756452555,
+          0.21989229192992724
+        ],
+        "leave_one_seed_out": [
+          0.21933318311473554,
+          0.21944614592894318,
+          0.22212235159474752,
+          0.22034019621557271,
+          0.2212813205957199
+        ],
+        "leave_one_support_out": [
+          0.21883343362880317,
+          0.18869298945786894,
+          0.22080535107775906,
+          0.1827772574737565,
+          0.3444076788247986
+        ]
+      },
+      "supports": [
+        307,
+        160,
+        80,
+        40,
+        20
+      ],
+      "training_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "pooled_mad_relative_mae": {
+      "analysis_type": "matched_flow_operator_slope_contrast",
+      "cube_shape": [
+        5,
+        5,
+        5
+      ],
+      "estimand_definitions": {
+        "mean_slope": "mean complete-curve slope of log(mean-target metric) versus log(support count)",
+        "paired_sum_minus_mean_slope": "mean complete-curve slope of log(sum-target metric / mean-target metric) versus log(support count), algebraically equal to the paired sum-slope minus mean-slope",
+        "sum_slope": "mean complete-curve slope of log(sum-target metric) versus log(support count)"
+      },
+      "mean_slope": {
+        "ci_high": 0.22449821513601162,
+        "ci_low": 0.22176163494710385,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.22432911055634824,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.22403139663735072,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.22069617157586227,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.22372849722438623,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.22197963912946175,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.22465868748230364,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.22539278572630822,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.22159480101604412,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.22443185388523695,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.22250412928156157,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.22336254765371769,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.22509515319257206,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.22017820816566544,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.2232172675352644,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.22114014730178996,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.2235053496582715,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.22456296913737003,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.22003182041086816,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.22342232600218176,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.22134106076609328,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.22531810312520975,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.22472393850809494,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.22180293657574707,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.22508961543543987,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.22308677161977641,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": 0.22539278572630822,
+        "curve_slope_mean": 0.22316901150411703,
+        "curve_slope_minimum": 0.22003182041086816,
+        "curve_slope_std": 0.0016623804381815973,
+        "curve_slopes": [
+          0.22432911055634824,
+          0.22403139663735072,
+          0.22069617157586227,
+          0.22372849722438623,
+          0.22197963912946175,
+          0.22465868748230364,
+          0.22539278572630822,
+          0.22159480101604412,
+          0.22443185388523695,
+          0.22250412928156157,
+          0.22336254765371769,
+          0.22509515319257206,
+          0.22017820816566544,
+          0.2232172675352644,
+          0.22114014730178996,
+          0.2235053496582715,
+          0.22456296913737003,
+          0.22003182041086816,
+          0.22342232600218176,
+          0.22134106076609328,
+          0.22531810312520975,
+          0.22472393850809494,
+          0.22180293657574707,
+          0.22508961543543987,
+          0.22308677161977641
+        ],
+        "estimate": 0.22316901150411703,
+        "leave_one_hierarchy_out": [
+          0.22322302362397584,
+          0.2230321515105736,
+          0.2233115981876958,
+          0.22331808808140705,
+          0.22296019611693288
+        ],
+        "leave_one_seed_out": [
+          0.22290257445635375,
+          0.22277095222006152,
+          0.22374606749293696,
+          0.22296678637602083,
+          0.22345867697521218
+        ],
+        "leave_one_support_out": [
+          0.2433534480994983,
+          0.21597917581503276,
+          0.22305864063857492,
+          0.20498665018520978,
+          0.24732041851728068
+        ]
+      },
+      "metric": "pooled_mad_relative_mae",
+      "n_bootstrap": 5000,
+      "paired_sum_minus_mean_slope": {
+        "ci_high": -0.23232497436087005,
+        "ci_low": -0.23848913937333308,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.22934281140077364,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.23071340240705032,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.23724781366548267,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.23338031091506334,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.234928309075925,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.23150524033065406,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.2323497762670612,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.23912661097676238,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.23536720213708595,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.23707401221956187,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.2329325478107734,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.23331036493338098,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.2406032095484269,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.2368163884917063,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.23848598415695313,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.2354843279681111,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.23619385863545103,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.24330136683726591,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.2389452211852166,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.24101371396493232,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.2297622250847388,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.2313514513621041,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.23766166043568743,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.2333740534893786,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.23536583242019724,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": -0.22934281140077364,
+        "curve_slope_mean": -0.2354255078287898,
+        "curve_slope_minimum": -0.24330136683726591,
+        "curve_slope_std": 0.003657882926511716,
+        "curve_slopes": [
+          -0.22934281140077364,
+          -0.23071340240705032,
+          -0.23724781366548267,
+          -0.23338031091506334,
+          -0.234928309075925,
+          -0.23150524033065406,
+          -0.2323497762670612,
+          -0.23912661097676238,
+          -0.23536720213708595,
+          -0.23707401221956187,
+          -0.2329325478107734,
+          -0.23331036493338098,
+          -0.2406032095484269,
+          -0.2368163884917063,
+          -0.23848598415695313,
+          -0.2354843279681111,
+          -0.23619385863545103,
+          -0.24330136683726591,
+          -0.2389452211852166,
+          -0.24101371396493232,
+          -0.2297622250847388,
+          -0.2313514513621041,
+          -0.23766166043568743,
+          -0.2333740534893786,
+          -0.23536583242019724
+        ],
+        "estimate": -0.2354255078287898,
+        "leave_one_hierarchy_out": [
+          -0.2360012524127725,
+          -0.23551074268943095,
+          -0.23517446003892523,
+          -0.2345349603564384,
+          -0.23590612364638192
+        ],
+        "leave_one_seed_out": [
+          -0.23633052715623468,
+          -0.23608594210573486,
+          -0.23438485171280593,
+          -0.2353877259750647,
+          -0.23493849219410876
+        ],
+        "leave_one_support_out": [
+          -0.29437044462681333,
+          -0.25644453254420513,
+          -0.23505777919829818,
+          -0.2959615258474524,
+          -0.030867032829516507
+        ]
+      },
+      "partitions": [
+        "nested_agglomerative_j0.000_h0",
+        "nested_agglomerative_j0.030_h101",
+        "nested_agglomerative_j0.030_h202",
+        "nested_agglomerative_j0.030_h303",
+        "nested_agglomerative_j0.030_h404"
+      ],
+      "random_seed": 1930,
+      "random_seeds": {
+        "mean": 1931,
+        "paired": 1932,
+        "sum": 1930
+      },
+      "semantic_boundary": "sum is a detector-total target and mean is mean detector-flow intensity; neither is claimed to be a deduplicated conservation-aware regional inflow.",
+      "sum_slope": {
+        "ci_high": -0.008061633650842635,
+        "ci_low": -0.016728565135322435,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.005013700844425162,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.006682005769699811,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.016551642089620452,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.00965181369067712,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.012948669946463109,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.006846552848350312,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.006956990540753488,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.017531809960718417,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.010935348251849207,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.014569882938000264,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.009570000157055749,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.0082152117408089,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.020425001382761585,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.013599120956441734,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.01734583685516285,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.011978978309839315,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.01163088949808118,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.02326954642639805,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.01552289518303481,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.019672653198838982,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.00444412195952901,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.006627512854009229,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.01585872385994039,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.008284438053938812,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.012279060800421036,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": -0.00444412195952901,
+        "curve_slope_mean": -0.01225649632467276,
+        "curve_slope_minimum": -0.02326954642639805,
+        "curve_slope_std": 0.005116956159605825,
+        "curve_slopes": [
+          -0.005013700844425162,
+          -0.006682005769699811,
+          -0.016551642089620452,
+          -0.00965181369067712,
+          -0.012948669946463109,
+          -0.006846552848350312,
+          -0.006956990540753488,
+          -0.017531809960718417,
+          -0.010935348251849207,
+          -0.014569882938000264,
+          -0.009570000157055749,
+          -0.0082152117408089,
+          -0.020425001382761585,
+          -0.013599120956441734,
+          -0.01734583685516285,
+          -0.011978978309839315,
+          -0.01163088949808118,
+          -0.02326954642639805,
+          -0.01552289518303481,
+          -0.019672653198838982,
+          -0.00444412195952901,
+          -0.006627512854009229,
+          -0.01585872385994039,
+          -0.008284438053938812,
+          -0.012279060800421036
+        ],
+        "estimate": -0.01225649632467276,
+        "leave_one_hierarchy_out": [
+          -0.012778228788796664,
+          -0.012478591178857364,
+          -0.011862861851229407,
+          -0.011216872275031332,
+          -0.012945927529449026
+        ],
+        "leave_one_seed_out": [
+          -0.013427952699880969,
+          -0.013314989885673317,
+          -0.010638784219869003,
+          -0.012420939599043865,
+          -0.011479815218896636
+        ],
+        "leave_one_support_out": [
+          -0.05101699652731503,
+          -0.04046535672917242,
+          -0.01199913855972325,
+          -0.0909748756622425,
+          0.21645338568776423
+        ]
+      },
+      "supports": [
+        307,
+        160,
+        80,
+        40,
+        20
+      ],
+      "training_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "pooled_q05_q95_relative_mae": {
+      "analysis_type": "matched_flow_operator_slope_contrast",
+      "cube_shape": [
+        5,
+        5,
+        5
+      ],
+      "estimand_definitions": {
+        "mean_slope": "mean complete-curve slope of log(mean-target metric) versus log(support count)",
+        "paired_sum_minus_mean_slope": "mean complete-curve slope of log(sum-target metric / mean-target metric) versus log(support count), algebraically equal to the paired sum-slope minus mean-slope",
+        "sum_slope": "mean complete-curve slope of log(sum-target metric) versus log(support count)"
+      },
+      "mean_slope": {
+        "ci_high": 0.1597853491460097,
+        "ci_low": 0.15665314572415606,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.15843500102115368,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.1581372871021556,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.15480206204066782,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.15783438768919156,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.15608552959426733,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.1607175917463839,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.16145168999038761,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.157653705280124,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.1604907581493164,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.15856303354564172,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.15919268569056289,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.16092529122941712,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.1560083462025098,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.15904740557210986,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.15697028533863544,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.15924733375928937,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.1603049532383874,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.15577380451188536,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.1591643101031995,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.15708304486711117,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.1589653522147202,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.1583711875976052,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.15545018566525692,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.1587368645249502,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.15673402070928713,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": 0.16145168999038761,
+        "curve_slope_mean": 0.1582458446953687,
+        "curve_slope_minimum": 0.15480206204066782,
+        "curve_slope_std": 0.0018073761274396245,
+        "curve_slopes": [
+          0.15843500102115368,
+          0.1581372871021556,
+          0.15480206204066782,
+          0.15783438768919156,
+          0.15608552959426733,
+          0.1607175917463839,
+          0.16145168999038761,
+          0.157653705280124,
+          0.1604907581493164,
+          0.15856303354564172,
+          0.15919268569056289,
+          0.16092529122941712,
+          0.1560083462025098,
+          0.15904740557210986,
+          0.15697028533863544,
+          0.15924733375928937,
+          0.1603049532383874,
+          0.15577380451188536,
+          0.1591643101031995,
+          0.15708304486711117,
+          0.1589653522147202,
+          0.1583711875976052,
+          0.15545018566525692,
+          0.1587368645249502,
+          0.15673402070928713
+        ],
+        "estimate": 0.1582458446953687,
+        "leave_one_hierarchy_out": [
+          0.15854259249683905,
+          0.15786346693361816,
+          0.1582001051675491,
+          0.1582286335452172,
+          0.15839442533361986
+        ],
+        "leave_one_seed_out": [
+          0.15797940764760537,
+          0.15784778541131322,
+          0.15882290068418867,
+          0.15804361956727248,
+          0.15853551016646372
+        ],
+        "leave_one_support_out": [
+          0.16613505948558796,
+          0.15593231254531853,
+          0.15816873825647107,
+          0.14617360927856318,
+          0.17567619196786105
+        ]
+      },
+      "metric": "pooled_q05_q95_relative_mae",
+      "n_bootstrap": 5000,
+      "paired_sum_minus_mean_slope": {
+        "ci_high": 0.35773613353509925,
+        "ci_low": 0.34731160419405543,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.35415093896395405,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.3527803479576775,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.34624593669924514,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.3501134394496644,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.34856544128880285,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.349316748595711,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.3484722126593038,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.3416953779496027,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.3454547867892791,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.343747976706803,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.35505289601762274,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.3546750788950153,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.34738223427996956,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.35116905533668996,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.3494994596714432,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.36481047891153445,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.3641009482441946,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.3569934400423797,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.3613495856944289,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.35928109291471305,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.35565234853660543,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.35406312225924036,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.34775291318565693,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.3520405201319658,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.3500487412011472,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": 0.36481047891153445,
+        "curve_slope_mean": 0.352176604895306,
+        "curve_slope_minimum": 0.3416953779496027,
+        "curve_slope_std": 0.005950410570085289,
+        "curve_slopes": [
+          0.35415093896395405,
+          0.3527803479576775,
+          0.34624593669924514,
+          0.3501134394496644,
+          0.34856544128880285,
+          0.349316748595711,
+          0.3484722126593038,
+          0.3416953779496027,
+          0.3454547867892791,
+          0.343747976706803,
+          0.35505289601762274,
+          0.3546750788950153,
+          0.34738223427996956,
+          0.35116905533668996,
+          0.3494994596714432,
+          0.36481047891153445,
+          0.3641009482441946,
+          0.3569934400423797,
+          0.3613495856944289,
+          0.35928109291471305,
+          0.35565234853660543,
+          0.35406312225924036,
+          0.34775291318565693,
+          0.3520405201319658,
+          0.3500487412011472
+        ],
+        "estimate": 0.352176604895306,
+        "leave_one_hierarchy_out": [
+          0.3526279509011653,
+          0.3537864009840975,
+          0.35233181990909546,
+          0.34989397882876994,
+          0.3522428738534017
+        ],
+        "leave_one_seed_out": [
+          0.3512715855678611,
+          0.3515161706183608,
+          0.35321726101128975,
+          0.35221438674903105,
+          0.352663620529987
+        ],
+        "leave_one_support_out": [
+          0.2477387751339351,
+          0.4025235400019264,
+          0.3523789621760907,
+          0.4149065948916566,
+          0.2603657704239321
+        ]
+      },
+      "partitions": [
+        "nested_agglomerative_j0.000_h0",
+        "nested_agglomerative_j0.030_h101",
+        "nested_agglomerative_j0.030_h202",
+        "nested_agglomerative_j0.030_h303",
+        "nested_agglomerative_j0.030_h404"
+      ],
+      "random_seed": 1940,
+      "random_seeds": {
+        "mean": 1941,
+        "paired": 1942,
+        "sum": 1940
+      },
+      "semantic_boundary": "sum is a detector-total target and mean is mean detector-flow intensity; neither is claimed to be a deduplicated conservation-aware regional inflow.",
+      "sum_slope": {
+        "ci_high": 0.5166860642990716,
+        "ci_low": 0.5051682229139854,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.5125859399851073,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.5109176350598331,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.5010479987399123,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.5079478271388556,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.50465097088307,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.5100343403420948,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.5099239026496918,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.49934908322972626,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.5059455449385954,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.5023110102524448,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.5142455817081859,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.5156003701244328,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.5033905804824795,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.5102164609088001,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.5064697450100789,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.5240578126708241,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.5244059014825824,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.512767244554265,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.5205138957976284,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.5163641377818249,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.5146177007513256,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.5124343098568465,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.5032030988509146,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.5107773846569162,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.5067827619104338,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": 0.5244059014825824,
+        "curve_slope_mean": 0.5104224495906748,
+        "curve_slope_minimum": 0.49934908322972626,
+        "curve_slope_std": 0.006642277750011307,
+        "curve_slopes": [
+          0.5125859399851073,
+          0.5109176350598331,
+          0.5010479987399123,
+          0.5079478271388556,
+          0.50465097088307,
+          0.5100343403420948,
+          0.5099239026496918,
+          0.49934908322972626,
+          0.5059455449385954,
+          0.5023110102524448,
+          0.5142455817081859,
+          0.5156003701244328,
+          0.5033905804824795,
+          0.5102164609088001,
+          0.5064697450100789,
+          0.5240578126708241,
+          0.5244059014825824,
+          0.512767244554265,
+          0.5205138957976284,
+          0.5163641377818249,
+          0.5146177007513256,
+          0.5124343098568465,
+          0.5032030988509146,
+          0.5107773846569162,
+          0.5067827619104338
+        ],
+        "estimate": 0.5104224495906748,
+        "leave_one_hierarchy_out": [
+          0.5111705433980047,
+          0.5116498679177159,
+          0.5105319250766447,
+          0.5081226123739874,
+          0.5106372991870216
+        ],
+        "leave_one_seed_out": [
+          0.5092509932154667,
+          0.5093639560296742,
+          0.5120401616954787,
+          0.5102580063163037,
+          0.5111991306964508
+        ],
+        "leave_one_support_out": [
+          0.4138738346195231,
+          0.558455852547245,
+          0.5105477004325618,
+          0.5610802041702199,
+          0.43604196239179316
+        ]
+      },
+      "supports": [
+        307,
+        160,
+        80,
+        40,
+        20
+      ],
+      "training_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "pooled_std_relative_mae": {
+      "analysis_type": "matched_flow_operator_slope_contrast",
+      "cube_shape": [
+        5,
+        5,
+        5
+      ],
+      "estimand_definitions": {
+        "mean_slope": "mean complete-curve slope of log(mean-target metric) versus log(support count)",
+        "paired_sum_minus_mean_slope": "mean complete-curve slope of log(sum-target metric / mean-target metric) versus log(support count), algebraically equal to the paired sum-slope minus mean-slope",
+        "sum_slope": "mean complete-curve slope of log(sum-target metric) versus log(support count)"
+      },
+      "mean_slope": {
+        "ci_high": 0.16477251948592614,
+        "ci_low": 0.1619375639997499,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.16377397211765957,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.16347625819866188,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.16014103313717332,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.1631733587856973,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.16142450069077321,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.16549288901486264,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.166226987258867,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.16242900254860315,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.16526605541779585,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.16333833081412036,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.16390949053537635,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.1656420960742308,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.16072515104732446,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.16376421041692335,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.16168709018344904,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.16454995742684866,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.1656075769059471,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.16107642817944506,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.16446693377075877,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.16238566853467054,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.16463642832926503,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.1640422637121503,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.16112126177980216,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.164407940639495,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.16240509682383134,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": 0.166226987258867,
+        "curve_slope_mean": 0.1634067992937493,
+        "curve_slope_minimum": 0.16014103313717332,
+        "curve_slope_std": 0.0017069706418040046,
+        "curve_slopes": [
+          0.16377397211765957,
+          0.16347625819866188,
+          0.16014103313717332,
+          0.1631733587856973,
+          0.16142450069077321,
+          0.16549288901486264,
+          0.166226987258867,
+          0.16242900254860315,
+          0.16526605541779585,
+          0.16333833081412036,
+          0.16390949053537635,
+          0.1656420960742308,
+          0.16072515104732446,
+          0.16376421041692335,
+          0.16168709018344904,
+          0.16454995742684866,
+          0.1656075769059471,
+          0.16107642817944506,
+          0.16446693377075877,
+          0.16238566853467054,
+          0.16463642832926503,
+          0.1640422637121503,
+          0.16112126177980216,
+          0.164407940639495,
+          0.16240509682383134
+        ],
+        "estimate": 0.1634067992937493,
+        "leave_one_hierarchy_out": [
+          0.16365904297068834,
+          0.16312083586447418,
+          0.1634720972043214,
+          0.1633541708763031,
+          0.16342784955295944
+        ],
+        "leave_one_seed_out": [
+          0.163140362245986,
+          0.16300874000969376,
+          0.1639838552825692,
+          0.16320457416565312,
+          0.1636964647648444
+        ],
+        "leave_one_support_out": [
+          0.1693756595358961,
+          0.1599758907704967,
+          0.16333312210003872,
+          0.1464904603317942,
+          0.19336661758389417
+        ]
+      },
+      "metric": "pooled_std_relative_mae",
+      "n_bootstrap": 5000,
+      "paired_sum_minus_mean_slope": {
+        "ci_high": 0.46358524317052047,
+        "ci_low": 0.4576105986946898,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.46408648303595673,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.46271589202968,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.45618148077124765,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.4600489835216671,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.4585009853608055,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.46152710604948655,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.4606825701130791,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.4539057354033781,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.4576651442430545,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.4559583341605785,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.4649130078805609,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.4645351907579535,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.45724234614290743,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.4610291671996282,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.45935957153438145,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.4672167935651662,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.4665072628978261,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.45939975469601135,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.46375590034806063,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.46168740756834475,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.4632274933076559,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.46163826703029054,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.4553280579567074,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.4596156649030163,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.4576238859721975,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": 0.4672167935651662,
+        "curve_slope_mean": 0.46057409945798566,
+        "curve_slope_minimum": 0.4539057354033781,
+        "curve_slope_std": 0.0035392603018082284,
+        "curve_slopes": [
+          0.46408648303595673,
+          0.46271589202968,
+          0.45618148077124765,
+          0.4600489835216671,
+          0.4585009853608055,
+          0.46152710604948655,
+          0.4606825701130791,
+          0.4539057354033781,
+          0.4576651442430545,
+          0.4559583341605785,
+          0.4649130078805609,
+          0.4645351907579535,
+          0.45724234614290743,
+          0.4610291671996282,
+          0.45935957153438145,
+          0.4672167935651662,
+          0.4665072628978261,
+          0.45939975469601135,
+          0.46375590034806063,
+          0.46168740756834475,
+          0.4632274933076559,
+          0.46163826703029054,
+          0.4553280579567074,
+          0.4596156649030163,
+          0.4576238859721975
+        ],
+        "estimate": 0.46057409945798566,
+        "leave_one_hierarchy_out": [
+          0.46064093308651416,
+          0.4612306798240032,
+          0.46036366014671043,
+          0.4597892683687116,
+          0.4608459558639887
+        ],
+        "leave_one_seed_out": [
+          0.45966908013054075,
+          0.45991366518104054,
+          0.4616147555739694,
+          0.4606118813117107,
+          0.4610611150926666
+        ],
+        "leave_one_support_out": [
+          0.30815677589308055,
+          0.5223888428994645,
+          0.4608602016805767,
+          0.5164637027874437,
+          0.41027788167609297
+        ]
+      },
+      "partitions": [
+        "nested_agglomerative_j0.000_h0",
+        "nested_agglomerative_j0.030_h101",
+        "nested_agglomerative_j0.030_h202",
+        "nested_agglomerative_j0.030_h303",
+        "nested_agglomerative_j0.030_h404"
+      ],
+      "random_seed": 1910,
+      "random_seeds": {
+        "mean": 1911,
+        "paired": 1912,
+        "sum": 1910
+      },
+      "semantic_boundary": "sum is a detector-total target and mean is mean detector-flow intensity; neither is claimed to be a deduplicated conservation-aware regional inflow.",
+      "sum_slope": {
+        "ci_high": 0.6279393787398204,
+        "ci_low": 0.619913685867917,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.627860455153617,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.6261921502283425,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.6163225139084216,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.6232223423073642,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.6199254860515787,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.6270199950643491,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.6269095573719458,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.6163347379519808,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.6229311996608502,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.6192966649746994,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.6288224984159376,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.6301772868321848,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.617967497190232,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.624793377616552,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.6210466617178301,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.6317667509920146,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.6321148398037737,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.6204761828754564,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.6282228341188194,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.6240730761030155,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.6278639216369211,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.6256805307424415,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.6164493197365102,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.6240236055425115,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.6200289827960298,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": 0.6321148398037737,
+        "curve_slope_mean": 0.6239808987517351,
+        "curve_slope_minimum": 0.6163225139084216,
+        "curve_slope_std": 0.004785298865905999,
+        "curve_slopes": [
+          0.627860455153617,
+          0.6261921502283425,
+          0.6163225139084216,
+          0.6232223423073642,
+          0.6199254860515787,
+          0.6270199950643491,
+          0.6269095573719458,
+          0.6163347379519808,
+          0.6229311996608502,
+          0.6192966649746994,
+          0.6288224984159376,
+          0.6301772868321848,
+          0.617967497190232,
+          0.624793377616552,
+          0.6210466617178301,
+          0.6317667509920146,
+          0.6321148398037737,
+          0.6204761828754564,
+          0.6282228341188194,
+          0.6240730761030155,
+          0.6278639216369211,
+          0.6256805307424415,
+          0.6164493197365102,
+          0.6240236055425115,
+          0.6200289827960298
+        ],
+        "estimate": 0.6239808987517351,
+        "leave_one_hierarchy_out": [
+          0.6242999760572027,
+          0.6243515156884777,
+          0.6238357573510321,
+          0.6231434392450149,
+          0.6242738054169482
+        ],
+        "leave_one_seed_out": [
+          0.6228094423765269,
+          0.6229224051907345,
+          0.6255986108565388,
+          0.623816455477364,
+          0.6247575798575113
+        ],
+        "leave_one_support_out": [
+          0.4775324354289765,
+          0.6823647336699611,
+          0.6241933237806154,
+          0.6629541631192377,
+          0.6036444992599871
+        ]
+      },
+      "supports": [
+        307,
+        160,
+        80,
+        40,
+        20
+      ],
+      "training_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "raw_mae_equal": {
+      "analysis_type": "matched_flow_operator_slope_contrast",
+      "cube_shape": [
+        5,
+        5,
+        5
+      ],
+      "estimand_definitions": {
+        "mean_slope": "mean complete-curve slope of log(mean-target metric) versus log(support count)",
+        "paired_sum_minus_mean_slope": "mean complete-curve slope of log(sum-target metric / mean-target metric) versus log(support count), algebraically equal to the paired sum-slope minus mean-slope",
+        "sum_slope": "mean complete-curve slope of log(sum-target metric) versus log(support count)"
+      },
+      "mean_slope": {
+        "ci_high": 0.2766524474760268,
+        "ci_low": 0.27321773639974933,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.275733963549162,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.2754362496301643,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.2721010245686757,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.27513335021719965,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.2733844921222755,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.27430521873168834,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.2750393169756929,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.27124133226542896,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.2740783851346216,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.27215066053094655,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.2753223727701191,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.27705497830897347,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.2721380332820668,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.27517709265166623,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.2730999724181916,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.2782071456865954,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.279264765165694,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.27473361643919186,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.27812412203050585,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.2760428567944171,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.27626210398904505,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.2756679393719306,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.27274693743958234,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.27603361629927503,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.27403077248361146,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": 0.279264765165694,
+        "curve_slope_mean": 0.27490041275426885,
+        "curve_slope_minimum": 0.27124133226542896,
+        "curve_slope_std": 0.0020388689791266917,
+        "curve_slopes": [
+          0.275733963549162,
+          0.2754362496301643,
+          0.2721010245686757,
+          0.27513335021719965,
+          0.2733844921222755,
+          0.27430521873168834,
+          0.2750393169756929,
+          0.27124133226542896,
+          0.2740783851346216,
+          0.27215066053094655,
+          0.2753223727701191,
+          0.27705497830897347,
+          0.2721380332820668,
+          0.27517709265166623,
+          0.2730999724181916,
+          0.2782071456865954,
+          0.279264765165694,
+          0.27473361643919186,
+          0.27812412203050585,
+          0.2760428567944171,
+          0.27626210398904505,
+          0.2756679393719306,
+          0.27274693743958234,
+          0.27603361629927503,
+          0.27403077248361146
+        ],
+        "estimate": 0.27490041275426885,
+        "leave_one_hierarchy_out": [
+          0.27503606193846225,
+          0.2752847702609172,
+          0.27498589347128516,
+          0.27430689063701585,
+          0.2748884474636638
+        ],
+        "leave_one_seed_out": [
+          0.2746339757065056,
+          0.27450235347021323,
+          0.27547746874308876,
+          0.27469818762617265,
+          0.27519007822536395
+        ],
+        "leave_one_support_out": [
+          0.30062611060278827,
+          0.27037634212697104,
+          0.27478354947197237,
+          0.26971373736156573,
+          0.2656126314803099
+        ]
+      },
+      "metric": "raw_mae_equal",
+      "n_bootstrap": 5000,
+      "paired_sum_minus_mean_slope": {
+        "ci_high": -0.9302237537608639,
+        "ci_low": -0.9353823352434542,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.9289545287082084,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.930325119714485,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.9368595309729172,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.9329920282224979,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.9345400263833598,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.9281153682376725,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.9289599041740798,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.935736738883781,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.9319773300441042,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.9336841401265806,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.9288694183453808,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.9292472354679884,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.9365400800830345,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.9327532590263136,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.9344228546915608,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.9306800268751768,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.9313895575425168,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.938497065744331,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.934140920092282,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.9362094128719979,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.9289130902631954,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.9305023165405604,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.9368125256141441,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.932524918667835,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.9345166975986536,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": -0.9281153682376725,
+        "curve_slope_mean": -0.9327265637957063,
+        "curve_slope_minimum": -0.938497065744331,
+        "curve_slope_std": 0.0030527703038468025,
+        "curve_slopes": [
+          -0.9289545287082084,
+          -0.930325119714485,
+          -0.9368595309729172,
+          -0.9329920282224979,
+          -0.9345400263833598,
+          -0.9281153682376725,
+          -0.9289599041740798,
+          -0.935736738883781,
+          -0.9319773300441042,
+          -0.9336841401265806,
+          -0.9288694183453808,
+          -0.9292472354679884,
+          -0.9365400800830345,
+          -0.9327532590263136,
+          -0.9344228546915608,
+          -0.9306800268751768,
+          -0.9313895575425168,
+          -0.938497065744331,
+          -0.934140920092282,
+          -0.9362094128719979,
+          -0.9289130902631954,
+          -0.9305023165405604,
+          -0.9368125256141441,
+          -0.932524918667835,
+          -0.9345166975986536
+        ],
+        "estimate": -0.9327265637957063,
+        "leave_one_hierarchy_out": [
+          -0.9327246430445595,
+          -0.9329845306713219,
+          -0.9328165623639189,
+          -0.9323623555883176,
+          -0.9327447273104136
+        ],
+        "leave_one_seed_out": [
+          -0.9336315831231511,
+          -0.9333869980726514,
+          -0.9316859076797224,
+          -0.9326887819419811,
+          -0.9322395481610253
+        ],
+        "leave_one_support_out": [
+          -0.9751569726490387,
+          -0.9234396338271518,
+          -0.932574049492703,
+          -0.9264558231736205,
+          -0.9164913795615705
+        ]
+      },
+      "partitions": [
+        "nested_agglomerative_j0.000_h0",
+        "nested_agglomerative_j0.030_h101",
+        "nested_agglomerative_j0.030_h202",
+        "nested_agglomerative_j0.030_h303",
+        "nested_agglomerative_j0.030_h404"
+      ],
+      "random_seed": 1850,
+      "random_seeds": {
+        "mean": 1851,
+        "paired": 1852,
+        "sum": 1850
+      },
+      "semantic_boundary": "sum is a detector-total target and mean is mean detector-flow intensity; neither is claimed to be a deduplicated conservation-aware regional inflow.",
+      "sum_slope": {
+        "ci_high": -0.6542285288688608,
+        "ci_low": -0.6617488249442102,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.6532205651590458,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.6548888700843212,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.664758506404242,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.6578586780052985,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.6611555342610841,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.6538101495059838,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.6539205871983871,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.6644954066183522,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.6578989449094829,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.6615334795956342,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.6535470455752612,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.6521922571590151,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.6644020468009671,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.657576166374648,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.6613228822733691,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.6524728811885805,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.6521247923768229,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.6637634493051386,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.6560167980617766,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.6601665560775803,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.6526509862741497,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.6548343771686305,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.6640655881745613,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.65649130236856,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.6604859251150419,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": -0.6521247923768229,
+        "curve_slope_mean": -0.6578261510414373,
+        "curve_slope_minimum": -0.664758506404242,
+        "curve_slope_std": 0.004438758335351524,
+        "curve_slopes": [
+          -0.6532205651590458,
+          -0.6548888700843212,
+          -0.664758506404242,
+          -0.6578586780052985,
+          -0.6611555342610841,
+          -0.6538101495059838,
+          -0.6539205871983871,
+          -0.6644954066183522,
+          -0.6578989449094829,
+          -0.6615334795956342,
+          -0.6535470455752612,
+          -0.6521922571590151,
+          -0.6644020468009671,
+          -0.657576166374648,
+          -0.6613228822733691,
+          -0.6524728811885805,
+          -0.6521247923768229,
+          -0.6637634493051386,
+          -0.6560167980617766,
+          -0.6601665560775803,
+          -0.6526509862741497,
+          -0.6548343771686305,
+          -0.6640655881745613,
+          -0.65649130236856,
+          -0.6604859251150419
+        ],
+        "estimate": -0.6578261510414373,
+        "leave_one_hierarchy_out": [
+          -0.6576885811060971,
+          -0.6576997604104047,
+          -0.6578306688926336,
+          -0.6580554649513017,
+          -0.6578562798467495
+        ],
+        "leave_one_seed_out": [
+          -0.6589976074166455,
+          -0.6588846446024378,
+          -0.6562084389366336,
+          -0.6579905943158083,
+          -0.6570494699356612
+        ],
+        "leave_one_support_out": [
+          -0.6745308620462503,
+          -0.6530632917001807,
+          -0.6577905000207306,
+          -0.656742085812055,
+          -0.6508787480812606
+        ]
+      },
+      "supports": [
+        307,
+        160,
+        80,
+        40,
+        20
+      ],
+      "training_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "raw_mae_size_weighted": {
+      "analysis_type": "matched_flow_operator_slope_contrast",
+      "cube_shape": [
+        5,
+        5,
+        5
+      ],
+      "estimand_definitions": {
+        "mean_slope": "mean complete-curve slope of log(mean-target metric) versus log(support count)",
+        "paired_sum_minus_mean_slope": "mean complete-curve slope of log(sum-target metric / mean-target metric) versus log(support count), algebraically equal to the paired sum-slope minus mean-slope",
+        "sum_slope": "mean complete-curve slope of log(sum-target metric) versus log(support count)"
+      },
+      "mean_slope": {
+        "ci_high": 0.34569274050875987,
+        "ci_low": 0.33835932714384986,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.3467794233957678,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.34511114721086145,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.3352414912618262,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.342141323757414,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.3388444485061765,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.3461898387657349,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.3460794139542449,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.33550459096434165,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.3421010570277211,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.3384665069116415,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.34645294489999734,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.3478077460933504,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.33559794958162115,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.34242383655019654,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.33867710200994194,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.3475271082164411,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.34787520841441255,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.33623654877459846,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.3439831981349092,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.33983343447823006,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.3473490028539027,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.34516561854257904,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.3359344056268664,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.3435086991095477,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.33951406411588486,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": 0.34787520841441255,
+        "curve_slope_mean": 0.3421738443663284,
+        "curve_slope_minimum": 0.3352414912618262,
+        "curve_slope_std": 0.004438759524168015,
+        "curve_slopes": [
+          0.3467794233957678,
+          0.34511114721086145,
+          0.3352414912618262,
+          0.342141323757414,
+          0.3388444485061765,
+          0.3461898387657349,
+          0.3460794139542449,
+          0.33550459096434165,
+          0.3421010570277211,
+          0.3384665069116415,
+          0.34645294489999734,
+          0.3478077460933504,
+          0.33559794958162115,
+          0.34242383655019654,
+          0.33867710200994194,
+          0.3475271082164411,
+          0.34787520841441255,
+          0.33623654877459846,
+          0.3439831981349092,
+          0.33983343447823006,
+          0.3473490028539027,
+          0.34516561854257904,
+          0.3359344056268664,
+          0.3435086991095477,
+          0.33951406411588486
+        ],
+        "estimate": 0.3421738443663284,
+        "leave_one_hierarchy_out": [
+          0.34231141375130814,
+          0.34230023507672624,
+          0.34216932650115506,
+          0.3419445305569809,
+          0.34214371594547144
+        ],
+        "leave_one_seed_out": [
+          0.34100238955131823,
+          0.341115348747138,
+          0.3437915561474477,
+          0.34200939972892097,
+          0.34295052765681666
+        ],
+        "leave_one_support_out": [
+          0.32546913107815095,
+          0.346936703998794,
+          0.3422094953936612,
+          0.34325790902850495,
+          0.3491212501726305
+        ]
+      },
+      "metric": "raw_mae_size_weighted",
+      "n_bootstrap": 5000,
+      "paired_sum_minus_mean_slope": {
+        "ci_high": -1.3529112393967617,
+        "ci_low": -1.357669471827702,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -1.351694181418853,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -1.3522211733211844,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -1.3589980321623918,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -1.3546543713057644,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -1.3548335182459526,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -1.351450239260341,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -1.3515141437839682,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -1.358349066071162,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -1.3541934404696496,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -1.354524386312177,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -1.3524897707442234,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -1.3517761868604465,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -1.3594574441752787,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -1.3552394362211233,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -1.355546043209297,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -1.354585118302449,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -1.3544126099654454,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -1.3617775141113249,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -1.3566679502312522,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -1.3576556025817716,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -1.3522631281374646,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -1.3532670305406778,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -1.3597497196814545,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -1.3547627826183382,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -1.3555921140258715,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": -1.351450239260341,
+        "curve_slope_mean": -1.3551070001503147,
+        "curve_slope_minimum": -1.3617775141113249,
+        "curve_slope_std": 0.0028723214109029373,
+        "curve_slopes": [
+          -1.351694181418853,
+          -1.3522211733211844,
+          -1.3589980321623918,
+          -1.3546543713057644,
+          -1.3548335182459526,
+          -1.351450239260341,
+          -1.3515141437839682,
+          -1.358349066071162,
+          -1.3541934404696496,
+          -1.354524386312177,
+          -1.3524897707442234,
+          -1.3517761868604465,
+          -1.3594574441752787,
+          -1.3552394362211233,
+          -1.355546043209297,
+          -1.354585118302449,
+          -1.3544126099654454,
+          -1.3617775141113249,
+          -1.3566679502312522,
+          -1.3576556025817716,
+          -1.3522631281374646,
+          -1.3532670305406778,
+          -1.3597497196814545,
+          -1.3547627826183382,
+          -1.3555921140258715
+        ],
+        "estimate": -1.3551070001503147,
+        "leave_one_hierarchy_out": [
+          -1.3552636863651857,
+          -1.355382186393028,
+          -1.3551583061273744,
+          -1.3546288104282809,
+          -1.3551020114377028
+        ],
+        "leave_one_seed_out": [
+          -1.3557596282947264,
+          -1.3557241929643067,
+          -1.3539671613778128,
+          -1.3551078511455867,
+          -1.3549761669691396
+        ],
+        "leave_one_support_out": [
+          -1.3061123946885584,
+          -1.3953381707503398,
+          -1.355107536848506,
+          -1.4150385414154607,
+          -1.2289783169716204
+        ]
+      },
+      "partitions": [
+        "nested_agglomerative_j0.000_h0",
+        "nested_agglomerative_j0.030_h101",
+        "nested_agglomerative_j0.030_h202",
+        "nested_agglomerative_j0.030_h303",
+        "nested_agglomerative_j0.030_h404"
+      ],
+      "random_seed": 1860,
+      "random_seeds": {
+        "mean": 1861,
+        "paired": 1862,
+        "sum": 1860
+      },
+      "semantic_boundary": "sum is a detector-total target and mean is mean detector-flow intensity; neither is claimed to be a deduplicated conservation-aware regional inflow.",
+      "sum_slope": {
+        "ci_high": -1.0072956804518536,
+        "ci_low": -1.0190826382536975,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -1.004914758023085,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -1.0071100261103227,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -1.0237565409005658,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -1.0125130475483508,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -1.0159890697397762,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -1.0052604004946053,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -1.005434729829723,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -1.0228444751068193,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -1.0120923834419284,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -1.016057879400535,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -1.0060368258442272,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -1.0039684407670961,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -1.023859494593657,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -1.0128155996709265,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -1.0168689411993552,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -1.0070580100860074,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -1.0065374015510329,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -1.025540965336726,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -1.012684752096343,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -1.0178221681035424,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -1.0049141252835612,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -1.0081014119980989,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -1.0238153140545883,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -1.0112540835087906,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -1.0160780499099868,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": -1.0039684407670961,
+        "curve_slope_mean": -1.012933155783986,
+        "curve_slope_minimum": -1.025540965336726,
+        "curve_slope_std": 0.007037421209373179,
+        "curve_slopes": [
+          -1.004914758023085,
+          -1.0071100261103227,
+          -1.0237565409005658,
+          -1.0125130475483508,
+          -1.0159890697397762,
+          -1.0052604004946053,
+          -1.005434729829723,
+          -1.0228444751068193,
+          -1.0120923834419284,
+          -1.016057879400535,
+          -1.0060368258442272,
+          -1.0039684407670961,
+          -1.023859494593657,
+          -1.0128155996709265,
+          -1.0168689411993552,
+          -1.0070580100860074,
+          -1.0065374015510329,
+          -1.025540965336726,
+          -1.012684752096343,
+          -1.0178221681035424,
+          -1.0049141252835612,
+          -1.0081014119980989,
+          -1.0238153140545883,
+          -1.0112540835087906,
+          -1.0160780499099868
+        ],
+        "estimate": -1.012933155783986,
+        "leave_one_hierarchy_out": [
+          -1.0129522726138775,
+          -1.0130819513163019,
+          -1.0129889796262193,
+          -1.0126842798713,
+          -1.0129582954922314
+        ],
+        "leave_one_seed_out": [
+          -1.0147572387434083,
+          -1.014608844217169,
+          -1.0101756052303648,
+          -1.0130984514166657,
+          -1.0120256393123228
+        ],
+        "leave_one_support_out": [
+          -0.9806432636104073,
+          -1.0484014667515458,
+          -1.0128980414548447,
+          -1.0717806323869556,
+          -0.87985706679899
+        ]
+      },
+      "supports": [
+        307,
+        160,
+        80,
+        40,
+        20
+      ],
+      "training_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "seasonal_naive_mae_equal": {
+      "analysis_type": "matched_flow_operator_slope_contrast",
+      "cube_shape": [
+        5,
+        5,
+        5
+      ],
+      "estimand_definitions": {
+        "mean_slope": "mean complete-curve slope of log(mean-target metric) versus log(support count)",
+        "paired_sum_minus_mean_slope": "mean complete-curve slope of log(sum-target metric / mean-target metric) versus log(support count), algebraically equal to the paired sum-slope minus mean-slope",
+        "sum_slope": "mean complete-curve slope of log(sum-target metric) versus log(support count)"
+      },
+      "mean_slope": {
+        "ci_high": 0.18048173788879793,
+        "ci_low": 0.17792775874040967,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.1780414157644041,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.1780414157644041,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.1780414157644041,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.1780414157644041,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": 0.1780414157644041,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.17733116415171937,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.17733116415171937,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.17733116415171937,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.17733116415171937,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": 0.17733116415171937,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.17889363386980153,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.17889363386980153,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.17889363386980153,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.17889363386980153,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": 0.17889363386980153,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.18182454660326136,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.18182454660326136,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.18182454660326136,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.18182454660326136,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": 0.18182454660326136,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.17894273547447237,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.17894273547447237,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.17894273547447237,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.17894273547447237,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": 0.17894273547447237,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": 0.18182454660326136,
+        "curve_slope_mean": 0.17900669917273176,
+        "curve_slope_minimum": 0.17733116415171937,
+        "curve_slope_std": 0.001561004545970561,
+        "curve_slopes": [
+          0.1780414157644041,
+          0.1780414157644041,
+          0.1780414157644041,
+          0.1780414157644041,
+          0.1780414157644041,
+          0.17733116415171937,
+          0.17733116415171937,
+          0.17733116415171937,
+          0.17733116415171937,
+          0.17733116415171937,
+          0.17889363386980153,
+          0.17889363386980153,
+          0.17889363386980153,
+          0.17889363386980153,
+          0.17889363386980153,
+          0.18182454660326136,
+          0.18182454660326136,
+          0.18182454660326136,
+          0.18182454660326136,
+          0.18182454660326136,
+          0.17894273547447237,
+          0.17894273547447237,
+          0.17894273547447237,
+          0.17894273547447237,
+          0.17894273547447237
+        ],
+        "estimate": 0.17900669917273176,
+        "leave_one_hierarchy_out": [
+          0.17924802002481371,
+          0.17942558292798488,
+          0.17903496549846434,
+          0.1783022373150994,
+          0.17902269009729663
+        ],
+        "leave_one_seed_out": [
+          0.1790066991727318,
+          0.1790066991727318,
+          0.1790066991727318,
+          0.1790066991727318,
+          0.1790066991727318
+        ],
+        "leave_one_support_out": [
+          0.1940824094645885,
+          0.17990598923857665,
+          0.17892413035155155,
+          0.1836358839835354,
+          0.1537640773568171
+        ]
+      },
+      "metric": "seasonal_naive_mae_equal",
+      "n_bootstrap": 5000,
+      "paired_sum_minus_mean_slope": {
+        "ci_high": -0.9910309436487761,
+        "ci_low": -0.9934381191543032,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.991344305403125,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.991344305403125,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.991344305403125,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.991344305403125,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.991344305403125,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.990551414439697,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.990551414439697,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.990551414439697,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.990551414439697,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.990551414439697,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.9919793650251897,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.9919793650251897,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.9919793650251897,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.9919793650251897,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.9919793650251897,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.9946967749056422,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.9946967749056422,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.9946967749056422,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.9946967749056422,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.9946967749056422,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.9917502374623944,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.9917502374623944,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.9917502374623944,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.9917502374623944,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.9917502374623944,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": -0.990551414439697,
+        "curve_slope_mean": -0.9920644194472097,
+        "curve_slope_minimum": -0.9946967749056422,
+        "curve_slope_std": 0.0014319994924837458,
+        "curve_slopes": [
+          -0.991344305403125,
+          -0.991344305403125,
+          -0.991344305403125,
+          -0.991344305403125,
+          -0.991344305403125,
+          -0.990551414439697,
+          -0.990551414439697,
+          -0.990551414439697,
+          -0.990551414439697,
+          -0.990551414439697,
+          -0.9919793650251897,
+          -0.9919793650251897,
+          -0.9919793650251897,
+          -0.9919793650251897,
+          -0.9919793650251897,
+          -0.9946967749056422,
+          -0.9946967749056422,
+          -0.9946967749056422,
+          -0.9946967749056422,
+          -0.9946967749056422,
+          -0.9917502374623944,
+          -0.9917502374623944,
+          -0.9917502374623944,
+          -0.9917502374623944,
+          -0.9917502374623944
+        ],
+        "estimate": -0.9920644194472097,
+        "leave_one_hierarchy_out": [
+          -0.9922444479582309,
+          -0.9924426706990879,
+          -0.9920856830527146,
+          -0.9914063305826015,
+          -0.9921429649434133
+        ],
+        "leave_one_seed_out": [
+          -0.9920644194472097,
+          -0.9920644194472097,
+          -0.9920644194472097,
+          -0.9920644194472097,
+          -0.9920644194472097
+        ],
+        "leave_one_support_out": [
+          -1.019594283175216,
+          -0.9887636118115989,
+          -0.9919551579967176,
+          -0.9939759318329697,
+          -0.9661664019986472
+        ]
+      },
+      "partitions": [
+        "nested_agglomerative_j0.000_h0",
+        "nested_agglomerative_j0.030_h101",
+        "nested_agglomerative_j0.030_h202",
+        "nested_agglomerative_j0.030_h303",
+        "nested_agglomerative_j0.030_h404"
+      ],
+      "random_seed": 1890,
+      "random_seeds": {
+        "mean": 1891,
+        "paired": 1892,
+        "sum": 1890
+      },
+      "semantic_boundary": "sum is a detector-total target and mean is mean detector-flow intensity; neither is claimed to be a deduplicated conservation-aware regional inflow.",
+      "sum_slope": {
+        "ci_high": -0.8129019836100909,
+        "ci_low": -0.8132264022017577,
+        "curve_records": [
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.8133028896387211,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.8133028896387211,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.8133028896387211,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.8133028896387211,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.000_h0",
+            "slope": -0.8133028896387211,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.8132202502879785,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.8132202502879785,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.8132202502879785,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.8132202502879785,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h101",
+            "slope": -0.8132202502879785,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.8130857311553894,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.8130857311553894,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.8130857311553894,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.8130857311553894,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h202",
+            "slope": -0.8130857311553894,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.8128722283023809,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.8128722283023809,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.8128722283023809,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.8128722283023809,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h303",
+            "slope": -0.8128722283023809,
+            "training_seed": 4
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.8128075019879223,
+            "training_seed": 0
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.8128075019879223,
+            "training_seed": 1
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.8128075019879223,
+            "training_seed": 2
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.8128075019879223,
+            "training_seed": 3
+          },
+          {
+            "partition_id": "nested_agglomerative_j0.030_h404",
+            "slope": -0.8128075019879223,
+            "training_seed": 4
+          }
+        ],
+        "curve_slope_maximum": -0.8128075019879223,
+        "curve_slope_mean": -0.8130577202744784,
+        "curve_slope_minimum": -0.8133028896387211,
+        "curve_slope_std": 0.00019596188752568159,
+        "curve_slopes": [
+          -0.8133028896387211,
+          -0.8133028896387211,
+          -0.8133028896387211,
+          -0.8133028896387211,
+          -0.8133028896387211,
+          -0.8132202502879785,
+          -0.8132202502879785,
+          -0.8132202502879785,
+          -0.8132202502879785,
+          -0.8132202502879785,
+          -0.8130857311553894,
+          -0.8130857311553894,
+          -0.8130857311553894,
+          -0.8130857311553894,
+          -0.8130857311553894,
+          -0.8128722283023809,
+          -0.8128722283023809,
+          -0.8128722283023809,
+          -0.8128722283023809,
+          -0.8128722283023809,
+          -0.8128075019879223,
+          -0.8128075019879223,
+          -0.8128075019879223,
+          -0.8128075019879223,
+          -0.8128075019879223
+        ],
+        "estimate": -0.8130577202744784,
+        "leave_one_hierarchy_out": [
+          -0.8129964279334179,
+          -0.8130170877711034,
+          -0.8130507175542508,
+          -0.8131040932675029,
+          -0.8131202748461174
+        ],
+        "leave_one_seed_out": [
+          -0.8130577202744785,
+          -0.8130577202744785,
+          -0.8130577202744785,
+          -0.8130577202744785,
+          -0.8130577202744785
+        ],
+        "leave_one_support_out": [
+          -0.8255118737106278,
+          -0.8088576225730226,
+          -0.8130310276451662,
+          -0.8103400478494346,
+          -0.81240232464183
+        ]
+      },
+      "supports": [
+        307,
+        160,
+        80,
+        40,
+        20
+      ],
+      "training_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "semantic_boundary": "detector total versus mean detector-flow intensity; no conservation claim"
+}

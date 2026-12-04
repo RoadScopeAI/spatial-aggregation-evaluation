@@ -1,0 +1,28 @@
+{
+  "best_epoch": 67,
+  "dataset": "METR-LA",
+  "graph": {
+    "connected_components": 4,
+    "density_without_diagonal": 0.11346153846153846,
+    "largest_component_diameter": 6,
+    "mean_nonzero_degree": 4.425,
+    "mean_weighted_degree": 0.4961147052701563,
+    "nodes": 40,
+    "nonzero_edges": 177
+  },
+  "parameters": {
+    "explicit_node_dependent_parameters": 0,
+    "total_trainable_parameters": 172481
+  },
+  "partition_id": "fixed_target_seed17",
+  "profile": {
+    "forward_flops": 29388963840,
+    "forward_wall_time_sec": 0.35677046328783035,
+    "peak_cuda_memory_bytes": 63578624,
+    "profile_batch_size": 256
+  },
+  "stopped_epoch": 87,
+  "support_id": "fixed_target10_context40",
+  "train_wall_time_sec": 263.1268858462572,
+  "training_seed": 4
+}

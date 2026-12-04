@@ -1,0 +1,135 @@
+{
+  "aggregation": "none_fixed_fine_target",
+  "best_epoch": 37,
+  "context_node_ids": [
+    14,
+    37,
+    52,
+    61,
+    64,
+    71,
+    72,
+    73,
+    94,
+    106,
+    113,
+    117,
+    118,
+    137,
+    141,
+    164,
+    175,
+    190,
+    204,
+    205
+  ],
+  "context_nodes": 20,
+  "dataset": "METR-LA",
+  "fixed_target_mae": 0.26815131306648254,
+  "fixed_target_raw_mae_mph": 2.5784499645233154,
+  "graph_variant": "observed",
+  "missing_policy": "zero_as_missing_primary; preserve_zero_sensitivity_only",
+  "model_kind": "gwn",
+  "resource_audit": {
+    "graph": {
+      "connected_components": 6,
+      "density_without_diagonal": 0.13157894736842105,
+      "largest_component_diameter": 4,
+      "mean_nonzero_degree": 2.5,
+      "mean_weighted_degree": 0.3557009054347873,
+      "nodes": 20,
+      "nonzero_edges": 50
+    },
+    "parameters": {
+      "explicit_node_dependent_parameters": 0,
+      "total_trainable_parameters": 153475
+    },
+    "profile": {
+      "forward_flops": 1292370320,
+      "forward_wall_time_sec": 0.13307304680347443,
+      "peak_cuda_memory_bytes": 237587456,
+      "profile_batch_size": 256
+    },
+    "train_wall_time_sec": 75.73983306437731
+  },
+  "seed_control_protocol": "explicit_v1",
+  "stopped_epoch": 57,
+  "target_design": {
+    "degree_bins": [
+      0,
+      1,
+      0,
+      2,
+      1,
+      2,
+      0,
+      1,
+      2,
+      1
+    ],
+    "graph_sector_bins": [
+      1,
+      0,
+      2,
+      0,
+      2,
+      1,
+      1,
+      2,
+      0,
+      2
+    ],
+    "node_indices": [
+      14,
+      37,
+      64,
+      71,
+      73,
+      94,
+      106,
+      118,
+      175,
+      204
+    ],
+    "target_set_id": "stratified_07",
+    "variability_bins": [
+      2,
+      1,
+      1,
+      0,
+      2,
+      1,
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  "target_node_ids": [
+    14,
+    37,
+    64,
+    71,
+    73,
+    94,
+    106,
+    118,
+    175,
+    204
+  ],
+  "target_positions": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8,
+    9,
+    12,
+    16,
+    18
+  ],
+  "target_seed": 17,
+  "target_set_id": "stratified_07",
+  "training_seed": 0
+}

@@ -1,0 +1,1037 @@
+{
+  "analysis_type": "crossed_common_support_direct_vs_fine_project",
+  "bootstrap_unit": "hierarchy and training seed resampled as crossed factors",
+  "claim_boundary": "The paired contrast compares representations on the same reporting target. It does not identify the source of a difference without matched compute/capacity controls.",
+  "complete_curve_count": 15,
+  "direct_coarse_slope": {
+    "ci_high": 0.19831173851889017,
+    "ci_low": 0.19561586867518907,
+    "curve_records": [
+      {
+        "partition_id": "nested_agglomerative_j0.000_h0",
+        "slope": 0.19633264518889035,
+        "training_seed": 0
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.000_h0",
+        "slope": 0.19726613985707928,
+        "training_seed": 1
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.000_h0",
+        "slope": 0.19558877578540884,
+        "training_seed": 2
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.000_h0",
+        "slope": 0.1953345243925785,
+        "training_seed": 3
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.000_h0",
+        "slope": 0.19679426646066672,
+        "training_seed": 4
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h101",
+        "slope": 0.19643425337688786,
+        "training_seed": 0
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h101",
+        "slope": 0.19562474932065216,
+        "training_seed": 1
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h101",
+        "slope": 0.19611969232007034,
+        "training_seed": 2
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h101",
+        "slope": 0.19587927188387266,
+        "training_seed": 3
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h101",
+        "slope": 0.19445621453038348,
+        "training_seed": 4
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h202",
+        "slope": 0.19612586983126842,
+        "training_seed": 0
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h202",
+        "slope": 0.19667114490763157,
+        "training_seed": 1
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h202",
+        "slope": 0.2010448755629395,
+        "training_seed": 2
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h202",
+        "slope": 0.19903173007874514,
+        "training_seed": 3
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h202",
+        "slope": 0.19817665945805338,
+        "training_seed": 4
+      }
+    ],
+    "curve_slope_max": 0.2010448755629395,
+    "curve_slope_mean": 0.19672538753034186,
+    "curve_slope_min": 0.19445621453038348,
+    "curve_slope_std": 0.001639939573323366,
+    "curve_slopes": [
+      0.19633264518889035,
+      0.19726613985707928,
+      0.19558877578540884,
+      0.1953345243925785,
+      0.19679426646066672,
+      0.19643425337688786,
+      0.19562474932065216,
+      0.19611969232007034,
+      0.19587927188387266,
+      0.19445621453038348,
+      0.19612586983126842,
+      0.19667114490763157,
+      0.2010448755629395,
+      0.19903173007874514,
+      0.19817665945805338
+    ],
+    "estimate": 0.19672538753034186,
+    "leave_one_hierarchy_out": [
+      0.19695644612705046,
+      0.19723666315232619,
+      0.195983053311649
+    ],
+    "leave_one_seed_out": [
+      0.1968323370465068,
+      0.19677656490581374,
+      0.19651062244055909,
+      0.19671960721666096,
+      0.19678780604216872
+    ],
+    "leave_one_support_out": [
+      0.2059035394028566,
+      0.1954193044911434,
+      0.19804671511159364,
+      0.18751166505970404
+    ]
+  },
+  "estimand_definitions": {
+    "direct_coarse_slope": "mean complete-curve slope of log(direct-coarse MAE) versus log(reporting support count)",
+    "fine_then_project_slope": "mean complete-curve slope of log(fine-then-project MAE) versus log(reporting support count)",
+    "paired_effect_by_support": "paired direct-coarse minus fine-then-project MAE on an identical reporting target",
+    "paired_ratio_slope": "mean complete-curve slope of log(direct-coarse MAE / fine-then-project MAE) versus log(reporting support count), algebraically equal to the paired direct-minus-projected slope difference"
+  },
+  "fine_then_project_slope": {
+    "ci_high": 0.20216363487295883,
+    "ci_low": 0.19917304087451107,
+    "curve_records": [
+      {
+        "partition_id": "nested_agglomerative_j0.000_h0",
+        "slope": 0.198250240403165,
+        "training_seed": 0
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.000_h0",
+        "slope": 0.20013988689611578,
+        "training_seed": 1
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.000_h0",
+        "slope": 0.1999118940823768,
+        "training_seed": 2
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.000_h0",
+        "slope": 0.20139653338140065,
+        "training_seed": 3
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.000_h0",
+        "slope": 0.2015128409472642,
+        "training_seed": 4
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h101",
+        "slope": 0.19777801461082148,
+        "training_seed": 0
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h101",
+        "slope": 0.19962473740905143,
+        "training_seed": 1
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h101",
+        "slope": 0.1994058117160433,
+        "training_seed": 2
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h101",
+        "slope": 0.20088122346221052,
+        "training_seed": 3
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h101",
+        "slope": 0.20101532287534207,
+        "training_seed": 4
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h202",
+        "slope": 0.20010341063345324,
+        "training_seed": 0
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h202",
+        "slope": 0.20181215678357506,
+        "training_seed": 1
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h202",
+        "slope": 0.20168556685323796,
+        "training_seed": 2
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h202",
+        "slope": 0.20319254555859415,
+        "training_seed": 3
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h202",
+        "slope": 0.20327857569059535,
+        "training_seed": 4
+      }
+    ],
+    "curve_slope_max": 0.20327857569059535,
+    "curve_slope_mean": 0.2006659174202165,
+    "curve_slope_min": 0.19777801461082148,
+    "curve_slope_std": 0.001580957578698029,
+    "curve_slopes": [
+      0.198250240403165,
+      0.20013988689611578,
+      0.1999118940823768,
+      0.20139653338140065,
+      0.2015128409472642,
+      0.19777801461082148,
+      0.19962473740905143,
+      0.1994058117160433,
+      0.20088122346221052,
+      0.20101532287534207,
+      0.20010341063345324,
+      0.20181215678357506,
+      0.20168556685323796,
+      0.20319254555859415,
+      0.20327857569059535
+    ],
+    "estimate": 0.2006659174202165,
+    "leave_one_hierarchy_out": [
+      0.20087773655929247,
+      0.20112836512297783,
+      0.19999165057837914
+    ],
+    "leave_one_seed_out": [
+      0.2011547579713173,
+      0.20070099835120872,
+      0.20074879072096574,
+      0.20037653824175347,
+      0.20034850181583716
+    ],
+    "leave_one_support_out": [
+      0.21384559401603756,
+      0.1985584969203214,
+      0.20209950924720627,
+      0.18905850772784225
+    ]
+  },
+  "n_bootstrap": 5000,
+  "paired_effect_by_support": {
+    "160": {
+      "ci_high": 0.012389785627587004,
+      "ci_low": 0.0040003387866872405,
+      "direct_minus_fine_project_max": 0.01563528856845431,
+      "direct_minus_fine_project_mean": 0.008058160796693147,
+      "direct_minus_fine_project_min": 0.00016293922355070656,
+      "direct_minus_fine_project_std": 0.005172041220119908,
+      "direct_over_fine_project_mean": 1.0074449268122048,
+      "leave_one_hierarchy_out": [
+        0.008314657755805222,
+        0.008295383932285193,
+        0.007564440701989028
+      ],
+      "leave_one_seed_out": [
+        0.0073959033439629325,
+        0.00621016073447711,
+        0.008411159346048839,
+        0.008646648275386118,
+        0.009626932283590739
+      ],
+      "paired_records": [
+        {
+          "direct_coarse_mae": 1.0896306751739875,
+          "direct_minus_fine_project": 0.010891784763776391,
+          "direct_over_fine_project": 1.010096775837603,
+          "fine_then_project_mae": 1.078738890410211,
+          "partition_id": "nested_agglomerative_j0.000_h0",
+          "training_seed": 0
+        },
+        {
+          "direct_coarse_mae": 1.093982575709647,
+          "direct_minus_fine_project": 0.01563528856845431,
+          "direct_over_fine_project": 1.0144993071850767,
+          "fine_then_project_mae": 1.0783472871411928,
+          "partition_id": "nested_agglomerative_j0.000_h0",
+          "training_seed": 1
+        },
+        {
+          "direct_coarse_mae": 1.0875997137526296,
+          "direct_minus_fine_project": 0.004149357152748667,
+          "direct_over_fine_project": 1.0038297621367447,
+          "fine_then_project_mae": 1.083450356599881,
+          "partition_id": "nested_agglomerative_j0.000_h0",
+          "training_seed": 2
+        },
+        {
+          "direct_coarse_mae": 1.088484228554948,
+          "direct_minus_fine_project": 0.00456881950969068,
+          "direct_over_fine_project": 1.0042151070752976,
+          "fine_then_project_mae": 1.0839154090452574,
+          "partition_id": "nested_agglomerative_j0.000_h0",
+          "training_seed": 3
+        },
+        {
+          "direct_coarse_mae": 1.0893223935116552,
+          "direct_minus_fine_project": 0.0024805843976749564,
+          "direct_over_fine_project": 1.0022823785180819,
+          "fine_then_project_mae": 1.0868418091139802,
+          "partition_id": "nested_agglomerative_j0.000_h0",
+          "training_seed": 4
+        },
+        {
+          "direct_coarse_mae": 1.0876360336937585,
+          "direct_minus_fine_project": 0.006709468636137084,
+          "direct_over_fine_project": 1.0062071456591313,
+          "fine_then_project_mae": 1.0809265650576214,
+          "partition_id": "nested_agglomerative_j0.030_h101",
+          "training_seed": 0
+        },
+        {
+          "direct_coarse_mae": 1.0961704687942375,
+          "direct_minus_fine_project": 0.015624711109127887,
+          "direct_over_fine_project": 1.0144600180029406,
+          "fine_then_project_mae": 1.0805457576851096,
+          "partition_id": "nested_agglomerative_j0.030_h101",
+          "training_seed": 1
+        },
+        {
+          "direct_coarse_mae": 1.0933719106988704,
+          "direct_minus_fine_project": 0.0077828617215789375,
+          "direct_over_fine_project": 1.0071692522404412,
+          "fine_then_project_mae": 1.0855890489772915,
+          "partition_id": "nested_agglomerative_j0.030_h101",
+          "training_seed": 2
+        },
+        {
+          "direct_coarse_mae": 1.091122099568972,
+          "direct_minus_fine_project": 0.005095830234618681,
+          "direct_over_fine_project": 1.004692179534241,
+          "fine_then_project_mae": 1.0860262693343534,
+          "partition_id": "nested_agglomerative_j0.030_h101",
+          "training_seed": 3
+        },
+        {
+          "direct_coarse_mae": 1.0916294594255993,
+          "direct_minus_fine_project": 0.002705700926082688,
+          "direct_over_fine_project": 1.0024847478117394,
+          "fine_then_project_mae": 1.0889237584995166,
+          "partition_id": "nested_agglomerative_j0.030_h101",
+          "training_seed": 4
+        },
+        {
+          "direct_coarse_mae": 1.0965989747365872,
+          "direct_minus_fine_project": 0.014520318422928558,
+          "direct_over_fine_project": 1.0134189121448853,
+          "fine_then_project_mae": 1.0820786563136586,
+          "partition_id": "nested_agglomerative_j0.030_h202",
+          "training_seed": 0
+        },
+        {
+          "direct_coarse_mae": 1.0967377633395705,
+          "direct_minus_fine_project": 0.015090483459089699,
+          "direct_over_fine_project": 1.0139513903837092,
+          "fine_then_project_mae": 1.0816472798804808,
+          "partition_id": "nested_agglomerative_j0.030_h202",
+          "training_seed": 1
+        },
+        {
+          "direct_coarse_mae": 1.0947795350577387,
+          "direct_minus_fine_project": 0.008006280923483544,
+          "direct_over_fine_project": 1.0073670205749234,
+          "fine_then_project_mae": 1.0867732541342552,
+          "partition_id": "nested_agglomerative_j0.030_h202",
+          "training_seed": 2
+        },
+        {
+          "direct_coarse_mae": 1.0946762155998497,
+          "direct_minus_fine_project": 0.007447982901454431,
+          "direct_over_fine_project": 1.0068504318389242,
+          "fine_then_project_mae": 1.0872282326983953,
+          "partition_id": "nested_agglomerative_j0.030_h202",
+          "training_seed": 3
+        },
+        {
+          "direct_coarse_mae": 1.0902525383778696,
+          "direct_minus_fine_project": 0.00016293922355070656,
+          "direct_over_fine_project": 1.0001494732393348,
+          "fine_then_project_mae": 1.090089599154319,
+          "partition_id": "nested_agglomerative_j0.030_h202",
+          "training_seed": 4
+        }
+      ],
+      "paired_values": [
+        0.010891784763776391,
+        0.01563528856845431,
+        0.004149357152748667,
+        0.00456881950969068,
+        0.0024805843976749564,
+        0.006709468636137084,
+        0.015624711109127887,
+        0.0077828617215789375,
+        0.005095830234618681,
+        0.002705700926082688,
+        0.014520318422928558,
+        0.015090483459089699,
+        0.008006280923483544,
+        0.007447982901454431,
+        0.00016293922355070656
+      ]
+    },
+    "20": {
+      "ci_high": 0.013109164503290997,
+      "ci_low": 0.008263727634336353,
+      "direct_minus_fine_project_max": 0.01681868856722535,
+      "direct_minus_fine_project_mean": 0.010436027311104127,
+      "direct_minus_fine_project_min": 0.004801411731798044,
+      "direct_minus_fine_project_std": 0.003297124188351576,
+      "direct_over_fine_project_mean": 1.0146017500867655,
+      "leave_one_hierarchy_out": [
+        0.010682952143337943,
+        0.010406363837075194,
+        0.010218765952899245
+      ],
+      "leave_one_seed_out": [
+        0.010455393105061725,
+        0.009331311966280342,
+        0.011175672786198429,
+        0.010486167935765928,
+        0.010731590762214213
+      ],
+      "paired_records": [
+        {
+          "direct_coarse_mae": 0.7234955632499867,
+          "direct_minus_fine_project": 0.008149678942103611,
+          "direct_over_fine_project": 1.0113926411277094,
+          "fine_then_project_mae": 0.715345884307883,
+          "partition_id": "nested_agglomerative_j0.000_h0",
+          "training_seed": 0
+        },
+        {
+          "direct_coarse_mae": 0.725984646542933,
+          "direct_minus_fine_project": 0.013485313483283634,
+          "direct_over_fine_project": 1.018926773482544,
+          "fine_then_project_mae": 0.7124993330596494,
+          "partition_id": "nested_agglomerative_j0.000_h0",
+          "training_seed": 1
+        },
+        {
+          "direct_coarse_mae": 0.723590388474736,
+          "direct_minus_fine_project": 0.007439070642295764,
+          "direct_over_fine_project": 1.0103875681815562,
+          "fine_then_project_mae": 0.7161513178324402,
+          "partition_id": "nested_agglomerative_j0.000_h0",
+          "training_seed": 2
+        },
+        {
+          "direct_coarse_mae": 0.7250509220948297,
+          "direct_minus_fine_project": 0.010646595526245584,
+          "direct_over_fine_project": 1.014902759026367,
+          "fine_then_project_mae": 0.7144043265685841,
+          "partition_id": "nested_agglomerative_j0.000_h0",
+          "training_seed": 3
+        },
+        {
+          "direct_coarse_mae": 0.7257700374193652,
+          "direct_minus_fine_project": 0.00999022963925389,
+          "direct_over_fine_project": 1.0139571269413665,
+          "fine_then_project_mae": 0.7157798077801113,
+          "partition_id": "nested_agglomerative_j0.000_h0",
+          "training_seed": 4
+        },
+        {
+          "direct_coarse_mae": 0.7240541695733058,
+          "direct_minus_fine_project": 0.0075096488905027625,
+          "direct_over_fine_project": 1.0104803660815753,
+          "fine_then_project_mae": 0.716544520682803,
+          "partition_id": "nested_agglomerative_j0.030_h101",
+          "training_seed": 0
+        },
+        {
+          "direct_coarse_mae": 0.7280007973503249,
+          "direct_minus_fine_project": 0.014260664020688818,
+          "direct_over_fine_project": 1.0199801907651767,
+          "fine_then_project_mae": 0.713740133329636,
+          "partition_id": "nested_agglomerative_j0.030_h101",
+          "training_seed": 1
+        },
+        {
+          "direct_coarse_mae": 0.7275794442410422,
+          "direct_minus_fine_project": 0.010191853858086963,
+          "direct_over_fine_project": 1.0142069001397784,
+          "fine_then_project_mae": 0.7173875903829552,
+          "partition_id": "nested_agglomerative_j0.030_h101",
+          "training_seed": 2
+        },
+        {
+          "direct_coarse_mae": 0.7262328169974327,
+          "direct_minus_fine_project": 0.010602169615984702,
+          "direct_over_fine_project": 1.0148151419377844,
+          "fine_then_project_mae": 0.715630647381448,
+          "partition_id": "nested_agglomerative_j0.030_h101",
+          "training_seed": 3
+        },
+        {
+          "direct_coarse_mae": 0.7268931406561765,
+          "direct_minus_fine_project": 0.009912434910546719,
+          "direct_over_fine_project": 1.0138252463854494,
+          "fine_then_project_mae": 0.7169807057456298,
+          "partition_id": "nested_agglomerative_j0.030_h101",
+          "training_seed": 4
+        },
+        {
+          "direct_coarse_mae": 0.7299986456769263,
+          "direct_minus_fine_project": 0.015416364573214825,
+          "direct_over_fine_project": 1.0215739530364556,
+          "fine_then_project_mae": 0.7145822811037115,
+          "partition_id": "nested_agglomerative_j0.030_h202",
+          "training_seed": 0
+        },
+        {
+          "direct_coarse_mae": 0.7287420451409746,
+          "direct_minus_fine_project": 0.01681868856722535,
+          "direct_over_fine_project": 1.0236242966492461,
+          "fine_then_project_mae": 0.7119233565737493,
+          "partition_id": "nested_agglomerative_j0.030_h202",
+          "training_seed": 1
+        },
+        {
+          "direct_coarse_mae": 0.7202579831806447,
+          "direct_minus_fine_project": 0.004801411731798044,
+          "direct_over_fine_project": 1.0067109757928072,
+          "fine_then_project_mae": 0.7154565714488467,
+          "partition_id": "nested_agglomerative_j0.030_h202",
+          "training_seed": 2
+        },
+        {
+          "direct_coarse_mae": 0.7231878071645848,
+          "direct_minus_fine_project": 0.00945762929514049,
+          "direct_over_fine_project": 1.0132509869813442,
+          "fine_then_project_mae": 0.7137301778694443,
+          "partition_id": "nested_agglomerative_j0.030_h202",
+          "training_seed": 3
+        },
+        {
+          "direct_coarse_mae": 0.7228458056519337,
+          "direct_minus_fine_project": 0.007858655970190753,
+          "direct_over_fine_project": 1.0109913247723248,
+          "fine_then_project_mae": 0.7149871496817429,
+          "partition_id": "nested_agglomerative_j0.030_h202",
+          "training_seed": 4
+        }
+      ],
+      "paired_values": [
+        0.008149678942103611,
+        0.013485313483283634,
+        0.007439070642295764,
+        0.010646595526245584,
+        0.00999022963925389,
+        0.0075096488905027625,
+        0.014260664020688818,
+        0.010191853858086963,
+        0.010602169615984702,
+        0.009912434910546719,
+        0.015416364573214825,
+        0.01681868856722535,
+        0.004801411731798044,
+        0.00945762929514049,
+        0.007858655970190753
+      ]
+    },
+    "40": {
+      "ci_high": 0.016600348276568578,
+      "ci_low": 0.01353773985618268,
+      "direct_minus_fine_project_max": 0.019016750123850956,
+      "direct_minus_fine_project_mean": 0.014980532971622348,
+      "direct_minus_fine_project_min": 0.01138419945745528,
+      "direct_minus_fine_project_std": 0.0022148248563116104,
+      "direct_over_fine_project_mean": 1.018590984815108,
+      "leave_one_hierarchy_out": [
+        0.014841566785310378,
+        0.015079452577699281,
+        0.015020579551857382
+      ],
+      "leave_one_seed_out": [
+        0.01518634455344342,
+        0.014263441191490145,
+        0.0152363478117478,
+        0.014901227599015096,
+        0.015315303702415276
+      ],
+      "paired_records": [
+        {
+          "direct_coarse_mae": 0.8218411949537235,
+          "direct_minus_fine_project": 0.01584280849114117,
+          "direct_over_fine_project": 1.019656129289133,
+          "fine_then_project_mae": 0.8059983864625824,
+          "partition_id": "nested_agglomerative_j0.000_h0",
+          "training_seed": 0
+        },
+        {
+          "direct_coarse_mae": 0.8211010816585311,
+          "direct_minus_fine_project": 0.01725088558234933,
+          "direct_over_fine_project": 1.0214603239093,
+          "fine_then_project_mae": 0.8038501960761818,
+          "partition_id": "nested_agglomerative_j0.000_h0",
+          "training_seed": 1
+        },
+        {
+          "direct_coarse_mae": 0.8238879321584064,
+          "direct_minus_fine_project": 0.016615132619807627,
+          "direct_over_fine_project": 1.0205818065829841,
+          "fine_then_project_mae": 0.8072727995385988,
+          "partition_id": "nested_agglomerative_j0.000_h0",
+          "training_seed": 2
+        },
+        {
+          "direct_coarse_mae": 0.8207137268159955,
+          "direct_minus_fine_project": 0.015199300570478025,
+          "direct_over_fine_project": 1.0188690606589401,
+          "fine_then_project_mae": 0.8055144262455175,
+          "partition_id": "nested_agglomerative_j0.000_h0",
+          "training_seed": 3
+        },
+        {
+          "direct_coarse_mae": 0.8204349086149928,
+          "direct_minus_fine_project": 0.01138419945745528,
+          "direct_over_fine_project": 1.0140710580048926,
+          "fine_then_project_mae": 0.8090507091575375,
+          "partition_id": "nested_agglomerative_j0.000_h0",
+          "training_seed": 4
+        },
+        {
+          "direct_coarse_mae": 0.8203800141152482,
+          "direct_minus_fine_project": 0.013509787750138558,
+          "direct_over_fine_project": 1.0167434456108253,
+          "fine_then_project_mae": 0.8068702263651096,
+          "partition_id": "nested_agglomerative_j0.030_h101",
+          "training_seed": 0
+        },
+        {
+          "direct_coarse_mae": 0.8237742748587759,
+          "direct_minus_fine_project": 0.019016750123850956,
+          "direct_over_fine_project": 1.023630409830731,
+          "fine_then_project_mae": 0.8047575247349249,
+          "partition_id": "nested_agglomerative_j0.030_h101",
+          "training_seed": 1
+        },
+        {
+          "direct_coarse_mae": 0.819422188150455,
+          "direct_minus_fine_project": 0.01140395495216695,
+          "direct_over_fine_project": 1.0141134871511845,
+          "fine_then_project_mae": 0.808018233198288,
+          "partition_id": "nested_agglomerative_j0.030_h101",
+          "training_seed": 2
+        },
+        {
+          "direct_coarse_mae": 0.8204802327689958,
+          "direct_minus_fine_project": 0.014109023343967353,
+          "direct_over_fine_project": 1.0174969333962551,
+          "fine_then_project_mae": 0.8063712094250285,
+          "partition_id": "nested_agglomerative_j0.030_h101",
+          "training_seed": 3
+        },
+        {
+          "direct_coarse_mae": 0.8256970033925494,
+          "direct_minus_fine_project": 0.01587395262721858,
+          "direct_over_fine_project": 1.0196017544971296,
+          "fine_then_project_mae": 0.8098230507653308,
+          "partition_id": "nested_agglomerative_j0.030_h101",
+          "training_seed": 4
+        },
+        {
+          "direct_coarse_mae": 0.8170400067902748,
+          "direct_minus_fine_project": 0.01311926369173444,
+          "direct_over_fine_project": 1.016319100862069,
+          "fine_then_project_mae": 0.8039207430985403,
+          "partition_id": "nested_agglomerative_j0.030_h202",
+          "training_seed": 0
+        },
+        {
+          "direct_coarse_mae": 0.8193320253515234,
+          "direct_minus_fine_project": 0.01727906457025319,
+          "direct_over_fine_project": 1.0215435456449433,
+          "fine_then_project_mae": 0.8020529607812702,
+          "partition_id": "nested_agglomerative_j0.030_h202",
+          "training_seed": 1
+        },
+        {
+          "direct_coarse_mae": 0.8191060049637963,
+          "direct_minus_fine_project": 0.013852733261387029,
+          "direct_over_fine_project": 1.0172029518515344,
+          "fine_then_project_mae": 0.8052532717024092,
+          "partition_id": "nested_agglomerative_j0.030_h202",
+          "training_seed": 2
+        },
+        {
+          "direct_coarse_mae": 0.8199389240047602,
+          "direct_minus_fine_project": 0.016584939471708693,
+          "direct_over_fine_project": 1.0206446221603651,
+          "fine_then_project_mae": 0.8033539845330515,
+          "partition_id": "nested_agglomerative_j0.030_h202",
+          "training_seed": 3
+        },
+        {
+          "direct_coarse_mae": 0.8208772323220291,
+          "direct_minus_fine_project": 0.013666198060678036,
+          "direct_over_fine_project": 1.0169301427763353,
+          "fine_then_project_mae": 0.8072110342613511,
+          "partition_id": "nested_agglomerative_j0.030_h202",
+          "training_seed": 4
+        }
+      ],
+      "paired_values": [
+        0.01584280849114117,
+        0.01725088558234933,
+        0.016615132619807627,
+        0.015199300570478025,
+        0.01138419945745528,
+        0.013509787750138558,
+        0.019016750123850956,
+        0.01140395495216695,
+        0.014109023343967353,
+        0.01587395262721858,
+        0.01311926369173444,
+        0.01727906457025319,
+        0.013852733261387029,
+        0.016584939471708693,
+        0.013666198060678036
+      ]
+    },
+    "80": {
+      "ci_high": 0.013456480974165748,
+      "ci_low": 0.009844746456186614,
+      "direct_minus_fine_project_max": 0.018706287279759537,
+      "direct_minus_fine_project_mean": 0.01154191581564276,
+      "direct_minus_fine_project_min": 0.0071926397094875805,
+      "direct_minus_fine_project_std": 0.002924860805244643,
+      "direct_over_fine_project_mean": 1.012423124895748,
+      "leave_one_hierarchy_out": [
+        0.011805336113510655,
+        0.011289558237429364,
+        0.011530853095988258
+      ],
+      "leave_one_seed_out": [
+        0.011105011446177574,
+        0.011281997087797683,
+        0.01187648139713344,
+        0.011951283089329995,
+        0.011494806057775106
+      ],
+      "paired_records": [
+        {
+          "direct_coarse_mae": 0.9381617313312766,
+          "direct_minus_fine_project": 0.009353399292643227,
+          "direct_over_fine_project": 1.0100703223367016,
+          "fine_then_project_mae": 0.9288083320386333,
+          "partition_id": "nested_agglomerative_j0.000_h0",
+          "training_seed": 0
+        },
+        {
+          "direct_coarse_mae": 0.9418418201168979,
+          "direct_minus_fine_project": 0.013444985446310675,
+          "direct_over_fine_project": 1.0144819380508565,
+          "fine_then_project_mae": 0.9283968346705872,
+          "partition_id": "nested_agglomerative_j0.000_h0",
+          "training_seed": 1
+        },
+        {
+          "direct_coarse_mae": 0.9412828356584567,
+          "direct_minus_fine_project": 0.009311787116504266,
+          "direct_over_fine_project": 1.0099914982671108,
+          "fine_then_project_mae": 0.9319710485419525,
+          "partition_id": "nested_agglomerative_j0.000_h0",
+          "training_seed": 2
+        },
+        {
+          "direct_coarse_mae": 0.9393908222649224,
+          "direct_minus_fine_project": 0.007889757346616899,
+          "direct_over_fine_project": 1.0084699391592309,
+          "fine_then_project_mae": 0.9315010649183055,
+          "partition_id": "nested_agglomerative_j0.000_h0",
+          "training_seed": 3
+        },
+        {
+          "direct_coarse_mae": 0.9492524186657125,
+          "direct_minus_fine_project": 0.015075446897459766,
+          "direct_over_fine_project": 1.0161376777131685,
+          "fine_then_project_mae": 0.9341769717682528,
+          "partition_id": "nested_agglomerative_j0.000_h0",
+          "training_seed": 4
+        },
+        {
+          "direct_coarse_mae": 0.9445033664738123,
+          "direct_minus_fine_project": 0.018706287279759537,
+          "direct_over_fine_project": 1.020205601961981,
+          "fine_then_project_mae": 0.9257970791940527,
+          "partition_id": "nested_agglomerative_j0.030_h101",
+          "training_seed": 0
+        },
+        {
+          "direct_coarse_mae": 0.9363941057080575,
+          "direct_minus_fine_project": 0.01108624911624323,
+          "direct_over_fine_project": 1.011981146639214,
+          "fine_then_project_mae": 0.9253078565918142,
+          "partition_id": "nested_agglomerative_j0.030_h101",
+          "training_seed": 1
+        },
+        {
+          "direct_coarse_mae": 0.9402088737504284,
+          "direct_minus_fine_project": 0.01133299382269326,
+          "direct_over_fine_project": 1.0122007623059122,
+          "fine_then_project_mae": 0.9288758799277351,
+          "partition_id": "nested_agglomerative_j0.030_h101",
+          "training_seed": 2
+        },
+        {
+          "direct_coarse_mae": 0.9404398847691193,
+          "direct_minus_fine_project": 0.011914984932164141,
+          "direct_over_fine_project": 1.0128321652270782,
+          "fine_then_project_mae": 0.9285248998369552,
+          "partition_id": "nested_agglomerative_j0.030_h101",
+          "training_seed": 3
+        },
+        {
+          "direct_coarse_mae": 0.9383788541715019,
+          "direct_minus_fine_project": 0.0071926397094875805,
+          "direct_over_fine_project": 1.0077241690198808,
+          "fine_then_project_mae": 0.9311862144620143,
+          "partition_id": "nested_agglomerative_j0.030_h101",
+          "training_seed": 4
+        },
+        {
+          "direct_coarse_mae": 0.938563534173571,
+          "direct_minus_fine_project": 0.011808913308107738,
+          "direct_over_fine_project": 1.0127422222044924,
+          "fine_then_project_mae": 0.9267546208654632,
+          "partition_id": "nested_agglomerative_j0.030_h202",
+          "training_seed": 0
+        },
+        {
+          "direct_coarse_mae": 0.9395332582299045,
+          "direct_minus_fine_project": 0.013213537618515292,
+          "direct_over_fine_project": 1.0142645539380226,
+          "fine_then_project_mae": 0.9263197206113892,
+          "partition_id": "nested_agglomerative_j0.030_h202",
+          "training_seed": 1
+        },
+        {
+          "direct_coarse_mae": 0.9397876216397499,
+          "direct_minus_fine_project": 0.009966179529842578,
+          "direct_over_fine_project": 1.0107183799797386,
+          "fine_then_project_mae": 0.9298214421099074,
+          "partition_id": "nested_agglomerative_j0.030_h202",
+          "training_seed": 2
+        },
+        {
+          "direct_coarse_mae": 0.9393402931883195,
+          "direct_minus_fine_project": 0.009908597883900416,
+          "direct_over_fine_project": 1.010660921005771,
+          "fine_then_project_mae": 0.929431695304419,
+          "partition_id": "nested_agglomerative_j0.030_h202",
+          "training_seed": 3
+        },
+        {
+          "direct_coarse_mae": 0.9449418339831128,
+          "direct_minus_fine_project": 0.012922977934392788,
+          "direct_over_fine_project": 1.0138655756270636,
+          "fine_then_project_mae": 0.93201885604872,
+          "partition_id": "nested_agglomerative_j0.030_h202",
+          "training_seed": 4
+        }
+      ],
+      "paired_values": [
+        0.009353399292643227,
+        0.013444985446310675,
+        0.009311787116504266,
+        0.007889757346616899,
+        0.015075446897459766,
+        0.018706287279759537,
+        0.01108624911624323,
+        0.01133299382269326,
+        0.011914984932164141,
+        0.0071926397094875805,
+        0.011808913308107738,
+        0.013213537618515292,
+        0.009966179529842578,
+        0.009908597883900416,
+        0.012922977934392788
+      ]
+    }
+  },
+  "paired_ratio_slope": {
+    "ci_high": -0.002737987959990596,
+    "ci_low": -0.005091888016178834,
+    "curve_records": [
+      {
+        "partition_id": "nested_agglomerative_j0.000_h0",
+        "slope": -0.0019175952142746846,
+        "training_seed": 0
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.000_h0",
+        "slope": -0.0028737470390365876,
+        "training_seed": 1
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.000_h0",
+        "slope": -0.004323118296967893,
+        "training_seed": 2
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.000_h0",
+        "slope": -0.00606200898882212,
+        "training_seed": 3
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.000_h0",
+        "slope": -0.004718574486597491,
+        "training_seed": 4
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h101",
+        "slope": -0.0013437612339335817,
+        "training_seed": 0
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h101",
+        "slope": -0.003999988088399331,
+        "training_seed": 1
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h101",
+        "slope": -0.00328611939597291,
+        "training_seed": 2
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h101",
+        "slope": -0.005001951578337906,
+        "training_seed": 3
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h101",
+        "slope": -0.00655910834495861,
+        "training_seed": 4
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h202",
+        "slope": -0.003977540802184762,
+        "training_seed": 0
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h202",
+        "slope": -0.005141011875943386,
+        "training_seed": 1
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h202",
+        "slope": -0.0006406912902984797,
+        "training_seed": 2
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h202",
+        "slope": -0.0041608154798490294,
+        "training_seed": 3
+      },
+      {
+        "partition_id": "nested_agglomerative_j0.030_h202",
+        "slope": -0.005101916232541944,
+        "training_seed": 4
+      }
+    ],
+    "curve_slope_max": -0.0006406912902984797,
+    "curve_slope_mean": -0.003940529889874581,
+    "curve_slope_min": -0.00655910834495861,
+    "curve_slope_std": 0.001676945814824019,
+    "curve_slopes": [
+      -0.0019175952142746846,
+      -0.0028737470390365876,
+      -0.004323118296967893,
+      -0.00606200898882212,
+      -0.004718574486597491,
+      -0.0013437612339335817,
+      -0.003999988088399331,
+      -0.00328611939597291,
+      -0.005001951578337906,
+      -0.00655910834495861,
+      -0.003977540802184762,
+      -0.005141011875943386,
+      -0.0006406912902984797,
+      -0.0041608154798490294,
+      -0.005101916232541944
+    ],
+    "estimate": -0.003940529889874581,
+    "leave_one_hierarchy_out": [
+      -0.003921290432241994,
+      -0.0038917019706516376,
+      -0.004008597266730111
+    ],
+    "leave_one_seed_out": [
+      -0.004322420924810473,
+      -0.003924433445394951,
+      -0.004238168280406619,
+      -0.003656931025092472,
+      -0.0035606957736683893
+    ],
+    "leave_one_support_out": [
+      -0.007942054613180972,
+      -0.003139192429177959,
+      -0.004052794135612635,
+      -0.0015468426681382133
+    ]
+  },
+  "partition_ids": [
+    "nested_agglomerative_j0.000_h0",
+    "nested_agglomerative_j0.030_h101",
+    "nested_agglomerative_j0.030_h202"
+  ],
+  "random_seed": 1901,
+  "support_counts": [
+    20,
+    40,
+    80,
+    160
+  ],
+  "training_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}

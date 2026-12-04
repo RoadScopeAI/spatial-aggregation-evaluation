@@ -1,0 +1,246 @@
+{
+  "common_support": {
+    "metr_la": {
+      "allowed_claim": "A replicated representation contrast is directionally stable and practically detectable on the common reporting support.",
+      "claim_boundary": "The contrast does not identify why representations differ without matched compute and capacity.",
+      "dominant_direction": "fine-then-project_better",
+      "placement": "main",
+      "practical_supports": 3,
+      "required_same_direction_supports": 3,
+      "resolved_supports": 4,
+      "same_direction_supports": 4,
+      "thresholds": {
+        "minimum_absolute_ratio_shift": 0.01,
+        "minimum_ci_resolved_supports": 2,
+        "minimum_practical_supports": 2,
+        "practical_supports_must_match_dominant_direction": true,
+        "requires_hierarchy_seed_leave_one_sign_stability": true
+      }
+    },
+    "pems_bay": {
+      "allowed_claim": "A replicated representation contrast is directionally stable and practically detectable on the common reporting support.",
+      "claim_boundary": "The contrast does not identify why representations differ without matched compute and capacity.",
+      "dominant_direction": "fine-then-project_better",
+      "placement": "main",
+      "practical_supports": 3,
+      "required_same_direction_supports": 3,
+      "resolved_supports": 4,
+      "same_direction_supports": 4,
+      "thresholds": {
+        "minimum_absolute_ratio_shift": 0.01,
+        "minimum_ci_resolved_supports": 2,
+        "minimum_practical_supports": 2,
+        "practical_supports_must_match_dominant_direction": true,
+        "requires_hierarchy_seed_leave_one_sign_stability": true
+      }
+    }
+  },
+  "fixed_target": {
+    "metr_la_dcrnn": {
+      "claim_boundary": "Report exact observed-graph contrasts; never call them a universal graph-value bound.",
+      "contrasts": {
+        "graph_off": {
+          "allowed_claim": "Observed-graph uplift has a leave-one-factor-stable positive log-context trend in the evaluated settings.",
+          "full_context_ci": [
+            0.026984943247914676,
+            0.04566662154096007
+          ],
+          "full_context_mean_uplift": 0.03684537866444967,
+          "full_context_positive_pair_fraction": 1.0,
+          "main_result": true,
+          "target_set_sign_heterogeneity": false,
+          "trend_direction": "increasing",
+          "trend_resolved": true
+        },
+        "identity": {
+          "allowed_claim": "Observed-graph uplift has a leave-one-factor-stable positive log-context trend in the evaluated settings.",
+          "full_context_ci": [
+            0.024843291764804234,
+            0.044666944871153136
+          ],
+          "full_context_mean_uplift": 0.035329363396225735,
+          "full_context_positive_pair_fraction": 0.95,
+          "main_result": true,
+          "target_set_sign_heterogeneity": false,
+          "trend_direction": "increasing",
+          "trend_resolved": true
+        },
+        "shuffled": {
+          "allowed_claim": "Observed-graph uplift has a leave-one-factor-stable positive log-context trend in the evaluated settings.",
+          "full_context_ci": [
+            0.005375352481420083,
+            0.0278662477068429
+          ],
+          "full_context_mean_uplift": 0.017700193922426992,
+          "full_context_positive_pair_fraction": 0.9,
+          "main_result": true,
+          "target_set_sign_heterogeneity": true,
+          "trend_direction": "increasing",
+          "trend_resolved": true
+        }
+      },
+      "placement": "main"
+    },
+    "metr_la_gwn": {
+      "claim_boundary": "Report exact observed-graph contrasts; never call them a universal graph-value bound.",
+      "contrasts": {
+        "graph_off": {
+          "allowed_claim": "Observed-graph uplift has a leave-one-factor-stable positive log-context trend in the evaluated settings.",
+          "full_context_ci": [
+            0.02905503714666333,
+            0.056077897607142546
+          ],
+          "full_context_mean_uplift": 0.04391714014180285,
+          "full_context_positive_pair_fraction": 0.925,
+          "main_result": true,
+          "target_set_sign_heterogeneity": false,
+          "trend_direction": "increasing",
+          "trend_resolved": true
+        },
+        "identity": {
+          "allowed_claim": "Observed-graph uplift has a leave-one-factor-stable positive log-context trend in the evaluated settings.",
+          "full_context_ci": [
+            0.019765168074762574,
+            0.044992710548258805
+          ],
+          "full_context_mean_uplift": 0.03297525119513407,
+          "full_context_positive_pair_fraction": 0.925,
+          "main_result": true,
+          "target_set_sign_heterogeneity": false,
+          "trend_direction": "increasing",
+          "trend_resolved": true
+        },
+        "shuffled": {
+          "allowed_claim": "Observed-graph uplift has a leave-one-factor-stable positive log-context trend in the evaluated settings.",
+          "full_context_ci": [
+            0.007035564425562938,
+            0.03369914152633881
+          ],
+          "full_context_mean_uplift": 0.02099022553561987,
+          "full_context_positive_pair_fraction": 0.875,
+          "main_result": true,
+          "target_set_sign_heterogeneity": true,
+          "trend_direction": "increasing",
+          "trend_resolved": true
+        }
+      },
+      "placement": "main"
+    },
+    "pems_bay_dcrnn": {
+      "claim_boundary": "Report exact observed-graph contrasts; never call them a universal graph-value bound.",
+      "contrasts": {
+        "graph_off": {
+          "allowed_claim": "Observed-graph uplift has a leave-one-factor-stable positive log-context trend in the evaluated settings.",
+          "full_context_ci": [
+            0.021990789119334348,
+            0.03305302597457094
+          ],
+          "full_context_mean_uplift": 0.02753760812451166,
+          "full_context_positive_pair_fraction": 1.0,
+          "main_result": true,
+          "target_set_sign_heterogeneity": false,
+          "trend_direction": "increasing",
+          "trend_resolved": true
+        },
+        "identity": {
+          "allowed_claim": "Observed-graph uplift has a leave-one-factor-stable positive log-context trend in the evaluated settings.",
+          "full_context_ci": [
+            0.021258492726133615,
+            0.03767993570895788
+          ],
+          "full_context_mean_uplift": 0.029149591991187697,
+          "full_context_positive_pair_fraction": 1.0,
+          "main_result": true,
+          "target_set_sign_heterogeneity": false,
+          "trend_direction": "increasing",
+          "trend_resolved": true
+        },
+        "shuffled": {
+          "allowed_claim": "Observed-graph uplift has a leave-one-factor-stable positive log-context trend in the evaluated settings.",
+          "full_context_ci": [
+            0.01216291029946026,
+            0.024888041968323525
+          ],
+          "full_context_mean_uplift": 0.01878238385358396,
+          "full_context_positive_pair_fraction": 0.975,
+          "main_result": true,
+          "target_set_sign_heterogeneity": false,
+          "trend_direction": "increasing",
+          "trend_resolved": true
+        }
+      },
+      "placement": "main"
+    },
+    "pems_bay_gwn": {
+      "claim_boundary": "Report exact observed-graph contrasts; never call them a universal graph-value bound.",
+      "contrasts": {
+        "graph_off": {
+          "allowed_claim": "Observed-graph uplift has a leave-one-factor-stable positive log-context trend in the evaluated settings.",
+          "full_context_ci": [
+            -0.013610378906831122,
+            0.01921382230009868
+          ],
+          "full_context_mean_uplift": 0.005000780069907196,
+          "full_context_positive_pair_fraction": 0.625,
+          "main_result": true,
+          "target_set_sign_heterogeneity": true,
+          "trend_direction": "increasing",
+          "trend_resolved": true
+        },
+        "identity": {
+          "allowed_claim": "Observed-graph uplift has a leave-one-factor-stable positive log-context trend in the evaluated settings.",
+          "full_context_ci": [
+            0.04527638058329156,
+            0.08122174232266503
+          ],
+          "full_context_mean_uplift": 0.06594644792181341,
+          "full_context_positive_pair_fraction": 0.975,
+          "main_result": true,
+          "target_set_sign_heterogeneity": false,
+          "trend_direction": "increasing",
+          "trend_resolved": true
+        },
+        "shuffled": {
+          "allowed_claim": "Observed-graph uplift has a leave-one-factor-stable positive log-context trend in the evaluated settings.",
+          "full_context_ci": [
+            0.003859412109757284,
+            0.02343761397085363
+          ],
+          "full_context_mean_uplift": 0.013301851299179735,
+          "full_context_positive_pair_fraction": 0.8,
+          "main_result": true,
+          "target_set_sign_heterogeneity": true,
+          "trend_direction": "increasing",
+          "trend_resolved": true
+        }
+      },
+      "placement": "main"
+    }
+  },
+  "flow_operator": {
+    "allowed_claim": "Matched detector-total and mean detector-flow targets yield a stable operator-dependent slope difference.",
+    "claim_boundary": "Neither target is a deduplicated conservation-aware regional inflow.",
+    "minimum_curve_sign_fraction": 0.8,
+    "operator_difference_supported": true,
+    "paired_curve_sign_fraction": 1.0,
+    "placement": "main",
+    "sign_reversal_supported": true
+  },
+  "policy": {
+    "common_support": {
+      "minimum_absolute_ratio_shift": 0.01,
+      "minimum_direction_fraction": 0.75,
+      "minimum_practical_supports": 2,
+      "minimum_resolved_supports": 2,
+      "practical_supports_must_match_dominant_direction": true,
+      "requires_hierarchy_seed_leave_one_sign_stability": true
+    },
+    "fixed_directional_log_context_trend": "crossed CI and all target-set/seed/context leave-one estimates retain one direction",
+    "flow_operator": {
+      "minimum_paired_curve_sign_fraction": 0.8,
+      "requires_hierarchy_seed_support_leave_one_sign_stability": true,
+      "requires_resolved_paired_interval": true
+    }
+  },
+  "policy_version": "aaai_revision_predeclared_v1"
+}

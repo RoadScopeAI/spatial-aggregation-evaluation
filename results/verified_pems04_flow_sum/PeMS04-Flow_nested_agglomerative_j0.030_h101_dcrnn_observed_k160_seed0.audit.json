@@ -1,0 +1,29 @@
+{
+  "best_epoch": 99,
+  "dataset": "PeMS04-Flow",
+  "graph": {
+    "connected_components": 12,
+    "density_without_diagonal": 0.006210691823899371,
+    "largest_component_diameter": 39,
+    "mean_nonzero_degree": 0.9875,
+    "mean_weighted_degree": 0.11150872113379373,
+    "nodes": 160,
+    "nonzero_edges": 158
+  },
+  "parameters": {
+    "explicit_node_dependent_parameters": 0,
+    "total_trainable_parameters": 172481
+  },
+  "partition_id": "nested_agglomerative_j0.030_h101",
+  "profile": {
+    "forward_flops": 178189762560,
+    "forward_wall_time_sec": 0.34110765159130096,
+    "peak_cuda_memory_bytes": 199279616,
+    "profile_batch_size": 256
+  },
+  "stopped_epoch": 100,
+  "support_id": "k160",
+  "train_validation_gap": 0.0008440709313360731,
+  "train_wall_time_sec": 320.83968184888363,
+  "training_seed": 0
+}

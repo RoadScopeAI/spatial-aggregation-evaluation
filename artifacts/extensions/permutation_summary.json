@@ -1,0 +1,80 @@
+{
+  "dataset": "PeMS-Bay",
+  "model": "gwn",
+  "permutation_count": 5,
+  "inference": "Each permutation has an independent 5,000-replicate crossed target-set x training-seed analysis; no permutation-factor bootstrap is claimed.",
+  "all_trends_positive": true,
+  "all_trend_cis_above_zero": true,
+  "summaries": [
+    {
+      "permutation_seed": 0,
+      "trend_pp_per_log_node": 0.021938654905923033,
+      "trend_ci": [
+        0.013624898689290524,
+        0.030991647080629122
+      ],
+      "positive_curve_fraction": 0.95,
+      "full_uplift": 0.013301851299179735,
+      "full_uplift_ci": [
+        0.0038495974447079737,
+        0.02340961158329256
+      ]
+    },
+    {
+      "permutation_seed": 1,
+      "trend_pp_per_log_node": 0.01981714857394186,
+      "trend_ci": [
+        0.011809296848394676,
+        0.028629275585262928
+      ],
+      "positive_curve_fraction": 0.85,
+      "full_uplift": 0.011169803598831973,
+      "full_uplift_ci": [
+        -0.00044759899133211184,
+        0.022637652080710273
+      ]
+    },
+    {
+      "permutation_seed": 2,
+      "trend_pp_per_log_node": 0.01900783408903719,
+      "trend_ci": [
+        0.010981479049903544,
+        0.027800630969251876
+      ],
+      "positive_curve_fraction": 0.85,
+      "full_uplift": 0.013883785238254403,
+      "full_uplift_ci": [
+        0.002067150152471708,
+        0.0253628969465799
+      ]
+    },
+    {
+      "permutation_seed": 3,
+      "trend_pp_per_log_node": 0.01786731969030516,
+      "trend_ci": [
+        0.008022434259684408,
+        0.028215077563699828
+      ],
+      "positive_curve_fraction": 0.875,
+      "full_uplift": 0.009880918575274147,
+      "full_uplift_ci": [
+        -0.0009902104852867828,
+        0.020082970888925026
+      ]
+    },
+    {
+      "permutation_seed": 4,
+      "trend_pp_per_log_node": 0.0213539364122801,
+      "trend_ci": [
+        0.012958724259890973,
+        0.03106978870866673
+      ],
+      "positive_curve_fraction": 0.925,
+      "full_uplift": 0.01509368220056273,
+      "full_uplift_ci": [
+        0.002343629720133602,
+        0.027562226886434386
+      ]
+    }
+  ]
+}

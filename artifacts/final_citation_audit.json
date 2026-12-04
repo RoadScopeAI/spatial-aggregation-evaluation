@@ -1,0 +1,169 @@
+{
+  "audit_type": "citation_integrity_registry",
+  "audited_tex_files": [
+    "0_abstract.tex",
+    "1_introduction.tex",
+    "2_identification.tex",
+    "3_protocol.tex",
+    "4_results_gate.tex",
+    "main.tex",
+    "math_commands.tex",
+    "supplement.tex",
+    "tables/identification_estimands.tex",
+    "tables/protocol_declaration.tex",
+    "tables/result_conclusion.tex",
+    "tables/result_r3.tex",
+    "tables/result_r4.tex",
+    "tables/result_r5_capacity.tex",
+    "tables/result_r6.tex",
+    "tables/table_capacity_sensitivity_supp.tex",
+    "tables/table_common_support_supp.tex",
+    "tables/table_direct_controls.tex",
+    "tables/table_fixed_architecture_supp.tex",
+    "tables/table_fixed_controls_supp.tex",
+    "tables/table_fixed_trend_uncertainty_supp.tex",
+    "tables/table_flow_operator.tex",
+    "tables/table_full_resolution_sanity.tex",
+    "tables/table_functional_forms_supp.tex",
+    "tables/table_resource_audit_supp.tex",
+    "tables/table_support_curves.tex"
+  ],
+  "bib_path": "refs.bib",
+  "cited_key_count": 16,
+  "cited_keys": [
+    "bai2020adaptive",
+    "chen2023regiongen",
+    "chen2024one4all",
+    "guo2019attention",
+    "hestness2019deep",
+    "hoffmann2022training",
+    "kaplan2020scaling",
+    "li2018diffusion",
+    "li2024opencity",
+    "liu2023staeformer",
+    "shao2022stid",
+    "shuman2013emerging",
+    "wang2022multiscale",
+    "wu2019graph",
+    "yu2018spatio",
+    "zeng2020maup"
+  ],
+  "errors": [],
+  "registered_key_count": 16,
+  "uncited_bib_keys": [],
+  "valid": true,
+  "verification_records": [
+    {
+      "authoritative_url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/ce1aad92b939420fc17005e5461e6f48-Abstract.html",
+      "doi": "",
+      "eprint": "",
+      "key": "bai2020adaptive",
+      "title": "Adaptive Graph Convolutional Recurrent Network for Traffic Forecasting"
+    },
+    {
+      "authoritative_url": "https://doi.org/10.1145/3580305.3599760",
+      "doi": "10.1145/3580305.3599760",
+      "eprint": "",
+      "key": "chen2023regiongen",
+      "title": "A Data-driven Region Generation Framework for Spatiotemporal Transportation Service Management"
+    },
+    {
+      "authoritative_url": "https://doi.org/10.1109/ICDE60146.2024.00111",
+      "doi": "10.1109/ICDE60146.2024.00111",
+      "eprint": "",
+      "key": "chen2024one4all",
+      "title": "A Unified Model for Spatio-Temporal Prediction Queries with Arbitrary Modifiable Areal Units"
+    },
+    {
+      "authoritative_url": "https://ojs.aaai.org/index.php/AAAI/article/view/3881",
+      "doi": "10.1609/aaai.v33i01.3301922",
+      "eprint": "",
+      "key": "guo2019attention",
+      "title": "Attention Based Spatial-Temporal Graph Convolutional Networks for Traffic Flow Forecasting"
+    },
+    {
+      "authoritative_url": "https://arxiv.org/abs/1712.00409",
+      "doi": "10.48550/arXiv.1712.00409",
+      "eprint": "1712.00409",
+      "key": "hestness2019deep",
+      "title": "Deep Learning Scaling Is Predictable, Empirically"
+    },
+    {
+      "authoritative_url": "https://arxiv.org/abs/2203.15556",
+      "doi": "10.48550/arXiv.2203.15556",
+      "eprint": "2203.15556",
+      "key": "hoffmann2022training",
+      "title": "Training Compute-Optimal Large Language Models"
+    },
+    {
+      "authoritative_url": "https://arxiv.org/abs/2001.08361",
+      "doi": "10.48550/arXiv.2001.08361",
+      "eprint": "2001.08361",
+      "key": "kaplan2020scaling",
+      "title": "Scaling Laws for Neural Language Models"
+    },
+    {
+      "authoritative_url": "https://arxiv.org/abs/1707.01926",
+      "doi": "10.48550/arXiv.1707.01926",
+      "eprint": "1707.01926",
+      "key": "li2018diffusion",
+      "title": "Diffusion Convolutional Recurrent Neural Network: Data-Driven Traffic Forecasting"
+    },
+    {
+      "authoritative_url": "https://arxiv.org/abs/2408.10269",
+      "doi": "10.48550/arXiv.2408.10269",
+      "eprint": "2408.10269",
+      "key": "li2024opencity",
+      "title": "OpenCity: Open Spatio-Temporal Foundation Models for Traffic Prediction"
+    },
+    {
+      "authoritative_url": "https://arxiv.org/abs/2308.10425",
+      "doi": "10.48550/arXiv.2308.10425",
+      "eprint": "2308.10425",
+      "key": "liu2023staeformer",
+      "title": "STAEformer: Spatio-Temporal Adaptive Embedding Makes Vanilla Transformer SOTA for Traffic Forecasting"
+    },
+    {
+      "authoritative_url": "https://arxiv.org/abs/2208.05233",
+      "doi": "10.48550/arXiv.2208.05233",
+      "eprint": "2208.05233",
+      "key": "shao2022stid",
+      "title": "Spatial-Temporal Identity: A Simple yet Effective Baseline for Multivariate Time Series Forecasting"
+    },
+    {
+      "authoritative_url": "https://arxiv.org/abs/1211.0053",
+      "doi": "10.1109/MSP.2012.2235192",
+      "eprint": "1211.0053",
+      "key": "shuman2013emerging",
+      "title": "The Emerging Field of Signal Processing on Graphs: Extending High-Dimensional Data Analysis to Networks and Other Irregular Domains"
+    },
+    {
+      "authoritative_url": "https://doi.org/10.1145/3469087",
+      "doi": "10.1145/3469087",
+      "eprint": "",
+      "key": "wang2022multiscale",
+      "title": "Multivariate Correlation-aware Spatio-temporal Graph Convolutional Networks for Multi-scale Traffic Prediction"
+    },
+    {
+      "authoritative_url": "https://www.ijcai.org/proceedings/2019/0264.pdf",
+      "doi": "10.24963/ijcai.2019/264",
+      "eprint": "",
+      "key": "wu2019graph",
+      "title": "Graph WaveNet for Deep Spatial-Temporal Graph Modeling"
+    },
+    {
+      "authoritative_url": "https://www.ijcai.org/proceedings/2018/0505.pdf",
+      "doi": "10.24963/ijcai.2018/505",
+      "eprint": "",
+      "key": "yu2018spatio",
+      "title": "Spatio-Temporal Graph Convolutional Networks: A Deep Learning Framework for Traffic Forecasting"
+    },
+    {
+      "authoritative_url": "https://arxiv.org/abs/2007.15486",
+      "doi": "10.48550/arXiv.2007.15486",
+      "eprint": "2007.15486",
+      "key": "zeng2020maup",
+      "title": "Revisiting the Modifiable Areal Unit Problem in Deep Traffic Prediction with Visual Analytics"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "datasets": {
+    "METR-LA": {
+      "feature_name": "speed",
+      "graph_md5_published": "55996dfce3e39cc981e6e42e3f427da8",
+      "graph_path": "${DATA_ROOT}/adj_mx_METR-LA.pkl",
+      "graph_sha256": "a35687c6e15aa228dc45027b0ed2a0ea0f4ec78f573deb992c595092d12f61b3",
+      "graph_station_ids_match_data_columns": true,
+      "graph_station_order_matches_data_columns": true,
+      "legacy_data_status": "blocked_synthetic_legacy_data; do_not_use",
+      "missing_policy": "zero_as_missing_primary; preserve_zero_sensitivity_only",
+      "raw_format": "dcrnn_csv",
+      "raw_md5_published": "7c463fcbd28ecc6c9cd93e1ca120aaaa",
+      "raw_path": "${DATA_ROOT}/METR-LA.csv",
+      "raw_sha256": "8d67a35472db1719d7d4be851f2bf64cb21d9c52577c8a6b4b873d43205af381",
+      "raw_shape": [
+        34272,
+        207
+      ],
+      "source_url": "https://doi.org/10.5281/zenodo.5724362",
+      "source_version": "Zenodo record 5724362, version v6; retrieved 2026-07-13; record cites Li et al. (ICLR 2018)",
+      "station_count": 207,
+      "status": "verified",
+      "units": "mph"
+    },
+    "PeMS-Bay": {
+      "feature_name": "speed",
+      "graph_md5_published": "55d25daceac847312b7748c59ded6f77",
+      "graph_path": "${DATA_ROOT}/adj_mx_bay.pkl",
+      "graph_sha256": "116275f5704d0d492018e14c047f7ae5004385b450aa907f88424055a4a97370",
+      "graph_station_ids_match_data_columns": true,
+      "graph_station_order_matches_data_columns": true,
+      "legacy_data_status": "blocked_synthetic_legacy_data; do_not_use",
+      "metadata_md5_published": "fbde3d20ac413e29f304d0cb528cfdc2",
+      "metadata_path": "${DATA_ROOT}/pems-bay-meta.h5",
+      "metadata_sha256": "499ef1bac0a125337ab91a363c844206ff11e92fabc93291cce9e14ebac2d0a7",
+      "missing_policy": "zero_as_missing_primary; preserve_zero_sensitivity_only",
+      "raw_md5_published": "bfa47e6ee7cc2d665e9b62c0c95c0b41",
+      "raw_path": "${DATA_ROOT}/pems-bay.h5",
+      "raw_sha256": "65d69fb0a2323dba9867179eb7af47c8b814186bc459ff0a4937d21614153c8f",
+      "raw_shape": [
+        52116,
+        325
+      ],
+      "source_url": "https://doi.org/10.5281/zenodo.4263971",
+      "source_version": "Zenodo record 4263971, version v2; retrieved 2026-07-11; record cites Li et al. (ICLR 2018)",
+      "station_count": 325,
+      "status": "verified",
+      "units": "mph"
+    },
+    "PeMS-D3": {
+      "raw_path": "${DATA_ROOT}/PEMS03.npz",
+      "raw_sha256": "34859517425eded66a0014db63de54b95d0428c38890741a1710ed4d3b043de8",
+      "status": "unverified_source"
+    },
+    "PeMS-D4": {
+      "raw_path": "${DATA_ROOT}/PEMS04.npz",
+      "raw_sha256": "95a3c9b720fffdb85f0330d09bfab41b0b3cad0ca86c0d7d5f3accacb4ac999a",
+      "status": "unverified_source"
+    },
+    "PeMS-D7": {
+      "raw_path": "${DATA_ROOT}/PEMS07.npz",
+      "raw_sha256": "a07887e610aa986276209bc9384d14ed7858fdcad1ded67f53dca19eb828600b",
+      "status": "unverified_source"
+    },
+    "PeMS-D8": {
+      "raw_path": "${DATA_ROOT}/PEMS08.npz",
+      "raw_sha256": "e1d03ce74e9fb79149e6e7c37c680214822c4a285baa2f42278cacabcd25c075",
+      "status": "unverified_source"
+    },
+    "PeMS04-Flow": {
+      "aggregation_semantics": {
+        "mean": "mean detector-flow intensity; not a regional total",
+        "sum": "detector-total; not deduplicated regional inflow"
+      },
+      "declared_feature_order": [
+        "flow",
+        "occupancy",
+        "speed"
+      ],
+      "feature_index": 0,
+      "feature_name": "detector_flow",
+      "graph_git_blob_sha1": "2569623e29fa9685ae230246a20f31741ee6cf01",
+      "graph_path": "${DATA_ROOT}/PEMS04.csv",
+      "graph_sensor_ids_match_data_columns": true,
+      "graph_sha256": "68ffaa80447eb34428a9999dc28363c61406ec0fd714686d0582d2386ac6f5f7",
+      "graph_station_order_matches_data_columns": true,
+      "legacy_data_status": "legacy PeMS-D4 result files remain excluded; verified entry is source-bound by raw and graph Git object hashes",
+      "missing_policy": "preserve_zero; no separate missing sentinel in release",
+      "raw_format": "pems_npz",
+      "raw_git_blob_sha1": "a1a39eac4b86963b1ac22874fd1cc693eb642cd2",
+      "raw_path": "${DATA_ROOT}/PEMS04.npz",
+      "raw_sha256": "95a3c9b720fffdb85f0330d09bfab41b0b3cad0ca86c0d7d5f3accacb4ac999a",
+      "raw_shape": [
+        16992,
+        307,
+        3
+      ],
+      "source_url": "https://github.com/wanhuaiyu/ASTGCN/tree/86efe627f8d7a1d461be9446a3c9d0960c301d0b/data/PEMS04",
+      "source_version": "ASTGCN pinned commit 86efe627f8d7a1d461be9446a3c9d0960c301d0b; NPZ and distance CSV verified by Git object hash on 2026-07-14",
+      "station_count": 307,
+      "status": "verified",
+      "units": "source-reported vehicles per 5-minute detector interval"
+    }
+  },
+  "policy": "Only status=verified entries may be used in primary submission experiments.",
+  "schema_version": 1
+}

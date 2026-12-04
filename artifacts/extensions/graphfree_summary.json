@@ -1,0 +1,166 @@
+{
+  "model": "graph-free context-aware LSTM+GAT with a full attention mask",
+  "interpretation": "GWN-versus-graph-free contrasts are cross-architecture paired comparisons, not within-architecture graph interventions.",
+  "summaries": [
+    {
+      "dataset": "METR-LA",
+      "graph_free_absolute": {
+        "by_context": {
+          "207": {
+            "mae": 3.8890970289707183,
+            "ci": [
+              3.1821386566758156,
+              4.7822552259266375
+            ]
+          },
+          "160": {
+            "mae": 3.7622718811035156,
+            "ci": [
+              3.125877511501312,
+              4.563267017751931
+            ]
+          },
+          "80": {
+            "mae": 3.382187706232071,
+            "ci": [
+              2.9933654263615606,
+              3.9530079719424247
+            ]
+          },
+          "40": {
+            "mae": 3.4024398744106295,
+            "ci": [
+              2.9842207086086274,
+              3.985519000589847
+            ]
+          },
+          "20": {
+            "mae": 3.323965311050415,
+            "ci": [
+              2.9884891222417354,
+              3.742633618712425
+            ]
+          }
+        },
+        "log_context_mae_trend": 0.2363591062575173,
+        "log_context_mae_trend_ci": [
+          -0.04100411455282968,
+          0.5769204843780105
+        ],
+        "positive_curve_fraction": 0.5
+      },
+      "comparisons": [
+        {
+          "reference_model": "fixed_gwn",
+          "uplift_definition": "1 - observed_GWN_MAE / graph_free_attention_MAE; positive favors the GWN reference",
+          "trend_pp_per_log_node": 0.04329804520785829,
+          "trend_ci": [
+            0.0008024787680416804,
+            0.09238551406240744
+          ],
+          "positive_curve_fraction": 0.6,
+          "full_uplift": 0.19373123260241873,
+          "full_uplift_ci": [
+            0.0761080790809911,
+            0.3295113538909815
+          ]
+        },
+        {
+          "reference_model": "adaptive_gwn",
+          "uplift_definition": "1 - observed_GWN_MAE / graph_free_attention_MAE; positive favors the GWN reference",
+          "trend_pp_per_log_node": 0.049707006358757425,
+          "trend_ci": [
+            0.01117244432849541,
+            0.09509926087826275
+          ],
+          "positive_curve_fraction": 0.725,
+          "full_uplift": 0.222508456506589,
+          "full_uplift_ci": [
+            0.11666763415331496,
+            0.3512430272837945
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "graph_free_absolute": {
+        "by_context": {
+          "325": {
+            "mae": 1.9928364247083663,
+            "ci": [
+              1.5343361918628216,
+              2.518718400299549
+            ]
+          },
+          "160": {
+            "mae": 2.187572145462036,
+            "ci": [
+              1.504844556450844,
+              2.9914462678879494
+            ]
+          },
+          "80": {
+            "mae": 1.9951271831989288,
+            "ci": [
+              1.4843280390650035,
+              2.60701830394566
+            ]
+          },
+          "40": {
+            "mae": 1.8733201682567597,
+            "ci": [
+              1.4077065351605416,
+              2.53259426690638
+            ]
+          },
+          "20": {
+            "mae": 1.4962414503097534,
+            "ci": [
+              1.3087155408412217,
+              1.7996084126830092
+            ]
+          }
+        },
+        "log_context_mae_trend": 0.1872119728067257,
+        "log_context_mae_trend_ci": [
+          -0.043505230741243496,
+          0.46806661778086567
+        ],
+        "positive_curve_fraction": 0.6
+      },
+      "comparisons": [
+        {
+          "reference_model": "fixed_gwn",
+          "uplift_definition": "1 - observed_GWN_MAE / graph_free_attention_MAE; positive favors the GWN reference",
+          "trend_pp_per_log_node": 0.06101659225614449,
+          "trend_ci": [
+            -0.009162381748300526,
+            0.14268374525542188
+          ],
+          "positive_curve_fraction": 0.6,
+          "full_uplift": 0.2587334204065527,
+          "full_uplift_ci": [
+            0.1352731737962018,
+            0.3889159450148855
+          ]
+        },
+        {
+          "reference_model": "adaptive_gwn",
+          "uplift_definition": "1 - observed_GWN_MAE / graph_free_attention_MAE; positive favors the GWN reference",
+          "trend_pp_per_log_node": 0.05092006688130031,
+          "trend_ci": [
+            -0.010714314334458826,
+            0.12377342501963252
+          ],
+          "positive_curve_fraction": 0.575,
+          "full_uplift": 0.2734691409486953,
+          "full_uplift_ci": [
+            0.14732037310168017,
+            0.4042850049853707
+          ]
+        }
+      ]
+    }
+  ]
+}

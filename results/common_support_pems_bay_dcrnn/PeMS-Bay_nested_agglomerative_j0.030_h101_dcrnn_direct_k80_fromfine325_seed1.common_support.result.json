@@ -1,0 +1,23 @@
+{
+  "aggregation": "mean",
+  "coarse_support_count": 80,
+  "comparison_mask_semantics": "identical_direct_coarse_all_contributors_observed_mask",
+  "comparison_target_semantics": "identical_direct_coarse_raw_unit_target",
+  "dataset": "PeMS-Bay",
+  "direct_coarse_mae_equal": 0.9363941057080575,
+  "direct_coarse_mae_size_weighted": 0.8848344125541099,
+  "direct_minus_fine_project_equal": 0.01108624911624323,
+  "fine_projection_target_max_abs_difference": 8.900960285274095e-06,
+  "fine_support_count": 325,
+  "fine_then_project_mae_equal": 0.9253078565918142,
+  "fine_then_project_mae_size_weighted": 0.8689740804359017,
+  "model_kind": "dcrnn",
+  "observed_target_count": 2498208,
+  "partition_id": "nested_agglomerative_j0.030_h101",
+  "reported_weightings": [
+    "equal_coarse_cell",
+    "fine_sensor_count"
+  ],
+  "test_window_count": 10410,
+  "training_seed": 1
+}

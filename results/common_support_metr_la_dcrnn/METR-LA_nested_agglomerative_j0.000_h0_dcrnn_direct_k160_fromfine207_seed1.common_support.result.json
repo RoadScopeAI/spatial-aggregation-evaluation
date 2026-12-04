@@ -1,0 +1,23 @@
+{
+  "aggregation": "mean",
+  "coarse_support_count": 160,
+  "comparison_mask_semantics": "identical_direct_coarse_all_contributors_observed_mask",
+  "comparison_target_semantics": "identical_direct_coarse_raw_unit_target",
+  "dataset": "METR-LA",
+  "direct_coarse_mae_equal": 2.642272556107133,
+  "direct_coarse_mae_size_weighted": 2.5781686554512033,
+  "direct_minus_fine_project_equal": 0.017529699991468917,
+  "fine_projection_target_max_abs_difference": 7.62939453125e-06,
+  "fine_support_count": 207,
+  "fine_then_project_mae_equal": 2.624742856115664,
+  "fine_then_project_mae_size_weighted": 2.553266583132359,
+  "model_kind": "dcrnn",
+  "observed_target_count": 2873403,
+  "partition_id": "nested_agglomerative_j0.000_h0",
+  "reported_weightings": [
+    "equal_coarse_cell",
+    "fine_sensor_count"
+  ],
+  "test_window_count": 6841,
+  "training_seed": 1
+}

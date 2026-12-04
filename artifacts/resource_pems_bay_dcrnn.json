@@ -1,0 +1,534 @@
+{
+  "analysis_type": "descriptive_support_resource_and_optimization_audit",
+  "graph_variant": "observed",
+  "model": "dcrnn",
+  "source_result_count": 125,
+  "support_audit": {
+    "160": {
+      "audit": {
+        "best_epoch": {
+          "maximum": 195.0,
+          "mean": 141.88,
+          "minimum": 89.0,
+          "n": 25,
+          "std": 34.59566446825382
+        },
+        "explicit_node_dependent_parameters": {
+          "maximum": 0.0,
+          "mean": 0.0,
+          "minimum": 0.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "forward_flops": {
+          "maximum": 178189762560.0,
+          "mean": 178189762560.0,
+          "minimum": 178189762560.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "forward_wall_time_sec": {
+          "maximum": 0.4957207068800926,
+          "mean": 0.35236914217472076,
+          "minimum": 0.2761112116277218,
+          "n": 25,
+          "std": 0.07182779663598682
+        },
+        "graph_density_without_diagonal": {
+          "maximum": 0.020794025157232703,
+          "mean": 0.02071540880503145,
+          "minimum": 0.02059748427672956,
+          "n": 25,
+          "std": 7.176658248233308e-05
+        },
+        "graph_largest_component_diameter": {
+          "maximum": 13.0,
+          "mean": 13.0,
+          "minimum": 13.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "graph_mean_nonzero_degree": {
+          "maximum": 3.30625,
+          "mean": 3.29375,
+          "minimum": 3.275,
+          "n": 25,
+          "std": 0.01141088661469092
+        },
+        "peak_cuda_memory_bytes": {
+          "maximum": 199279616.0,
+          "mean": 199279616.0,
+          "minimum": 199279616.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "stopped_epoch": {
+          "maximum": 200.0,
+          "mean": 159.84,
+          "minimum": 109.0,
+          "n": 25,
+          "std": 31.67633185834496
+        },
+        "total_trainable_parameters": {
+          "maximum": 172481.0,
+          "mean": 172481.0,
+          "minimum": 172481.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "train_validation_gap": {
+          "maximum": -0.013240088795845484,
+          "mean": -0.013734709330044548,
+          "minimum": -0.014286226580242617,
+          "n": 25,
+          "std": 0.00030695308105701565
+        },
+        "train_wall_time_sec": {
+          "maximum": 4403.637657813728,
+          "mean": 1632.292177336514,
+          "minimum": 1043.9926091507077,
+          "n": 25,
+          "std": 647.3663037557299
+        }
+      },
+      "errors": {
+        "persistence_relative_mae": {
+          "maximum": 0.9172389211586192,
+          "mean": 0.9130155439732001,
+          "minimum": 0.9072754889489593,
+          "n": 25,
+          "std": 0.002846600148956284
+        },
+        "raw_mae_equal": {
+          "maximum": 1.0967377633395705,
+          "mean": 1.0888839574084384,
+          "minimum": 1.0796407902874279,
+          "n": 25,
+          "std": 0.005195499971403024
+        }
+      },
+      "run_count": 25
+    },
+    "20": {
+      "audit": {
+        "best_epoch": {
+          "maximum": 156.0,
+          "mean": 91.72,
+          "minimum": 67.0,
+          "n": 25,
+          "std": 21.81650751151522
+        },
+        "explicit_node_dependent_parameters": {
+          "maximum": 0.0,
+          "mean": 0.0,
+          "minimum": 0.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "forward_flops": {
+          "maximum": 13431275520.0,
+          "mean": 13431275520.0,
+          "minimum": 13431275520.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "forward_wall_time_sec": {
+          "maximum": 0.4780360572040081,
+          "mean": 0.36542911276221274,
+          "minimum": 0.288803581148386,
+          "n": 25,
+          "std": 0.0638610785128798
+        },
+        "graph_density_without_diagonal": {
+          "maximum": 0.08421052631578947,
+          "mean": 0.08263157894736843,
+          "minimum": 0.07894736842105263,
+          "n": 25,
+          "std": 0.0021486752129677004
+        },
+        "graph_largest_component_diameter": {
+          "maximum": 4.0,
+          "mean": 3.4,
+          "minimum": 3.0,
+          "n": 25,
+          "std": 0.5
+        },
+        "graph_mean_nonzero_degree": {
+          "maximum": 1.6,
+          "mean": 1.57,
+          "minimum": 1.5,
+          "n": 25,
+          "std": 0.04082482904638633
+        },
+        "peak_cuda_memory_bytes": {
+          "maximum": 42306560.0,
+          "mean": 42300825.6,
+          "minimum": 42286080.0,
+          "n": 25,
+          "std": 9385.11502326956
+        },
+        "stopped_epoch": {
+          "maximum": 176.0,
+          "mean": 111.72,
+          "minimum": 87.0,
+          "n": 25,
+          "std": 21.81650751151522
+        },
+        "total_trainable_parameters": {
+          "maximum": 172481.0,
+          "mean": 172481.0,
+          "minimum": 172481.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "train_validation_gap": {
+          "maximum": -0.00016686299153954864,
+          "mean": -0.0006193731279620074,
+          "minimum": -0.0017324296389763794,
+          "n": 25,
+          "std": 0.000440381024526866
+        },
+        "train_wall_time_sec": {
+          "maximum": 801.2097370773554,
+          "mean": 542.8469542515278,
+          "minimum": 397.1972859092057,
+          "n": 25,
+          "std": 112.66892425384728
+        }
+      },
+      "errors": {
+        "persistence_relative_mae": {
+          "maximum": 0.8887316352528695,
+          "mean": 0.8791260318072116,
+          "minimum": 0.8732665707985229,
+          "n": 25,
+          "std": 0.003943844766493209
+        },
+        "raw_mae_equal": {
+          "maximum": 0.7377934700828661,
+          "mean": 0.7271377461554139,
+          "minimum": 0.7202579831806447,
+          "n": 25,
+          "std": 0.003962225702192196
+        }
+      },
+      "run_count": 25
+    },
+    "325": {
+      "audit": {
+        "best_epoch": {
+          "maximum": 146.0,
+          "mean": 118.0,
+          "minimum": 104.0,
+          "n": 25,
+          "std": 15.329709716755891
+        },
+        "explicit_node_dependent_parameters": {
+          "maximum": 0.0,
+          "mean": 0.0,
+          "minimum": 0.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "forward_flops": {
+          "maximum": 531296563200.0,
+          "mean": 531296563200.0,
+          "minimum": 531296563200.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "forward_wall_time_sec": {
+          "maximum": 0.4676363505423069,
+          "mean": 0.37694714859128,
+          "minimum": 0.3164376951754093,
+          "n": 25,
+          "std": 0.048767644871548464
+        },
+        "graph_density_without_diagonal": {
+          "maximum": 0.022497625830959163,
+          "mean": 0.022497625830959166,
+          "minimum": 0.022497625830959163,
+          "n": 25,
+          "std": 3.5409894674753084e-18
+        },
+        "graph_largest_component_diameter": {
+          "maximum": 13.0,
+          "mean": 13.0,
+          "minimum": 13.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "graph_mean_nonzero_degree": {
+          "maximum": 7.28923076923077,
+          "mean": 7.289230769230769,
+          "minimum": 7.28923076923077,
+          "n": 25,
+          "std": 9.06493303673679e-16
+        },
+        "peak_cuda_memory_bytes": {
+          "maximum": 386435072.0,
+          "mean": 386435072.0,
+          "minimum": 386435072.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "stopped_epoch": {
+          "maximum": 166.0,
+          "mean": 138.0,
+          "minimum": 124.0,
+          "n": 25,
+          "std": 15.329709716755891
+        },
+        "total_trainable_parameters": {
+          "maximum": 172481.0,
+          "mean": 172481.0,
+          "minimum": 172481.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "train_validation_gap": {
+          "maximum": -0.0203653018260415,
+          "mean": -0.02047339434047917,
+          "minimum": -0.020638122283793123,
+          "n": 25,
+          "std": 0.00011418743605856695
+        },
+        "train_wall_time_sec": {
+          "maximum": 7226.2196058519185,
+          "mean": 3214.3759208106994,
+          "minimum": 2757.9996549524367,
+          "n": 25,
+          "std": 893.218320883681
+        }
+      },
+      "errors": {
+        "persistence_relative_mae": {
+          "maximum": 0.9182382315237847,
+          "mean": 0.9136533850806035,
+          "minimum": 0.9097099401173318,
+          "n": 25,
+          "std": 0.0034094491882407426
+        },
+        "raw_mae_equal": {
+          "maximum": 1.1900706225066586,
+          "mean": 1.1841284923780977,
+          "minimum": 1.1790176422292493,
+          "n": 25,
+          "std": 0.0044187719249297736
+        }
+      },
+      "run_count": 25
+    },
+    "40": {
+      "audit": {
+        "best_epoch": {
+          "maximum": 192.0,
+          "mean": 120.48,
+          "minimum": 73.0,
+          "n": 25,
+          "std": 27.783568285349286
+        },
+        "explicit_node_dependent_parameters": {
+          "maximum": 0.0,
+          "mean": 0.0,
+          "minimum": 0.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "forward_flops": {
+          "maximum": 29388963840.0,
+          "mean": 29388963840.0,
+          "minimum": 29388963840.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "forward_wall_time_sec": {
+          "maximum": 0.44766785576939583,
+          "mean": 0.35963266015052797,
+          "minimum": 0.2693439796566963,
+          "n": 25,
+          "std": 0.06009889444275074
+        },
+        "graph_density_without_diagonal": {
+          "maximum": 0.04487179487179487,
+          "mean": 0.04282051282051282,
+          "minimum": 0.04038461538461539,
+          "n": 25,
+          "std": 0.0015146844955937835
+        },
+        "graph_largest_component_diameter": {
+          "maximum": 7.0,
+          "mean": 7.0,
+          "minimum": 7.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "graph_mean_nonzero_degree": {
+          "maximum": 1.75,
+          "mean": 1.67,
+          "minimum": 1.575,
+          "n": 25,
+          "std": 0.05907269532815762
+        },
+        "peak_cuda_memory_bytes": {
+          "maximum": 64102912.0,
+          "mean": 64102912.0,
+          "minimum": 64102912.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "stopped_epoch": {
+          "maximum": 200.0,
+          "mean": 139.68,
+          "minimum": 93.0,
+          "n": 25,
+          "std": 25.756423147116784
+        },
+        "total_trainable_parameters": {
+          "maximum": 172481.0,
+          "mean": 172481.0,
+          "minimum": 172481.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "train_validation_gap": {
+          "maximum": -0.006179227317859241,
+          "mean": -0.008350078212447735,
+          "minimum": -0.010354942448320609,
+          "n": 25,
+          "std": 0.0011940779775836698
+        },
+        "train_wall_time_sec": {
+          "maximum": 1001.8181111589074,
+          "mean": 681.1207711353898,
+          "minimum": 463.0305619984865,
+          "n": 25,
+          "std": 133.8128333906612
+        }
+      },
+      "errors": {
+        "persistence_relative_mae": {
+          "maximum": 0.9051573163832823,
+          "mean": 0.9009808256537296,
+          "minimum": 0.89787218048758,
+          "n": 25,
+          "std": 0.0021012404080876907
+        },
+        "raw_mae_equal": {
+          "maximum": 0.8277411005166511,
+          "mean": 0.8209341073369655,
+          "minimum": 0.8142883468347859,
+          "n": 25,
+          "std": 0.003217833863138013
+        }
+      },
+      "run_count": 25
+    },
+    "80": {
+      "audit": {
+        "best_epoch": {
+          "maximum": 186.0,
+          "mean": 136.56,
+          "minimum": 77.0,
+          "n": 25,
+          "std": 26.930589794259365
+        },
+        "explicit_node_dependent_parameters": {
+          "maximum": 0.0,
+          "mean": 0.0,
+          "minimum": 0.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "forward_flops": {
+          "maximum": 68883578880.0,
+          "mean": 68883578880.0,
+          "minimum": 68883578880.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "forward_wall_time_sec": {
+          "maximum": 0.49851328507065773,
+          "mean": 0.3477471086382866,
+          "minimum": 0.26873039081692696,
+          "n": 25,
+          "std": 0.06738102096605843
+        },
+        "graph_density_without_diagonal": {
+          "maximum": 0.02721518987341772,
+          "mean": 0.02677215189873418,
+          "minimum": 0.02610759493670886,
+          "n": 25,
+          "std": 0.0004381130729387166
+        },
+        "graph_largest_component_diameter": {
+          "maximum": 11.0,
+          "mean": 11.0,
+          "minimum": 11.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "graph_mean_nonzero_degree": {
+          "maximum": 2.15,
+          "mean": 2.115,
+          "minimum": 2.0625,
+          "n": 25,
+          "std": 0.034610932762158694
+        },
+        "peak_cuda_memory_bytes": {
+          "maximum": 108773376.0,
+          "mean": 108773376.0,
+          "minimum": 108773376.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "stopped_epoch": {
+          "maximum": 200.0,
+          "mean": 156.24,
+          "minimum": 97.0,
+          "n": 25,
+          "std": 26.35381060365528
+        },
+        "total_trainable_parameters": {
+          "maximum": 172481.0,
+          "mean": 172481.0,
+          "minimum": 172481.0,
+          "n": 25,
+          "std": 0.0
+        },
+        "train_validation_gap": {
+          "maximum": -0.009322825839102294,
+          "mean": -0.009745339265802165,
+          "minimum": -0.010366462956328718,
+          "n": 25,
+          "std": 0.00031382923738959594
+        },
+        "train_wall_time_sec": {
+          "maximum": 1995.2413402311504,
+          "mean": 835.7137507063151,
+          "minimum": 487.6980475001037,
+          "n": 25,
+          "std": 276.6116861959858
+        }
+      },
+      "errors": {
+        "persistence_relative_mae": {
+          "maximum": 0.9110226552519882,
+          "mean": 0.9043019659328766,
+          "minimum": 0.899377933956737,
+          "n": 25,
+          "std": 0.002907042000862897
+        },
+        "raw_mae_equal": {
+          "maximum": 0.9492524186657125,
+          "mean": 0.9403580535224547,
+          "minimum": 0.9354848599490092,
+          "n": 25,
+          "std": 0.00300719428684692
+        }
+      },
+      "run_count": 25
+    }
+  },
+  "warning": "A shared harness fixes declared hyperparameters, not parameter count, graph density, compute, convergence behavior, or effective optimization difficulty across supports."
+}

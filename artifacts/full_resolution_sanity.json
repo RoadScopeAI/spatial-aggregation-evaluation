@@ -1,0 +1,105 @@
+{
+  "analysis_type": "unperturbed_full_resolution_five_seed_sanity",
+  "families": [
+    {
+      "dataset": "METR-LA",
+      "evaluation_note": "Raw mph MAE averaged over the declared three-step forecast output. Published horizon-specific numbers are cited separately and are not treated as an exactly matched statistical comparator.",
+      "maximum": 2.7254344569068403,
+      "mean": 2.7142835766625697,
+      "minimum": 2.705731968533596,
+      "model_kind": "dcrnn",
+      "partition_id": "nested_agglomerative_j0.000_h0",
+      "raw_mae_equal_by_seed": [
+        2.705731968533596,
+        2.712530676595425,
+        2.7254344569068403,
+        2.707494650346147,
+        2.7202261309308398
+      ],
+      "std": 0.008395657541552968,
+      "support_count": 207,
+      "training_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "dataset": "METR-LA",
+      "evaluation_note": "Raw mph MAE averaged over the declared three-step forecast output. Published horizon-specific numbers are cited separately and are not treated as an exactly matched statistical comparator.",
+      "maximum": 2.9256594517797985,
+      "mean": 2.8534209682359055,
+      "minimum": 2.8196324901857026,
+      "model_kind": "gwn",
+      "partition_id": "nested_agglomerative_j0.000_h0",
+      "raw_mae_equal_by_seed": [
+        2.8212339242918385,
+        2.8589615704984523,
+        2.9256594517797985,
+        2.8196324901857026,
+        2.8416174044237366
+      ],
+      "std": 0.043491631216899994,
+      "support_count": 207,
+      "training_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "evaluation_note": "Raw mph MAE averaged over the declared three-step forecast output. Published horizon-specific numbers are cited separately and are not treated as an exactly matched statistical comparator.",
+      "maximum": 1.1900706225066586,
+      "mean": 1.1841284923780975,
+      "minimum": 1.1790176422292493,
+      "model_kind": "dcrnn",
+      "partition_id": "nested_agglomerative_j0.000_h0",
+      "raw_mae_equal_by_seed": [
+        1.1790176422292493,
+        1.1793073144857549,
+        1.1853853631194269,
+        1.1868615195493986,
+        1.1900706225066586
+      ],
+      "std": 0.004840522119509123,
+      "support_count": 325,
+      "training_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "evaluation_note": "Raw mph MAE averaged over the declared three-step forecast output. Published horizon-specific numbers are cited separately and are not treated as an exactly matched statistical comparator.",
+      "maximum": 1.3211828288601621,
+      "mean": 1.2932166949196588,
+      "minimum": 1.2771633223808876,
+      "model_kind": "gwn",
+      "partition_id": "nested_agglomerative_j0.000_h0",
+      "raw_mae_equal_by_seed": [
+        1.2812939875411966,
+        1.3211828288601621,
+        1.2852523610808062,
+        1.301190974735241,
+        1.2771633223808876
+      ],
+      "std": 0.018089956611011246,
+      "support_count": 325,
+      "training_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

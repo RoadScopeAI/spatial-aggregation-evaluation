@@ -1,0 +1,39 @@
+{
+  "aggregation": "mean",
+  "best_epoch": 98,
+  "dataset": "PeMS04-Flow",
+  "flow_target_semantics": {
+    "boundary": "mean detector-flow intensity; not a regional total",
+    "target": "unweighted mean of source-reported detector flows within each support cell"
+  },
+  "graph_variant": "observed",
+  "historical_mean_mae_equal": 97.60845897422642,
+  "model_kind": "dcrnn",
+  "node_iqr_relative_mae": 0.06103819031844478,
+  "node_mad_relative_mae": 0.13996132155411128,
+  "node_q05_q95_relative_mae": 0.0368314338510489,
+  "node_std_relative_mae": 0.10839372155817001,
+  "partition_id": "nested_agglomerative_j0.030_h303",
+  "persistence_mae_equal": 16.807406121448366,
+  "persistence_relative_mae": 0.8851590008077375,
+  "pooled_iqr_relative_mae": 0.06887605003995872,
+  "pooled_mad_relative_mae": 0.1410163678543231,
+  "pooled_q05_q95_relative_mae": 0.034059585244085366,
+  "pooled_std_relative_mae": 0.10491508165158786,
+  "raw_mae_equal": 14.877226808631086,
+  "raw_mae_size_weighted": 11.942349781015594,
+  "seasonal_naive_mae_equal": 33.89911814120766,
+  "source_feature": "detector_flow",
+  "source_feature_index": 0,
+  "stopped_epoch": 100,
+  "support_count": 80,
+  "support_preparation_protocol": {
+    "aggregation_space": "raw_source_units_before_scaling",
+    "evaluation_space": "raw_source_units_after_inverse_transform",
+    "normalization_order": "aggregate_then_fit_train_scaler",
+    "scaler_fit": "support_specific_training_split_only"
+  },
+  "train_wall_time_sec": 171.4374258518219,
+  "training_seed": 4,
+  "zero_policy": "preserve_zero; no separate missing sentinel in release"
+}

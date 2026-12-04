@@ -1,0 +1,29 @@
+{
+  "best_epoch": 79,
+  "dataset": "PeMS-Bay",
+  "graph": {
+    "connected_components": 7,
+    "density_without_diagonal": 0.07894736842105263,
+    "largest_component_diameter": 3,
+    "mean_nonzero_degree": 1.5,
+    "mean_weighted_degree": 0.5236357851885259,
+    "nodes": 20,
+    "nonzero_edges": 30
+  },
+  "parameters": {
+    "explicit_node_dependent_parameters": 0,
+    "total_trainable_parameters": 172481
+  },
+  "partition_id": "nested_agglomerative_j0.030_h303",
+  "profile": {
+    "forward_flops": 13431275520,
+    "forward_wall_time_sec": 0.448810089379549,
+    "peak_cuda_memory_bytes": 42306560,
+    "profile_batch_size": 256
+  },
+  "stopped_epoch": 99,
+  "support_id": "k20",
+  "train_validation_gap": -0.0005570641956675129,
+  "train_wall_time_sec": 475.42527881637216,
+  "training_seed": 4
+}

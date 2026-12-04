@@ -1,0 +1,5005 @@
+{
+  "schema_version": 1,
+  "cells": [
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 0,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 0,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 0,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 0,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 0,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 1,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 1,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 1,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 1,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 1,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 2,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 2,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 2,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 2,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 2,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 3,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 3,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 3,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 3,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 3,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 4,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 4,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 4,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 4,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 4,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 0,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 0,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 0,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 0,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 0,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 1,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 1,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 1,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 1,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 1,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 2,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 2,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 2,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 2,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 2,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 3,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 3,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 3,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 3,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 3,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 4,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 4,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 4,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 4,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 4,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "METR-LA",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 207,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 0,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 0,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 0,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 0,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 0,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 1,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 1,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 1,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 1,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 1,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 2,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 2,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 2,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 2,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 2,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 3,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 3,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 3,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 3,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 3,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 4,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 4,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 4,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 4,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 4,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "dcrnn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 0,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 0,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 0,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 0,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 0,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 1,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 1,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 1,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 1,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 1,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 2,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 2,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 2,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 2,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 2,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 3,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 3,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 3,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 3,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 3,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 4,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 4,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 4,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 4,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 0,
+      "edge_weight_jitter": 0.0,
+      "training_seed": 4,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 101,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 202,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 303,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 0,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 1,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 2,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 3,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 20,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 40,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 80,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 160,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    },
+    {
+      "dataset": "PeMS-Bay",
+      "model_kind": "gwn",
+      "hierarchy_seed": 404,
+      "edge_weight_jitter": 0.03,
+      "training_seed": 4,
+      "support_count": 325,
+      "graph_variant": "observed",
+      "aggregation": "mean"
+    }
+  ]
+}

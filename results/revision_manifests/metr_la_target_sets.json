@@ -1,0 +1,416 @@
+{
+  "dataset": "METR-LA",
+  "design": "balanced graph-degree, training-variability, and spectral graph-sector strata",
+  "design_seed": 1701,
+  "schema_version": 1,
+  "target_sets": [
+    {
+      "degree_bins": [
+        2,
+        2,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "graph_sector_bins": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "node_indices": [
+        13,
+        32,
+        47,
+        75,
+        98,
+        107,
+        125,
+        139,
+        170,
+        173
+      ],
+      "target_set_id": "stratified_00",
+      "variability_bins": [
+        0,
+        0,
+        2,
+        1,
+        1,
+        0,
+        2,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "degree_bins": [
+        1,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "graph_sector_bins": [
+        0,
+        1,
+        1,
+        0,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "node_indices": [
+        1,
+        32,
+        49,
+        54,
+        61,
+        62,
+        87,
+        153,
+        170,
+        179
+      ],
+      "target_set_id": "stratified_01",
+      "variability_bins": [
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        2,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "degree_bins": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        0,
+        1,
+        2,
+        1
+      ],
+      "graph_sector_bins": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        2
+      ],
+      "node_indices": [
+        37,
+        63,
+        73,
+        85,
+        91,
+        130,
+        174,
+        179,
+        195,
+        204
+      ],
+      "target_set_id": "stratified_02",
+      "variability_bins": [
+        1,
+        2,
+        2,
+        0,
+        2,
+        2,
+        2,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "degree_bins": [
+        2,
+        0,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "graph_sector_bins": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        2,
+        2,
+        0
+      ],
+      "node_indices": [
+        0,
+        14,
+        30,
+        40,
+        42,
+        62,
+        98,
+        109,
+        149,
+        196
+      ],
+      "target_set_id": "stratified_03",
+      "variability_bins": [
+        1,
+        2,
+        0,
+        1,
+        2,
+        1,
+        1,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "degree_bins": [
+        2,
+        0,
+        1,
+        1,
+        0,
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "graph_sector_bins": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      "node_indices": [
+        32,
+        49,
+        67,
+        73,
+        75,
+        88,
+        96,
+        148,
+        170,
+        189
+      ],
+      "target_set_id": "stratified_04",
+      "variability_bins": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "degree_bins": [
+        2,
+        1,
+        0,
+        1,
+        2,
+        0,
+        2,
+        2,
+        1,
+        1
+      ],
+      "graph_sector_bins": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "node_indices": [
+        27,
+        41,
+        46,
+        55,
+        72,
+        106,
+        136,
+        141,
+        145,
+        204
+      ],
+      "target_set_id": "stratified_05",
+      "variability_bins": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "degree_bins": [
+        0,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "graph_sector_bins": [
+        2,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "node_indices": [
+        23,
+        24,
+        28,
+        32,
+        62,
+        106,
+        164,
+        170,
+        172,
+        180
+      ],
+      "target_set_id": "stratified_06",
+      "variability_bins": [
+        2,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "degree_bins": [
+        0,
+        1,
+        0,
+        2,
+        1,
+        2,
+        0,
+        1,
+        2,
+        1
+      ],
+      "graph_sector_bins": [
+        1,
+        0,
+        2,
+        0,
+        2,
+        1,
+        1,
+        2,
+        0,
+        2
+      ],
+      "node_indices": [
+        14,
+        37,
+        64,
+        71,
+        73,
+        94,
+        106,
+        118,
+        175,
+        204
+      ],
+      "target_set_id": "stratified_07",
+      "variability_bins": [
+        2,
+        1,
+        1,
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    }
+  ]
+}
