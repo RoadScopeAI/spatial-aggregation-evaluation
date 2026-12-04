@@ -154,7 +154,7 @@ If you use this work, please cite the paper using the metadata in [CITATION.cff]
 
 ## Citation
 
-Yiming Guo and Sijin Liu. *Same Predictions, Different Slopes: Diagnosing Spatial Aggregation in Traffic ST-GNN Evaluation*. Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27), 2027. Accepted for publication.
+Guo, Y., & Liu, S. (2027). Same predictions, different slopes: Diagnosing spatial aggregation in traffic ST-GNN evaluation. *Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27)*. Accepted for publication.
 
 ```bibtex
 @inproceedings{guo2027same,

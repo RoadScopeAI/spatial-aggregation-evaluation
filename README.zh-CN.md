@@ -154,7 +154,7 @@ bash code/extensions/run_graphfree_experiment.sh
 
 ## 引用信息
 
-Yiming Guo and Sijin Liu. *Same Predictions, Different Slopes: Diagnosing Spatial Aggregation in Traffic ST-GNN Evaluation*. Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27), 2027. Accepted for publication（已被 AAAI-27 录用）.
+Guo, Y., & Liu, S. (2027). Same predictions, different slopes: Diagnosing spatial aggregation in traffic ST-GNN evaluation. *Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27)*. Accepted for publication（已被 AAAI-27 录用）.
 
 ```bibtex
 @inproceedings{guo2027same,
