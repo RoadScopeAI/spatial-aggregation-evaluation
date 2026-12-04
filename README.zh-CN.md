@@ -151,3 +151,17 @@ bash code/extensions/run_graphfree_experiment.sh
 代码采用 [MIT License](LICENSE)。论文文件保留 PDF 中印刷的版权声明；代码许可不替代论文或数据集许可。
 
 使用本仓库内容时，请按照 [CITATION.cff](CITATION.cff) 中的信息引用论文。
+
+## 引用信息
+
+Yiming Guo and Sijin Liu. *Same Predictions, Different Slopes: Diagnosing Spatial Aggregation in Traffic ST-GNN Evaluation*. Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27), 2027. Accepted for publication（已被 AAAI-27 录用）.
+
+```bibtex
+@inproceedings{guo2027same,
+  author    = {Guo, Yiming and Liu, Sijin},
+  title     = {Same Predictions, Different Slopes: Diagnosing Spatial Aggregation in Traffic {ST-GNN} Evaluation},
+  booktitle = {Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27)},
+  year      = {2027},
+  note      = {Accepted for publication}
+}
+```

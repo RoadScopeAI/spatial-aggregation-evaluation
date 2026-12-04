@@ -151,3 +151,17 @@ The supplied JSON sidecars and manifests support independent verification of the
 The code is released under the [MIT License](LICENSE). Paper files retain the copyright notice printed in the PDFs; the code license does not replace the paper or dataset licenses.
 
 If you use this work, please cite the paper using the metadata in [CITATION.cff](CITATION.cff).
+
+## Citation
+
+Yiming Guo and Sijin Liu. *Same Predictions, Different Slopes: Diagnosing Spatial Aggregation in Traffic ST-GNN Evaluation*. Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27), 2027. Accepted for publication.
+
+```bibtex
+@inproceedings{guo2027same,
+  author    = {Guo, Yiming and Liu, Sijin},
+  title     = {Same Predictions, Different Slopes: Diagnosing Spatial Aggregation in Traffic {ST-GNN} Evaluation},
+  booktitle = {Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27)},
+  year      = {2027},
+  note      = {Accepted for publication}
+}
+```
