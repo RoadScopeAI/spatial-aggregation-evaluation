@@ -154,14 +154,15 @@ If you use this work, please cite the paper using the metadata in [CITATION.cff]
 
 ## Citation
 
-Guo, Y., & Liu, S. (2027). Same predictions, different slopes: Diagnosing spatial aggregation in traffic ST-GNN evaluation. *Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27)*. Accepted for publication.
+Guo, Y., & Liu, S. (2027). Same predictions, different slopes: Diagnosing spatial aggregation in traffic ST-GNN evaluation. *Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27)*.
+
+The paper has been accepted to AAAI-27. Publication metadata will be updated after publication.
 
 ```bibtex
 @inproceedings{guo2027same,
   author    = {Guo, Yiming and Liu, Sijin},
   title     = {Same Predictions, Different Slopes: Diagnosing Spatial Aggregation in Traffic {ST-GNN} Evaluation},
   booktitle = {Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27)},
-  year      = {2027},
-  note      = {Accepted for publication}
+  year      = {2027}
 }
 ```
