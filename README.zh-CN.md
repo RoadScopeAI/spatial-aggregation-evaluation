@@ -17,9 +17,9 @@
 
 仓库包括原始支持度变化实验、固定目标实验、统一记录重打分、多置换对照、自适应 Graph WaveNet 对照，以及无图上下文感知基线。随附的结果记录可用于在不重新训练的情况下核验数值分析。
 
-## 论文
+## 补充材料
 
-- [最终版论文（含补充材料）](paper/main.pdf)
+- [独立补充材料](paper/supplement.pdf)
 
 ## 目录结构
 
@@ -30,7 +30,7 @@
 | `results/` | 结果、训练历史、审计 JSON 记录及实验清单 |
 | `artifacts/` | 汇总数值结果与分析来源清单 |
 | `artifacts/extensions/` | 新增鲁棒性实验的汇总结果 |
-| `paper/main.pdf` | 包含补充材料的最终版论文 |
+| `paper/supplement.pdf` | 补充方法、实验、表格与图件 |
 | `ENVIRONMENT.md` | 正式实验的参考硬件与软件环境 |
 | `requirements.txt` | 正式分析所使用的 Python 包版本 |
 
