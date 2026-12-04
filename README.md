@@ -17,12 +17,9 @@ This repository separates two questions that a raw resolution–error curve cann
 
 It includes the original support-changing and fixed-target experiments, matched-record rescoring, multi-permutation controls, adaptive Graph WaveNet controls, and the graph-free context-aware baseline. The supplied result sidecars allow the numerical analyses to be checked without retraining.
 
-## Paper materials
+## Paper
 
-- [Main paper](paper/main.pdf)
-- [Supplementary material](paper/supplement.pdf)
-- [Combined paper and supplement](paper/extended_version.pdf)
-- [Camera-ready LaTeX source archive](paper/AAAI27_camera_ready_20261204_source.zip)
+- [Final paper with supplementary material](paper/main.pdf)
 
 ## Repository layout
 
@@ -33,7 +30,7 @@ It includes the original support-changing and fixed-target experiments, matched-
 | `results/` | Result, history, audit JSON sidecars, and declared manifests |
 | `artifacts/` | Aggregate numerical artifacts and the analysis source manifest |
 | `artifacts/extensions/` | Summaries for the added robustness experiments |
-| `paper/` | Paper PDFs and the camera-ready source archive |
+| `paper/main.pdf` | Final paper with the supplementary material included |
 | `ENVIRONMENT.md` | Reference hardware and software environment |
 | `requirements.txt` | Python package versions used for the formal analyses |
 
